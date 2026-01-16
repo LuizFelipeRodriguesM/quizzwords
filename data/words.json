@@ -1,0 +1,8565 @@
+{
+  "words": [
+    {
+      "id": 1,
+      "word": "the",
+      "translation": "o, a, os, as",
+      "pronunciation": "/ðə/",
+      "category": "article",
+      "frequency": 1,
+      "examples": [
+        {
+          "en": "The sun is shining.",
+          "pt": "O sol está brilhando."
+        },
+        {
+          "en": "I saw the movie.",
+          "pt": "Eu vi o filme."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "word": "be",
+      "translation": "ser, estar",
+      "pronunciation": "/biː/",
+      "category": "verb",
+      "frequency": 2,
+      "examples": [
+        {
+          "en": "I want to be happy.",
+          "pt": "Eu quero ser feliz."
+        },
+        {
+          "en": "She will be here soon.",
+          "pt": "Ela estará aqui em breve."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "word": "to",
+      "translation": "para, a",
+      "pronunciation": "/tuː/",
+      "category": "preposition",
+      "frequency": 3,
+      "examples": [
+        {
+          "en": "I'm going to school.",
+          "pt": "Estou indo para a escola."
+        },
+        {
+          "en": "Nice to meet you.",
+          "pt": "Prazer em conhecê-lo."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "word": "of",
+      "translation": "de",
+      "pronunciation": "/ɒv/",
+      "category": "preposition",
+      "frequency": 4,
+      "examples": [
+        {
+          "en": "A cup of coffee.",
+          "pt": "Uma xícara de café."
+        },
+        {
+          "en": "The end of the day.",
+          "pt": "O fim do dia."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "word": "and",
+      "translation": "e",
+      "pronunciation": "/ænd/",
+      "category": "conjunction",
+      "frequency": 5,
+      "examples": [
+        {
+          "en": "You and me.",
+          "pt": "Você e eu."
+        },
+        {
+          "en": "Black and white.",
+          "pt": "Preto e branco."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "word": "a",
+      "translation": "um, uma",
+      "pronunciation": "/ə/",
+      "category": "article",
+      "frequency": 6,
+      "examples": [
+        {
+          "en": "I have a dream.",
+          "pt": "Eu tenho um sonho."
+        },
+        {
+          "en": "She is a teacher.",
+          "pt": "Ela é uma professora."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "word": "in",
+      "translation": "em, dentro",
+      "pronunciation": "/ɪn/",
+      "category": "preposition",
+      "frequency": 7,
+      "examples": [
+        {
+          "en": "I live in Brazil.",
+          "pt": "Eu moro no Brasil."
+        },
+        {
+          "en": "In the morning.",
+          "pt": "De manhã."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "word": "that",
+      "translation": "que, isso",
+      "pronunciation": "/ðæt/",
+      "category": "conjunction",
+      "frequency": 8,
+      "examples": [
+        {
+          "en": "I know that you're right.",
+          "pt": "Eu sei que você está certo."
+        },
+        {
+          "en": "That's amazing!",
+          "pt": "Isso é incrível!"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "word": "have",
+      "translation": "ter",
+      "pronunciation": "/hæv/",
+      "category": "verb",
+      "frequency": 9,
+      "examples": [
+        {
+          "en": "I have a car.",
+          "pt": "Eu tenho um carro."
+        },
+        {
+          "en": "Do you have time?",
+          "pt": "Você tem tempo?"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "word": "I",
+      "translation": "eu",
+      "pronunciation": "/aɪ/",
+      "category": "pronoun",
+      "frequency": 10,
+      "examples": [
+        {
+          "en": "I am happy.",
+          "pt": "Eu estou feliz."
+        },
+        {
+          "en": "I love you.",
+          "pt": "Eu te amo."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "word": "it",
+      "translation": "isso, ele/ela (neutro)",
+      "pronunciation": "/ɪt/",
+      "category": "pronoun",
+      "frequency": 11,
+      "examples": [
+        {
+          "en": "It is raining.",
+          "pt": "Está chovendo."
+        },
+        {
+          "en": "I like it.",
+          "pt": "Eu gosto disso."
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "word": "for",
+      "translation": "para, por",
+      "pronunciation": "/fɔːr/",
+      "category": "preposition",
+      "frequency": 12,
+      "examples": [
+        {
+          "en": "This is for you.",
+          "pt": "Isso é para você."
+        },
+        {
+          "en": "Thanks for everything.",
+          "pt": "Obrigado por tudo."
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "word": "not",
+      "translation": "não",
+      "pronunciation": "/nɒt/",
+      "category": "adverb",
+      "frequency": 13,
+      "examples": [
+        {
+          "en": "I do not know.",
+          "pt": "Eu não sei."
+        },
+        {
+          "en": "It's not easy.",
+          "pt": "Não é fácil."
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "word": "on",
+      "translation": "em, sobre",
+      "pronunciation": "/ɒn/",
+      "category": "preposition",
+      "frequency": 14,
+      "examples": [
+        {
+          "en": "The book is on the table.",
+          "pt": "O livro está sobre a mesa."
+        },
+        {
+          "en": "I'm on my way.",
+          "pt": "Estou a caminho."
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "word": "with",
+      "translation": "com",
+      "pronunciation": "/wɪð/",
+      "category": "preposition",
+      "frequency": 15,
+      "examples": [
+        {
+          "en": "Come with me.",
+          "pt": "Venha comigo."
+        },
+        {
+          "en": "Coffee with milk.",
+          "pt": "Café com leite."
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "word": "he",
+      "translation": "ele",
+      "pronunciation": "/hiː/",
+      "category": "pronoun",
+      "frequency": 16,
+      "examples": [
+        {
+          "en": "He is my friend.",
+          "pt": "Ele é meu amigo."
+        },
+        {
+          "en": "He works hard.",
+          "pt": "Ele trabalha duro."
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "word": "as",
+      "translation": "como, enquanto",
+      "pronunciation": "/æz/",
+      "category": "conjunction",
+      "frequency": 17,
+      "examples": [
+        {
+          "en": "As I said before.",
+          "pt": "Como eu disse antes."
+        },
+        {
+          "en": "She works as a teacher.",
+          "pt": "Ela trabalha como professora."
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "word": "you",
+      "translation": "você, vocês",
+      "pronunciation": "/juː/",
+      "category": "pronoun",
+      "frequency": 18,
+      "examples": [
+        {
+          "en": "How are you?",
+          "pt": "Como você está?"
+        },
+        {
+          "en": "I miss you.",
+          "pt": "Sinto sua falta."
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "word": "do",
+      "translation": "fazer",
+      "pronunciation": "/duː/",
+      "category": "verb",
+      "frequency": 19,
+      "examples": [
+        {
+          "en": "What do you do?",
+          "pt": "O que você faz?"
+        },
+        {
+          "en": "Do your best.",
+          "pt": "Faça o seu melhor."
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "word": "at",
+      "translation": "em, no",
+      "pronunciation": "/æt/",
+      "category": "preposition",
+      "frequency": 20,
+      "examples": [
+        {
+          "en": "I'm at home.",
+          "pt": "Estou em casa."
+        },
+        {
+          "en": "Look at me.",
+          "pt": "Olhe para mim."
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "word": "this",
+      "translation": "este, esta, isso",
+      "pronunciation": "/ðɪs/",
+      "category": "pronoun",
+      "frequency": 21,
+      "examples": [
+        {
+          "en": "This is amazing.",
+          "pt": "Isso é incrível."
+        },
+        {
+          "en": "I love this song.",
+          "pt": "Eu amo essa música."
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "word": "but",
+      "translation": "mas",
+      "pronunciation": "/bʌt/",
+      "category": "conjunction",
+      "frequency": 22,
+      "examples": [
+        {
+          "en": "I tried, but I failed.",
+          "pt": "Eu tentei, mas falhei."
+        },
+        {
+          "en": "Small but powerful.",
+          "pt": "Pequeno mas poderoso."
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "word": "his",
+      "translation": "dele, seu",
+      "pronunciation": "/hɪz/",
+      "category": "pronoun",
+      "frequency": 23,
+      "examples": [
+        {
+          "en": "This is his book.",
+          "pt": "Este é o livro dele."
+        },
+        {
+          "en": "His name is John.",
+          "pt": "O nome dele é John."
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "word": "by",
+      "translation": "por, perto de",
+      "pronunciation": "/baɪ/",
+      "category": "preposition",
+      "frequency": 24,
+      "examples": [
+        {
+          "en": "Written by Shakespeare.",
+          "pt": "Escrito por Shakespeare."
+        },
+        {
+          "en": "Sit by the window.",
+          "pt": "Sente perto da janela."
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "word": "from",
+      "translation": "de, desde",
+      "pronunciation": "/frɒm/",
+      "category": "preposition",
+      "frequency": 25,
+      "examples": [
+        {
+          "en": "I'm from Brazil.",
+          "pt": "Eu sou do Brasil."
+        },
+        {
+          "en": "From morning to night.",
+          "pt": "Da manhã à noite."
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "word": "they",
+      "translation": "eles, elas",
+      "pronunciation": "/ðeɪ/",
+      "category": "pronoun",
+      "frequency": 26,
+      "examples": [
+        {
+          "en": "They are coming.",
+          "pt": "Eles estão vindo."
+        },
+        {
+          "en": "What do they want?",
+          "pt": "O que eles querem?"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "word": "we",
+      "translation": "nós",
+      "pronunciation": "/wiː/",
+      "category": "pronoun",
+      "frequency": 27,
+      "examples": [
+        {
+          "en": "We are the champions.",
+          "pt": "Nós somos os campeões."
+        },
+        {
+          "en": "Can we talk?",
+          "pt": "Podemos conversar?"
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "word": "say",
+      "translation": "dizer",
+      "pronunciation": "/seɪ/",
+      "category": "verb",
+      "frequency": 28,
+      "examples": [
+        {
+          "en": "What did you say?",
+          "pt": "O que você disse?"
+        },
+        {
+          "en": "I have something to say.",
+          "pt": "Tenho algo a dizer."
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "word": "her",
+      "translation": "ela, dela",
+      "pronunciation": "/hɜːr/",
+      "category": "pronoun",
+      "frequency": 29,
+      "examples": [
+        {
+          "en": "I love her.",
+          "pt": "Eu a amo."
+        },
+        {
+          "en": "This is her house.",
+          "pt": "Esta é a casa dela."
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "word": "she",
+      "translation": "ela",
+      "pronunciation": "/ʃiː/",
+      "category": "pronoun",
+      "frequency": 30,
+      "examples": [
+        {
+          "en": "She is beautiful.",
+          "pt": "Ela é linda."
+        },
+        {
+          "en": "She speaks English.",
+          "pt": "Ela fala inglês."
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "word": "or",
+      "translation": "ou",
+      "pronunciation": "/ɔːr/",
+      "category": "conjunction",
+      "frequency": 31,
+      "examples": [
+        {
+          "en": "Yes or no?",
+          "pt": "Sim ou não?"
+        },
+        {
+          "en": "Coffee or tea?",
+          "pt": "Café ou chá?"
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "word": "an",
+      "translation": "um, uma",
+      "pronunciation": "/æn/",
+      "category": "article",
+      "frequency": 32,
+      "examples": [
+        {
+          "en": "An apple a day.",
+          "pt": "Uma maçã por dia."
+        },
+        {
+          "en": "I need an answer.",
+          "pt": "Preciso de uma resposta."
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "word": "will",
+      "translation": "irá, vai (futuro)",
+      "pronunciation": "/wɪl/",
+      "category": "verb",
+      "frequency": 33,
+      "examples": [
+        {
+          "en": "I will help you.",
+          "pt": "Eu vou te ajudar."
+        },
+        {
+          "en": "It will be fine.",
+          "pt": "Vai ficar tudo bem."
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "word": "my",
+      "translation": "meu, minha",
+      "pronunciation": "/maɪ/",
+      "category": "pronoun",
+      "frequency": 34,
+      "examples": [
+        {
+          "en": "This is my life.",
+          "pt": "Esta é minha vida."
+        },
+        {
+          "en": "My name is...",
+          "pt": "Meu nome é..."
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "word": "one",
+      "translation": "um, uma",
+      "pronunciation": "/wʌn/",
+      "category": "number",
+      "frequency": 35,
+      "examples": [
+        {
+          "en": "One day at a time.",
+          "pt": "Um dia de cada vez."
+        },
+        {
+          "en": "I need one more.",
+          "pt": "Preciso de mais um."
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "word": "all",
+      "translation": "todo, tudo",
+      "pronunciation": "/ɔːl/",
+      "category": "adjective",
+      "frequency": 36,
+      "examples": [
+        {
+          "en": "All you need is love.",
+          "pt": "Tudo que você precisa é amor."
+        },
+        {
+          "en": "That's all.",
+          "pt": "Isso é tudo."
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "word": "would",
+      "translation": "iria, gostaria",
+      "pronunciation": "/wʊd/",
+      "category": "verb",
+      "frequency": 37,
+      "examples": [
+        {
+          "en": "I would like some water.",
+          "pt": "Eu gostaria de água."
+        },
+        {
+          "en": "What would you do?",
+          "pt": "O que você faria?"
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "word": "there",
+      "translation": "lá, ali",
+      "pronunciation": "/ðeər/",
+      "category": "adverb",
+      "frequency": 38,
+      "examples": [
+        {
+          "en": "There is a problem.",
+          "pt": "Há um problema."
+        },
+        {
+          "en": "Go over there.",
+          "pt": "Vá até lá."
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "word": "their",
+      "translation": "deles, delas",
+      "pronunciation": "/ðeər/",
+      "category": "pronoun",
+      "frequency": 39,
+      "examples": [
+        {
+          "en": "Their house is big.",
+          "pt": "A casa deles é grande."
+        },
+        {
+          "en": "It's their choice.",
+          "pt": "É a escolha deles."
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "word": "what",
+      "translation": "o que, qual",
+      "pronunciation": "/wɒt/",
+      "category": "pronoun",
+      "frequency": 40,
+      "examples": [
+        {
+          "en": "What is your name?",
+          "pt": "Qual é o seu nome?"
+        },
+        {
+          "en": "What happened?",
+          "pt": "O que aconteceu?"
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "word": "so",
+      "translation": "então, tão",
+      "pronunciation": "/səʊ/",
+      "category": "adverb",
+      "frequency": 41,
+      "examples": [
+        {
+          "en": "So what?",
+          "pt": "E daí?"
+        },
+        {
+          "en": "I'm so happy.",
+          "pt": "Estou tão feliz."
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "word": "up",
+      "translation": "para cima",
+      "pronunciation": "/ʌp/",
+      "category": "adverb",
+      "frequency": 42,
+      "examples": [
+        {
+          "en": "Wake up!",
+          "pt": "Acorde!"
+        },
+        {
+          "en": "Look up at the sky.",
+          "pt": "Olhe para o céu."
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "word": "out",
+      "translation": "fora",
+      "pronunciation": "/aʊt/",
+      "category": "adverb",
+      "frequency": 43,
+      "examples": [
+        {
+          "en": "Get out!",
+          "pt": "Saia!"
+        },
+        {
+          "en": "I'm going out.",
+          "pt": "Estou saindo."
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "word": "if",
+      "translation": "se",
+      "pronunciation": "/ɪf/",
+      "category": "conjunction",
+      "frequency": 44,
+      "examples": [
+        {
+          "en": "If you want.",
+          "pt": "Se você quiser."
+        },
+        {
+          "en": "What if I fail?",
+          "pt": "E se eu falhar?"
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "word": "about",
+      "translation": "sobre",
+      "pronunciation": "/əˈbaʊt/",
+      "category": "preposition",
+      "frequency": 45,
+      "examples": [
+        {
+          "en": "Tell me about yourself.",
+          "pt": "Me conte sobre você."
+        },
+        {
+          "en": "What about you?",
+          "pt": "E você?"
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "word": "who",
+      "translation": "quem",
+      "pronunciation": "/huː/",
+      "category": "pronoun",
+      "frequency": 46,
+      "examples": [
+        {
+          "en": "Who are you?",
+          "pt": "Quem é você?"
+        },
+        {
+          "en": "Who knows?",
+          "pt": "Quem sabe?"
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "word": "get",
+      "translation": "conseguir, obter",
+      "pronunciation": "/ɡet/",
+      "category": "verb",
+      "frequency": 47,
+      "examples": [
+        {
+          "en": "I need to get some sleep.",
+          "pt": "Preciso dormir um pouco."
+        },
+        {
+          "en": "Get ready!",
+          "pt": "Prepare-se!"
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "word": "which",
+      "translation": "qual, que",
+      "pronunciation": "/wɪtʃ/",
+      "category": "pronoun",
+      "frequency": 48,
+      "examples": [
+        {
+          "en": "Which one do you want?",
+          "pt": "Qual você quer?"
+        },
+        {
+          "en": "The book which I read.",
+          "pt": "O livro que eu li."
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "word": "go",
+      "translation": "ir",
+      "pronunciation": "/ɡəʊ/",
+      "category": "verb",
+      "frequency": 49,
+      "examples": [
+        {
+          "en": "Let's go!",
+          "pt": "Vamos!"
+        },
+        {
+          "en": "Where do you want to go?",
+          "pt": "Onde você quer ir?"
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "word": "me",
+      "translation": "me, mim",
+      "pronunciation": "/miː/",
+      "category": "pronoun",
+      "frequency": 50,
+      "examples": [
+        {
+          "en": "Help me!",
+          "pt": "Me ajude!"
+        },
+        {
+          "en": "Give it to me.",
+          "pt": "Dê isso para mim."
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "word": "when",
+      "translation": "quando",
+      "pronunciation": "/wen/",
+      "category": "adverb",
+      "frequency": 51,
+      "examples": [
+        {
+          "en": "When will you arrive?",
+          "pt": "Quando você vai chegar?"
+        },
+        {
+          "en": "I remember when...",
+          "pt": "Eu lembro quando..."
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "word": "make",
+      "translation": "fazer, criar",
+      "pronunciation": "/meɪk/",
+      "category": "verb",
+      "frequency": 52,
+      "examples": [
+        {
+          "en": "Make a wish.",
+          "pt": "Faça um pedido."
+        },
+        {
+          "en": "You make me happy.",
+          "pt": "Você me faz feliz."
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "word": "can",
+      "translation": "poder, conseguir",
+      "pronunciation": "/kæn/",
+      "category": "verb",
+      "frequency": 53,
+      "examples": [
+        {
+          "en": "I can do it.",
+          "pt": "Eu consigo fazer isso."
+        },
+        {
+          "en": "Can you help me?",
+          "pt": "Você pode me ajudar?"
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "word": "like",
+      "translation": "gostar, como",
+      "pronunciation": "/laɪk/",
+      "category": "verb",
+      "frequency": 54,
+      "examples": [
+        {
+          "en": "I like pizza.",
+          "pt": "Eu gosto de pizza."
+        },
+        {
+          "en": "It looks like rain.",
+          "pt": "Parece que vai chover."
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "word": "time",
+      "translation": "tempo, hora",
+      "pronunciation": "/taɪm/",
+      "category": "noun",
+      "frequency": 55,
+      "examples": [
+        {
+          "en": "What time is it?",
+          "pt": "Que horas são?"
+        },
+        {
+          "en": "Time flies.",
+          "pt": "O tempo voa."
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "word": "no",
+      "translation": "não, nenhum",
+      "pronunciation": "/nəʊ/",
+      "category": "adverb",
+      "frequency": 56,
+      "examples": [
+        {
+          "en": "No problem.",
+          "pt": "Sem problema."
+        },
+        {
+          "en": "I have no idea.",
+          "pt": "Não tenho ideia."
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "word": "just",
+      "translation": "apenas, só",
+      "pronunciation": "/dʒʌst/",
+      "category": "adverb",
+      "frequency": 57,
+      "examples": [
+        {
+          "en": "Just do it.",
+          "pt": "Apenas faça."
+        },
+        {
+          "en": "I just arrived.",
+          "pt": "Acabei de chegar."
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "word": "him",
+      "translation": "ele, o",
+      "pronunciation": "/hɪm/",
+      "category": "pronoun",
+      "frequency": 58,
+      "examples": [
+        {
+          "en": "Tell him the truth.",
+          "pt": "Diga a verdade a ele."
+        },
+        {
+          "en": "I saw him yesterday.",
+          "pt": "Eu o vi ontem."
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "word": "know",
+      "translation": "saber, conhecer",
+      "pronunciation": "/nəʊ/",
+      "category": "verb",
+      "frequency": 59,
+      "examples": [
+        {
+          "en": "I know the answer.",
+          "pt": "Eu sei a resposta."
+        },
+        {
+          "en": "Do you know him?",
+          "pt": "Você o conhece?"
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "word": "take",
+      "translation": "pegar, levar",
+      "pronunciation": "/teɪk/",
+      "category": "verb",
+      "frequency": 60,
+      "examples": [
+        {
+          "en": "Take your time.",
+          "pt": "Não tenha pressa."
+        },
+        {
+          "en": "Take a break.",
+          "pt": "Faça uma pausa."
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "word": "people",
+      "translation": "pessoas",
+      "pronunciation": "/ˈpiːpl/",
+      "category": "noun",
+      "frequency": 61,
+      "examples": [
+        {
+          "en": "People are amazing.",
+          "pt": "As pessoas são incríveis."
+        },
+        {
+          "en": "Many people came.",
+          "pt": "Muitas pessoas vieram."
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "word": "into",
+      "translation": "para dentro de",
+      "pronunciation": "/ˈɪntuː/",
+      "category": "preposition",
+      "frequency": 62,
+      "examples": [
+        {
+          "en": "Come into my office.",
+          "pt": "Entre no meu escritório."
+        },
+        {
+          "en": "Turn water into wine.",
+          "pt": "Transformar água em vinho."
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "word": "year",
+      "translation": "ano",
+      "pronunciation": "/jɪər/",
+      "category": "noun",
+      "frequency": 63,
+      "examples": [
+        {
+          "en": "Happy New Year!",
+          "pt": "Feliz Ano Novo!"
+        },
+        {
+          "en": "Last year was great.",
+          "pt": "O ano passado foi ótimo."
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "word": "your",
+      "translation": "seu, sua",
+      "pronunciation": "/jɔːr/",
+      "category": "pronoun",
+      "frequency": 64,
+      "examples": [
+        {
+          "en": "What's your name?",
+          "pt": "Qual é o seu nome?"
+        },
+        {
+          "en": "Follow your dreams.",
+          "pt": "Siga seus sonhos."
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "word": "good",
+      "translation": "bom, boa",
+      "pronunciation": "/ɡʊd/",
+      "category": "adjective",
+      "frequency": 65,
+      "examples": [
+        {
+          "en": "Good morning!",
+          "pt": "Bom dia!"
+        },
+        {
+          "en": "That's a good idea.",
+          "pt": "Essa é uma boa ideia."
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "word": "some",
+      "translation": "algum, alguns",
+      "pronunciation": "/sʌm/",
+      "category": "pronoun",
+      "frequency": 66,
+      "examples": [
+        {
+          "en": "I need some help.",
+          "pt": "Preciso de alguma ajuda."
+        },
+        {
+          "en": "Some people say...",
+          "pt": "Algumas pessoas dizem..."
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "word": "could",
+      "translation": "poderia",
+      "pronunciation": "/kʊd/",
+      "category": "verb",
+      "frequency": 67,
+      "examples": [
+        {
+          "en": "Could you help me?",
+          "pt": "Você poderia me ajudar?"
+        },
+        {
+          "en": "I could be wrong.",
+          "pt": "Eu poderia estar errado."
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "word": "them",
+      "translation": "eles, elas, os, as",
+      "pronunciation": "/ðem/",
+      "category": "pronoun",
+      "frequency": 68,
+      "examples": [
+        {
+          "en": "I love them.",
+          "pt": "Eu os amo."
+        },
+        {
+          "en": "Tell them the news.",
+          "pt": "Conte a novidade a eles."
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "word": "see",
+      "translation": "ver",
+      "pronunciation": "/siː/",
+      "category": "verb",
+      "frequency": 69,
+      "examples": [
+        {
+          "en": "I can see you.",
+          "pt": "Eu posso te ver."
+        },
+        {
+          "en": "See you later!",
+          "pt": "Até mais!"
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "word": "other",
+      "translation": "outro, outra",
+      "pronunciation": "/ˈʌðər/",
+      "category": "adjective",
+      "frequency": 70,
+      "examples": [
+        {
+          "en": "The other day...",
+          "pt": "No outro dia..."
+        },
+        {
+          "en": "Is there any other option?",
+          "pt": "Há outra opção?"
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "word": "than",
+      "translation": "do que",
+      "pronunciation": "/ðæn/",
+      "category": "conjunction",
+      "frequency": 71,
+      "examples": [
+        {
+          "en": "Better than ever.",
+          "pt": "Melhor do que nunca."
+        },
+        {
+          "en": "More than enough.",
+          "pt": "Mais do que suficiente."
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "word": "then",
+      "translation": "então, depois",
+      "pronunciation": "/ðen/",
+      "category": "adverb",
+      "frequency": 72,
+      "examples": [
+        {
+          "en": "And then what?",
+          "pt": "E depois?"
+        },
+        {
+          "en": "See you then.",
+          "pt": "Até lá então."
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "word": "now",
+      "translation": "agora",
+      "pronunciation": "/naʊ/",
+      "category": "adverb",
+      "frequency": 73,
+      "examples": [
+        {
+          "en": "Do it now!",
+          "pt": "Faça agora!"
+        },
+        {
+          "en": "Right now.",
+          "pt": "Agora mesmo."
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "word": "look",
+      "translation": "olhar",
+      "pronunciation": "/lʊk/",
+      "category": "verb",
+      "frequency": 74,
+      "examples": [
+        {
+          "en": "Look at this!",
+          "pt": "Olhe isso!"
+        },
+        {
+          "en": "You look great.",
+          "pt": "Você está ótimo."
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "word": "only",
+      "translation": "apenas, só",
+      "pronunciation": "/ˈəʊnli/",
+      "category": "adverb",
+      "frequency": 75,
+      "examples": [
+        {
+          "en": "Only you.",
+          "pt": "Só você."
+        },
+        {
+          "en": "I only have one.",
+          "pt": "Eu só tenho um."
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "word": "come",
+      "translation": "vir",
+      "pronunciation": "/kʌm/",
+      "category": "verb",
+      "frequency": 76,
+      "examples": [
+        {
+          "en": "Come here!",
+          "pt": "Venha aqui!"
+        },
+        {
+          "en": "Dreams come true.",
+          "pt": "Sonhos se realizam."
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "word": "its",
+      "translation": "seu, sua (neutro)",
+      "pronunciation": "/ɪts/",
+      "category": "pronoun",
+      "frequency": 77,
+      "examples": [
+        {
+          "en": "The cat licked its paw.",
+          "pt": "O gato lambeu sua pata."
+        },
+        {
+          "en": "The company and its employees.",
+          "pt": "A empresa e seus funcionários."
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "word": "over",
+      "translation": "sobre, acabado",
+      "pronunciation": "/ˈəʊvər/",
+      "category": "preposition",
+      "frequency": 78,
+      "examples": [
+        {
+          "en": "Game over.",
+          "pt": "Fim de jogo."
+        },
+        {
+          "en": "Jump over the fence.",
+          "pt": "Pule a cerca."
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "word": "think",
+      "translation": "pensar",
+      "pronunciation": "/θɪŋk/",
+      "category": "verb",
+      "frequency": 79,
+      "examples": [
+        {
+          "en": "I think so.",
+          "pt": "Eu acho que sim."
+        },
+        {
+          "en": "Think about it.",
+          "pt": "Pense nisso."
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "word": "also",
+      "translation": "também",
+      "pronunciation": "/ˈɔːlsəʊ/",
+      "category": "adverb",
+      "frequency": 80,
+      "examples": [
+        {
+          "en": "I also want to go.",
+          "pt": "Eu também quero ir."
+        },
+        {
+          "en": "She's also a doctor.",
+          "pt": "Ela também é médica."
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "word": "back",
+      "translation": "voltar, costas",
+      "pronunciation": "/bæk/",
+      "category": "adverb",
+      "frequency": 81,
+      "examples": [
+        {
+          "en": "I'll be back.",
+          "pt": "Eu voltarei."
+        },
+        {
+          "en": "Go back home.",
+          "pt": "Volte para casa."
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "word": "after",
+      "translation": "depois",
+      "pronunciation": "/ˈɑːftər/",
+      "category": "preposition",
+      "frequency": 82,
+      "examples": [
+        {
+          "en": "After you.",
+          "pt": "Depois de você."
+        },
+        {
+          "en": "See you after class.",
+          "pt": "Te vejo depois da aula."
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "word": "use",
+      "translation": "usar",
+      "pronunciation": "/juːz/",
+      "category": "verb",
+      "frequency": 83,
+      "examples": [
+        {
+          "en": "Can I use your phone?",
+          "pt": "Posso usar seu telefone?"
+        },
+        {
+          "en": "Use your imagination.",
+          "pt": "Use sua imaginação."
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "word": "two",
+      "translation": "dois",
+      "pronunciation": "/tuː/",
+      "category": "number",
+      "frequency": 84,
+      "examples": [
+        {
+          "en": "Two is better than one.",
+          "pt": "Dois é melhor que um."
+        },
+        {
+          "en": "I have two brothers.",
+          "pt": "Tenho dois irmãos."
+        }
+      ]
+    },
+    {
+      "id": 85,
+      "word": "how",
+      "translation": "como",
+      "pronunciation": "/haʊ/",
+      "category": "adverb",
+      "frequency": 85,
+      "examples": [
+        {
+          "en": "How are you?",
+          "pt": "Como você está?"
+        },
+        {
+          "en": "How does it work?",
+          "pt": "Como funciona?"
+        }
+      ]
+    },
+    {
+      "id": 86,
+      "word": "our",
+      "translation": "nosso, nossa",
+      "pronunciation": "/aʊər/",
+      "category": "pronoun",
+      "frequency": 86,
+      "examples": [
+        {
+          "en": "This is our house.",
+          "pt": "Esta é nossa casa."
+        },
+        {
+          "en": "Our team won.",
+          "pt": "Nosso time ganhou."
+        }
+      ]
+    },
+    {
+      "id": 87,
+      "word": "work",
+      "translation": "trabalho, trabalhar",
+      "pronunciation": "/wɜːk/",
+      "category": "noun",
+      "frequency": 87,
+      "examples": [
+        {
+          "en": "I love my work.",
+          "pt": "Amo meu trabalho."
+        },
+        {
+          "en": "Hard work pays off.",
+          "pt": "Trabalho duro compensa."
+        }
+      ]
+    },
+    {
+      "id": 88,
+      "word": "first",
+      "translation": "primeiro",
+      "pronunciation": "/fɜːst/",
+      "category": "adjective",
+      "frequency": 88,
+      "examples": [
+        {
+          "en": "First things first.",
+          "pt": "Primeiro o mais importante."
+        },
+        {
+          "en": "My first love.",
+          "pt": "Meu primeiro amor."
+        }
+      ]
+    },
+    {
+      "id": 89,
+      "word": "well",
+      "translation": "bem",
+      "pronunciation": "/wel/",
+      "category": "adverb",
+      "frequency": 89,
+      "examples": [
+        {
+          "en": "Well done!",
+          "pt": "Muito bem!"
+        },
+        {
+          "en": "I feel well.",
+          "pt": "Me sinto bem."
+        }
+      ]
+    },
+    {
+      "id": 90,
+      "word": "way",
+      "translation": "caminho, forma",
+      "pronunciation": "/weɪ/",
+      "category": "noun",
+      "frequency": 90,
+      "examples": [
+        {
+          "en": "This is the way.",
+          "pt": "Este é o caminho."
+        },
+        {
+          "en": "No way!",
+          "pt": "De jeito nenhum!"
+        }
+      ]
+    },
+    {
+      "id": 91,
+      "word": "even",
+      "translation": "mesmo, até",
+      "pronunciation": "/ˈiːvən/",
+      "category": "adverb",
+      "frequency": 91,
+      "examples": [
+        {
+          "en": "Even I can do it.",
+          "pt": "Até eu consigo fazer."
+        },
+        {
+          "en": "Not even close.",
+          "pt": "Nem perto."
+        }
+      ]
+    },
+    {
+      "id": 92,
+      "word": "new",
+      "translation": "novo, nova",
+      "pronunciation": "/njuː/",
+      "category": "adjective",
+      "frequency": 92,
+      "examples": [
+        {
+          "en": "I got a new car.",
+          "pt": "Comprei um carro novo."
+        },
+        {
+          "en": "What's new?",
+          "pt": "O que há de novo?"
+        }
+      ]
+    },
+    {
+      "id": 93,
+      "word": "want",
+      "translation": "querer",
+      "pronunciation": "/wɒnt/",
+      "category": "verb",
+      "frequency": 93,
+      "examples": [
+        {
+          "en": "I want to learn.",
+          "pt": "Eu quero aprender."
+        },
+        {
+          "en": "What do you want?",
+          "pt": "O que você quer?"
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "word": "because",
+      "translation": "porque",
+      "pronunciation": "/bɪˈkɒz/",
+      "category": "conjunction",
+      "frequency": 94,
+      "examples": [
+        {
+          "en": "Because I love you.",
+          "pt": "Porque eu te amo."
+        },
+        {
+          "en": "I stayed because of you.",
+          "pt": "Fiquei por sua causa."
+        }
+      ]
+    },
+    {
+      "id": 95,
+      "word": "any",
+      "translation": "qualquer, algum",
+      "pronunciation": "/ˈeni/",
+      "category": "pronoun",
+      "frequency": 95,
+      "examples": [
+        {
+          "en": "Do you have any questions?",
+          "pt": "Você tem alguma pergunta?"
+        },
+        {
+          "en": "Any time.",
+          "pt": "A qualquer momento."
+        }
+      ]
+    },
+    {
+      "id": 96,
+      "word": "these",
+      "translation": "estes, estas",
+      "pronunciation": "/ðiːz/",
+      "category": "pronoun",
+      "frequency": 96,
+      "examples": [
+        {
+          "en": "These are my friends.",
+          "pt": "Estes são meus amigos."
+        },
+        {
+          "en": "I love these shoes.",
+          "pt": "Amo esses sapatos."
+        }
+      ]
+    },
+    {
+      "id": 97,
+      "word": "give",
+      "translation": "dar",
+      "pronunciation": "/ɡɪv/",
+      "category": "verb",
+      "frequency": 97,
+      "examples": [
+        {
+          "en": "Give me a chance.",
+          "pt": "Me dê uma chance."
+        },
+        {
+          "en": "Never give up.",
+          "pt": "Nunca desista."
+        }
+      ]
+    },
+    {
+      "id": 98,
+      "word": "day",
+      "translation": "dia",
+      "pronunciation": "/deɪ/",
+      "category": "noun",
+      "frequency": 98,
+      "examples": [
+        {
+          "en": "Have a nice day!",
+          "pt": "Tenha um bom dia!"
+        },
+        {
+          "en": "One day...",
+          "pt": "Um dia..."
+        }
+      ]
+    },
+    {
+      "id": 99,
+      "word": "most",
+      "translation": "mais, maioria",
+      "pronunciation": "/məʊst/",
+      "category": "adverb",
+      "frequency": 99,
+      "examples": [
+        {
+          "en": "Most people agree.",
+          "pt": "A maioria das pessoas concorda."
+        },
+        {
+          "en": "The most important thing.",
+          "pt": "A coisa mais importante."
+        }
+      ]
+    },
+    {
+      "id": 100,
+      "word": "us",
+      "translation": "nós",
+      "pronunciation": "/ʌs/",
+      "category": "pronoun",
+      "frequency": 100,
+      "examples": [
+        {
+          "en": "Join us!",
+          "pt": "Junte-se a nós!"
+        },
+        {
+          "en": "It's between us.",
+          "pt": "É entre nós."
+        }
+      ]
+    },
+    {
+      "id": 101,
+      "word": "love",
+      "translation": "amor, amar",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 101,
+      "examples": [
+        {
+          "en": "I love you.",
+          "pt": "Eu te amo."
+        },
+        {
+          "en": "Love is all you need.",
+          "pt": "Amor é tudo que você precisa."
+        }
+      ]
+    },
+    {
+      "id": 102,
+      "word": "life",
+      "translation": "vida",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 102,
+      "examples": [
+        {
+          "en": "Life is beautiful.",
+          "pt": "A vida é bela."
+        },
+        {
+          "en": "That's life.",
+          "pt": "Isso é a vida."
+        }
+      ]
+    },
+    {
+      "id": 103,
+      "word": "need",
+      "translation": "precisar, necessidade",
+      "pronunciation": "/.../ ",
+      "category": "verb",
+      "frequency": 103,
+      "examples": [
+        {
+          "en": "I need help.",
+          "pt": "Preciso de ajuda."
+        },
+        {
+          "en": "All you need is love.",
+          "pt": "Tudo que você precisa é amor."
+        }
+      ]
+    },
+    {
+      "id": 104,
+      "word": "find",
+      "translation": "encontrar",
+      "pronunciation": "/.../ ",
+      "category": "verb",
+      "frequency": 104,
+      "examples": [
+        {
+          "en": "I can't find my keys.",
+          "pt": "Não consigo achar minhas chaves."
+        },
+        {
+          "en": "Find your passion.",
+          "pt": "Encontre sua paixão."
+        }
+      ]
+    },
+    {
+      "id": 105,
+      "word": "here",
+      "translation": "aqui",
+      "pronunciation": "/.../ ",
+      "category": "adverb",
+      "frequency": 105,
+      "examples": [
+        {
+          "en": "Come here!",
+          "pt": "Venha aqui!"
+        },
+        {
+          "en": "I'm here for you.",
+          "pt": "Estou aqui por você."
+        }
+      ]
+    },
+    {
+      "id": 106,
+      "word": "thing",
+      "translation": "coisa",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 106,
+      "examples": [
+        {
+          "en": "The thing is...",
+          "pt": "A questão é..."
+        },
+        {
+          "en": "One more thing.",
+          "pt": "Mais uma coisa."
+        }
+      ]
+    },
+    {
+      "id": 107,
+      "word": "great",
+      "translation": "ótimo, grande",
+      "pronunciation": "/.../ ",
+      "category": "adjective",
+      "frequency": 107,
+      "examples": [
+        {
+          "en": "That's great!",
+          "pt": "Isso é ótimo!"
+        },
+        {
+          "en": "A great opportunity.",
+          "pt": "Uma grande oportunidade."
+        }
+      ]
+    },
+    {
+      "id": 108,
+      "word": "man",
+      "translation": "homem",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 108,
+      "examples": [
+        {
+          "en": "He's a good man.",
+          "pt": "Ele é um bom homem."
+        },
+        {
+          "en": "Man and woman.",
+          "pt": "Homem e mulher."
+        }
+      ]
+    },
+    {
+      "id": 109,
+      "word": "world",
+      "translation": "mundo",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 109,
+      "examples": [
+        {
+          "en": "Around the world.",
+          "pt": "Ao redor do mundo."
+        },
+        {
+          "en": "The whole world.",
+          "pt": "O mundo inteiro."
+        }
+      ]
+    },
+    {
+      "id": 110,
+      "word": "hand",
+      "translation": "mão",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 110,
+      "examples": [
+        {
+          "en": "Give me your hand.",
+          "pt": "Me dê sua mão."
+        },
+        {
+          "en": "On the other hand.",
+          "pt": "Por outro lado."
+        }
+      ]
+    },
+    {
+      "id": 111,
+      "word": "part",
+      "translation": "parte",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 111,
+      "examples": [
+        {
+          "en": "Part of the plan.",
+          "pt": "Parte do plano."
+        },
+        {
+          "en": "The best part.",
+          "pt": "A melhor parte."
+        }
+      ]
+    },
+    {
+      "id": 112,
+      "word": "place",
+      "translation": "lugar",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 112,
+      "examples": [
+        {
+          "en": "This is the place.",
+          "pt": "Este é o lugar."
+        },
+        {
+          "en": "A nice place.",
+          "pt": "Um lugar agradável."
+        }
+      ]
+    },
+    {
+      "id": 113,
+      "word": "case",
+      "translation": "caso",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 113,
+      "examples": [
+        {
+          "en": "In that case...",
+          "pt": "Nesse caso..."
+        },
+        {
+          "en": "Just in case.",
+          "pt": "Por precaução."
+        }
+      ]
+    },
+    {
+      "id": 114,
+      "word": "week",
+      "translation": "semana",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 114,
+      "examples": [
+        {
+          "en": "See you next week.",
+          "pt": "Te vejo semana que vem."
+        },
+        {
+          "en": "Last week.",
+          "pt": "Semana passada."
+        }
+      ]
+    },
+    {
+      "id": 115,
+      "word": "company",
+      "translation": "empresa",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 115,
+      "examples": [
+        {
+          "en": "I work for a company.",
+          "pt": "Trabalho para uma empresa."
+        },
+        {
+          "en": "Good company.",
+          "pt": "Boa companhia."
+        }
+      ]
+    },
+    {
+      "id": 116,
+      "word": "system",
+      "translation": "sistema",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 116,
+      "examples": [
+        {
+          "en": "The system is down.",
+          "pt": "O sistema está fora."
+        },
+        {
+          "en": "A new system.",
+          "pt": "Um novo sistema."
+        }
+      ]
+    },
+    {
+      "id": 117,
+      "word": "program",
+      "translation": "programa",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 117,
+      "examples": [
+        {
+          "en": "A TV program.",
+          "pt": "Um programa de TV."
+        },
+        {
+          "en": "Computer program.",
+          "pt": "Programa de computador."
+        }
+      ]
+    },
+    {
+      "id": 118,
+      "word": "question",
+      "translation": "pergunta",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 118,
+      "examples": [
+        {
+          "en": "Good question!",
+          "pt": "Boa pergunta!"
+        },
+        {
+          "en": "Any questions?",
+          "pt": "Alguma pergunta?"
+        }
+      ]
+    },
+    {
+      "id": 119,
+      "word": "government",
+      "translation": "governo",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 119,
+      "examples": [
+        {
+          "en": "The government decided.",
+          "pt": "O governo decidiu."
+        },
+        {
+          "en": "Local government.",
+          "pt": "Governo local."
+        }
+      ]
+    },
+    {
+      "id": 120,
+      "word": "number",
+      "translation": "número",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 120,
+      "examples": [
+        {
+          "en": "What's your number?",
+          "pt": "Qual é seu número?"
+        },
+        {
+          "en": "A large number.",
+          "pt": "Um grande número."
+        }
+      ]
+    },
+    {
+      "id": 121,
+      "word": "night",
+      "translation": "noite",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 121,
+      "examples": [
+        {
+          "en": "Good night!",
+          "pt": "Boa noite!"
+        },
+        {
+          "en": "Last night.",
+          "pt": "Ontem à noite."
+        }
+      ]
+    },
+    {
+      "id": 122,
+      "word": "point",
+      "translation": "ponto",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 122,
+      "examples": [
+        {
+          "en": "Good point!",
+          "pt": "Bom ponto!"
+        },
+        {
+          "en": "The main point.",
+          "pt": "O ponto principal."
+        }
+      ]
+    },
+    {
+      "id": 123,
+      "word": "home",
+      "translation": "casa, lar",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 123,
+      "examples": [
+        {
+          "en": "I'm going home.",
+          "pt": "Estou indo para casa."
+        },
+        {
+          "en": "Home sweet home.",
+          "pt": "Lar doce lar."
+        }
+      ]
+    },
+    {
+      "id": 124,
+      "word": "water",
+      "translation": "água",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 124,
+      "examples": [
+        {
+          "en": "I need water.",
+          "pt": "Preciso de água."
+        },
+        {
+          "en": "Clean water.",
+          "pt": "Água limpa."
+        }
+      ]
+    },
+    {
+      "id": 125,
+      "word": "room",
+      "translation": "quarto, sala",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 125,
+      "examples": [
+        {
+          "en": "My room is small.",
+          "pt": "Meu quarto é pequeno."
+        },
+        {
+          "en": "Living room.",
+          "pt": "Sala de estar."
+        }
+      ]
+    },
+    {
+      "id": 126,
+      "word": "mother",
+      "translation": "mãe",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 126,
+      "examples": [
+        {
+          "en": "My mother loves me.",
+          "pt": "Minha mãe me ama."
+        },
+        {
+          "en": "Mother's Day.",
+          "pt": "Dia das Mães."
+        }
+      ]
+    },
+    {
+      "id": 127,
+      "word": "area",
+      "translation": "área",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 127,
+      "examples": [
+        {
+          "en": "This area is dangerous.",
+          "pt": "Esta área é perigosa."
+        },
+        {
+          "en": "Residential area.",
+          "pt": "Área residencial."
+        }
+      ]
+    },
+    {
+      "id": 128,
+      "word": "money",
+      "translation": "dinheiro",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 128,
+      "examples": [
+        {
+          "en": "Money isn't everything.",
+          "pt": "Dinheiro não é tudo."
+        },
+        {
+          "en": "Save money.",
+          "pt": "Economizar dinheiro."
+        }
+      ]
+    },
+    {
+      "id": 129,
+      "word": "story",
+      "translation": "história",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 129,
+      "examples": [
+        {
+          "en": "Tell me a story.",
+          "pt": "Me conte uma história."
+        },
+        {
+          "en": "A true story.",
+          "pt": "Uma história verdadeira."
+        }
+      ]
+    },
+    {
+      "id": 130,
+      "word": "fact",
+      "translation": "fato",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 130,
+      "examples": [
+        {
+          "en": "In fact...",
+          "pt": "Na verdade..."
+        },
+        {
+          "en": "It's a fact.",
+          "pt": "É um fato."
+        }
+      ]
+    },
+    {
+      "id": 131,
+      "word": "month",
+      "translation": "mês",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 131,
+      "examples": [
+        {
+          "en": "Next month.",
+          "pt": "Mês que vem."
+        },
+        {
+          "en": "Last month.",
+          "pt": "Mês passado."
+        }
+      ]
+    },
+    {
+      "id": 132,
+      "word": "lot",
+      "translation": "muito, lote",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 132,
+      "examples": [
+        {
+          "en": "A lot of people.",
+          "pt": "Muitas pessoas."
+        },
+        {
+          "en": "Thanks a lot!",
+          "pt": "Muito obrigado!"
+        }
+      ]
+    },
+    {
+      "id": 133,
+      "word": "right",
+      "translation": "certo, direito",
+      "pronunciation": "/.../ ",
+      "category": "adjective",
+      "frequency": 133,
+      "examples": [
+        {
+          "en": "You're right.",
+          "pt": "Você está certo."
+        },
+        {
+          "en": "Turn right.",
+          "pt": "Vire à direita."
+        }
+      ]
+    },
+    {
+      "id": 134,
+      "word": "study",
+      "translation": "estudar, estudo",
+      "pronunciation": "/.../ ",
+      "category": "verb",
+      "frequency": 134,
+      "examples": [
+        {
+          "en": "I study English.",
+          "pt": "Eu estudo inglês."
+        },
+        {
+          "en": "A new study.",
+          "pt": "Um novo estudo."
+        }
+      ]
+    },
+    {
+      "id": 135,
+      "word": "book",
+      "translation": "livro",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 135,
+      "examples": [
+        {
+          "en": "I love this book.",
+          "pt": "Amo este livro."
+        },
+        {
+          "en": "Read a book.",
+          "pt": "Ler um livro."
+        }
+      ]
+    },
+    {
+      "id": 136,
+      "word": "eye",
+      "translation": "olho",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 136,
+      "examples": [
+        {
+          "en": "Close your eyes.",
+          "pt": "Feche seus olhos."
+        },
+        {
+          "en": "Blue eyes.",
+          "pt": "Olhos azuis."
+        }
+      ]
+    },
+    {
+      "id": 137,
+      "word": "job",
+      "translation": "emprego, trabalho",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 137,
+      "examples": [
+        {
+          "en": "I got a new job.",
+          "pt": "Consegui um novo emprego."
+        },
+        {
+          "en": "Good job!",
+          "pt": "Bom trabalho!"
+        }
+      ]
+    },
+    {
+      "id": 138,
+      "word": "word",
+      "translation": "palavra",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 138,
+      "examples": [
+        {
+          "en": "What's the word?",
+          "pt": "Qual é a palavra?"
+        },
+        {
+          "en": "In other words.",
+          "pt": "Em outras palavras."
+        }
+      ]
+    },
+    {
+      "id": 139,
+      "word": "business",
+      "translation": "negócio",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 139,
+      "examples": [
+        {
+          "en": "Mind your own business.",
+          "pt": "Cuide da sua vida."
+        },
+        {
+          "en": "Business is good.",
+          "pt": "Os negócios vão bem."
+        }
+      ]
+    },
+    {
+      "id": 140,
+      "word": "issue",
+      "translation": "questão, problema",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 140,
+      "examples": [
+        {
+          "en": "That's the issue.",
+          "pt": "Essa é a questão."
+        },
+        {
+          "en": "No issue.",
+          "pt": "Sem problema."
+        }
+      ]
+    },
+    {
+      "id": 141,
+      "word": "side",
+      "translation": "lado",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 141,
+      "examples": [
+        {
+          "en": "On my side.",
+          "pt": "Do meu lado."
+        },
+        {
+          "en": "Both sides.",
+          "pt": "Ambos os lados."
+        }
+      ]
+    },
+    {
+      "id": 142,
+      "word": "kind",
+      "translation": "tipo, gentil",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 142,
+      "examples": [
+        {
+          "en": "What kind?",
+          "pt": "Que tipo?"
+        },
+        {
+          "en": "Be kind.",
+          "pt": "Seja gentil."
+        }
+      ]
+    },
+    {
+      "id": 143,
+      "word": "head",
+      "translation": "cabeça",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 143,
+      "examples": [
+        {
+          "en": "Use your head.",
+          "pt": "Use sua cabeça."
+        },
+        {
+          "en": "Head first.",
+          "pt": "De cabeça."
+        }
+      ]
+    },
+    {
+      "id": 144,
+      "word": "house",
+      "translation": "casa",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 144,
+      "examples": [
+        {
+          "en": "My house is big.",
+          "pt": "Minha casa é grande."
+        },
+        {
+          "en": "House party.",
+          "pt": "Festa em casa."
+        }
+      ]
+    },
+    {
+      "id": 145,
+      "word": "service",
+      "translation": "serviço",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 145,
+      "examples": [
+        {
+          "en": "Good service.",
+          "pt": "Bom serviço."
+        },
+        {
+          "en": "Customer service.",
+          "pt": "Atendimento ao cliente."
+        }
+      ]
+    },
+    {
+      "id": 146,
+      "word": "friend",
+      "translation": "amigo",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 146,
+      "examples": [
+        {
+          "en": "My best friend.",
+          "pt": "Meu melhor amigo."
+        },
+        {
+          "en": "Old friends.",
+          "pt": "Velhos amigos."
+        }
+      ]
+    },
+    {
+      "id": 147,
+      "word": "father",
+      "translation": "pai",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 147,
+      "examples": [
+        {
+          "en": "My father is tall.",
+          "pt": "Meu pai é alto."
+        },
+        {
+          "en": "Father's Day.",
+          "pt": "Dia dos Pais."
+        }
+      ]
+    },
+    {
+      "id": 148,
+      "word": "power",
+      "translation": "poder",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 148,
+      "examples": [
+        {
+          "en": "Power of love.",
+          "pt": "Poder do amor."
+        },
+        {
+          "en": "Electric power.",
+          "pt": "Energia elétrica."
+        }
+      ]
+    },
+    {
+      "id": 149,
+      "word": "hour",
+      "translation": "hora",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 149,
+      "examples": [
+        {
+          "en": "One hour later.",
+          "pt": "Uma hora depois."
+        },
+        {
+          "en": "Happy hour.",
+          "pt": "Happy hour."
+        }
+      ]
+    },
+    {
+      "id": 150,
+      "word": "game",
+      "translation": "jogo",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 150,
+      "examples": [
+        {
+          "en": "Let's play a game.",
+          "pt": "Vamos jogar um jogo."
+        },
+        {
+          "en": "Video game.",
+          "pt": "Videogame."
+        }
+      ]
+    },
+    {
+      "id": 151,
+      "word": "line",
+      "translation": "linha",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 151,
+      "examples": [
+        {
+          "en": "Wait in line.",
+          "pt": "Espere na fila."
+        },
+        {
+          "en": "The finish line.",
+          "pt": "A linha de chegada."
+        }
+      ]
+    },
+    {
+      "id": 152,
+      "word": "end",
+      "translation": "fim",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 152,
+      "examples": [
+        {
+          "en": "The end.",
+          "pt": "O fim."
+        },
+        {
+          "en": "In the end.",
+          "pt": "No final."
+        }
+      ]
+    },
+    {
+      "id": 153,
+      "word": "member",
+      "translation": "membro",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 153,
+      "examples": [
+        {
+          "en": "Team member.",
+          "pt": "Membro da equipe."
+        },
+        {
+          "en": "Family member.",
+          "pt": "Membro da família."
+        }
+      ]
+    },
+    {
+      "id": 154,
+      "word": "law",
+      "translation": "lei",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 154,
+      "examples": [
+        {
+          "en": "It's the law.",
+          "pt": "É a lei."
+        },
+        {
+          "en": "Break the law.",
+          "pt": "Quebrar a lei."
+        }
+      ]
+    },
+    {
+      "id": 155,
+      "word": "car",
+      "translation": "carro",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 155,
+      "examples": [
+        {
+          "en": "I have a car.",
+          "pt": "Eu tenho um carro."
+        },
+        {
+          "en": "New car.",
+          "pt": "Carro novo."
+        }
+      ]
+    },
+    {
+      "id": 156,
+      "word": "city",
+      "translation": "cidade",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 156,
+      "examples": [
+        {
+          "en": "Big city.",
+          "pt": "Cidade grande."
+        },
+        {
+          "en": "City life.",
+          "pt": "Vida na cidade."
+        }
+      ]
+    },
+    {
+      "id": 157,
+      "word": "almost",
+      "translation": "quase",
+      "pronunciation": "/.../ ",
+      "category": "adverb",
+      "frequency": 157,
+      "examples": [
+        {
+          "en": "Almost there.",
+          "pt": "Quase lá."
+        },
+        {
+          "en": "Almost done.",
+          "pt": "Quase pronto."
+        }
+      ]
+    },
+    {
+      "id": 158,
+      "word": "name",
+      "translation": "nome",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 158,
+      "examples": [
+        {
+          "en": "What's your name?",
+          "pt": "Qual é seu nome?"
+        },
+        {
+          "en": "My name is...",
+          "pt": "Meu nome é..."
+        }
+      ]
+    },
+    {
+      "id": 159,
+      "word": "always",
+      "translation": "sempre",
+      "pronunciation": "/.../ ",
+      "category": "adverb",
+      "frequency": 159,
+      "examples": [
+        {
+          "en": "I always try.",
+          "pt": "Eu sempre tento."
+        },
+        {
+          "en": "Always and forever.",
+          "pt": "Sempre e para sempre."
+        }
+      ]
+    },
+    {
+      "id": 160,
+      "word": "music",
+      "translation": "música",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 160,
+      "examples": [
+        {
+          "en": "I love music.",
+          "pt": "Eu amo música."
+        },
+        {
+          "en": "Play some music.",
+          "pt": "Toque uma música."
+        }
+      ]
+    },
+    {
+      "id": 161,
+      "word": "those",
+      "translation": "aqueles, aquelas",
+      "pronunciation": "/.../ ",
+      "category": "pronoun",
+      "frequency": 161,
+      "examples": [
+        {
+          "en": "Those are mine.",
+          "pt": "Aqueles são meus."
+        },
+        {
+          "en": "Those days.",
+          "pt": "Aqueles dias."
+        }
+      ]
+    },
+    {
+      "id": 162,
+      "word": "every",
+      "translation": "cada, todo",
+      "pronunciation": "/.../ ",
+      "category": "adjective",
+      "frequency": 162,
+      "examples": [
+        {
+          "en": "Every day.",
+          "pt": "Todo dia."
+        },
+        {
+          "en": "Every time.",
+          "pt": "Toda vez."
+        }
+      ]
+    },
+    {
+      "id": 163,
+      "word": "body",
+      "translation": "corpo",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 163,
+      "examples": [
+        {
+          "en": "Human body.",
+          "pt": "Corpo humano."
+        },
+        {
+          "en": "Body language.",
+          "pt": "Linguagem corporal."
+        }
+      ]
+    },
+    {
+      "id": 164,
+      "word": "young",
+      "translation": "jovem",
+      "pronunciation": "/.../ ",
+      "category": "adjective",
+      "frequency": 164,
+      "examples": [
+        {
+          "en": "Young people.",
+          "pt": "Pessoas jovens."
+        },
+        {
+          "en": "Stay young.",
+          "pt": "Fique jovem."
+        }
+      ]
+    },
+    {
+      "id": 165,
+      "word": "America",
+      "translation": "América",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 165,
+      "examples": [
+        {
+          "en": "North America.",
+          "pt": "América do Norte."
+        },
+        {
+          "en": "Made in America.",
+          "pt": "Feito na América."
+        }
+      ]
+    },
+    {
+      "id": 166,
+      "word": "important",
+      "translation": "importante",
+      "pronunciation": "/.../ ",
+      "category": "adjective",
+      "frequency": 166,
+      "examples": [
+        {
+          "en": "It's important.",
+          "pt": "É importante."
+        },
+        {
+          "en": "Very important.",
+          "pt": "Muito importante."
+        }
+      ]
+    },
+    {
+      "id": 167,
+      "word": "few",
+      "translation": "poucos",
+      "pronunciation": "/.../ ",
+      "category": "adjective",
+      "frequency": 167,
+      "examples": [
+        {
+          "en": "A few days.",
+          "pt": "Alguns dias."
+        },
+        {
+          "en": "Few people know.",
+          "pt": "Poucas pessoas sabem."
+        }
+      ]
+    },
+    {
+      "id": 168,
+      "word": "family",
+      "translation": "família",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 168,
+      "examples": [
+        {
+          "en": "My family.",
+          "pt": "Minha família."
+        },
+        {
+          "en": "Family time.",
+          "pt": "Tempo em família."
+        }
+      ]
+    },
+    {
+      "id": 169,
+      "word": "voice",
+      "translation": "voz",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 169,
+      "examples": [
+        {
+          "en": "Beautiful voice.",
+          "pt": "Voz bonita."
+        },
+        {
+          "en": "Raise your voice.",
+          "pt": "Levante sua voz."
+        }
+      ]
+    },
+    {
+      "id": 170,
+      "word": "since",
+      "translation": "desde",
+      "pronunciation": "/.../ ",
+      "category": "preposition",
+      "frequency": 170,
+      "examples": [
+        {
+          "en": "Since yesterday.",
+          "pt": "Desde ontem."
+        },
+        {
+          "en": "Since then.",
+          "pt": "Desde então."
+        }
+      ]
+    },
+    {
+      "id": 171,
+      "word": "against",
+      "translation": "contra",
+      "pronunciation": "/.../ ",
+      "category": "preposition",
+      "frequency": 171,
+      "examples": [
+        {
+          "en": "Against the rules.",
+          "pt": "Contra as regras."
+        },
+        {
+          "en": "Fight against.",
+          "pt": "Lutar contra."
+        }
+      ]
+    },
+    {
+      "id": 172,
+      "word": "ask",
+      "translation": "perguntar",
+      "pronunciation": "/.../ ",
+      "category": "verb",
+      "frequency": 172,
+      "examples": [
+        {
+          "en": "Can I ask you?",
+          "pt": "Posso te perguntar?"
+        },
+        {
+          "en": "Ask me anything.",
+          "pt": "Me pergunte qualquer coisa."
+        }
+      ]
+    },
+    {
+      "id": 173,
+      "word": "late",
+      "translation": "tarde, atrasado",
+      "pronunciation": "/.../ ",
+      "category": "adjective",
+      "frequency": 173,
+      "examples": [
+        {
+          "en": "I'm late.",
+          "pt": "Estou atrasado."
+        },
+        {
+          "en": "It's late.",
+          "pt": "É tarde."
+        }
+      ]
+    },
+    {
+      "id": 174,
+      "word": "high",
+      "translation": "alto",
+      "pronunciation": "/.../ ",
+      "category": "adjective",
+      "frequency": 174,
+      "examples": [
+        {
+          "en": "High quality.",
+          "pt": "Alta qualidade."
+        },
+        {
+          "en": "High school.",
+          "pt": "Ensino médio."
+        }
+      ]
+    },
+    {
+      "id": 175,
+      "word": "school",
+      "translation": "escola",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 175,
+      "examples": [
+        {
+          "en": "Go to school.",
+          "pt": "Ir para a escola."
+        },
+        {
+          "en": "After school.",
+          "pt": "Depois da escola."
+        }
+      ]
+    },
+    {
+      "id": 176,
+      "word": "small",
+      "translation": "pequeno",
+      "pronunciation": "/.../ ",
+      "category": "adjective",
+      "frequency": 176,
+      "examples": [
+        {
+          "en": "A small house.",
+          "pt": "Uma casa pequena."
+        },
+        {
+          "en": "Small talk.",
+          "pt": "Conversa fiada."
+        }
+      ]
+    },
+    {
+      "id": 177,
+      "word": "play",
+      "translation": "jogar, brincar",
+      "pronunciation": "/.../ ",
+      "category": "verb",
+      "frequency": 177,
+      "examples": [
+        {
+          "en": "Let's play!",
+          "pt": "Vamos jogar!"
+        },
+        {
+          "en": "Play music.",
+          "pt": "Tocar música."
+        }
+      ]
+    },
+    {
+      "id": 178,
+      "word": "ever",
+      "translation": "já, alguma vez",
+      "pronunciation": "/.../ ",
+      "category": "adverb",
+      "frequency": 178,
+      "examples": [
+        {
+          "en": "Have you ever?",
+          "pt": "Você já...?"
+        },
+        {
+          "en": "Best ever.",
+          "pt": "O melhor de todos."
+        }
+      ]
+    },
+    {
+      "id": 179,
+      "word": "last",
+      "translation": "último, durar",
+      "pronunciation": "/.../ ",
+      "category": "adjective",
+      "frequency": 179,
+      "examples": [
+        {
+          "en": "Last chance.",
+          "pt": "Última chance."
+        },
+        {
+          "en": "At last!",
+          "pt": "Finalmente!"
+        }
+      ]
+    },
+    {
+      "id": 180,
+      "word": "let",
+      "translation": "deixar, permitir",
+      "pronunciation": "/.../ ",
+      "category": "verb",
+      "frequency": 180,
+      "examples": [
+        {
+          "en": "Let me help.",
+          "pt": "Deixe-me ajudar."
+        },
+        {
+          "en": "Let it go.",
+          "pt": "Deixe ir."
+        }
+      ]
+    },
+    {
+      "id": 181,
+      "word": "thought",
+      "translation": "pensamento",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 181,
+      "examples": [
+        {
+          "en": "Just a thought.",
+          "pt": "Apenas um pensamento."
+        },
+        {
+          "en": "Deep thought.",
+          "pt": "Pensamento profundo."
+        }
+      ]
+    },
+    {
+      "id": 182,
+      "word": "city",
+      "translation": "cidade",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 182,
+      "examples": [
+        {
+          "en": "Big city.",
+          "pt": "Cidade grande."
+        },
+        {
+          "en": "City center.",
+          "pt": "Centro da cidade."
+        }
+      ]
+    },
+    {
+      "id": 183,
+      "word": "put",
+      "translation": "colocar",
+      "pronunciation": "/.../ ",
+      "category": "verb",
+      "frequency": 183,
+      "examples": [
+        {
+          "en": "Put it here.",
+          "pt": "Coloque aqui."
+        },
+        {
+          "en": "Put on your shoes.",
+          "pt": "Coloque seus sapatos."
+        }
+      ]
+    },
+    {
+      "id": 184,
+      "word": "try",
+      "translation": "tentar",
+      "pronunciation": "/.../ ",
+      "category": "verb",
+      "frequency": 184,
+      "examples": [
+        {
+          "en": "Try again.",
+          "pt": "Tente novamente."
+        },
+        {
+          "en": "I'll try.",
+          "pt": "Vou tentar."
+        }
+      ]
+    },
+    {
+      "id": 185,
+      "word": "leave",
+      "translation": "sair, deixar",
+      "pronunciation": "/.../ ",
+      "category": "verb",
+      "frequency": 185,
+      "examples": [
+        {
+          "en": "I have to leave.",
+          "pt": "Tenho que sair."
+        },
+        {
+          "en": "Leave me alone.",
+          "pt": "Me deixe em paz."
+        }
+      ]
+    },
+    {
+      "id": 186,
+      "word": "call",
+      "translation": "chamar, ligar",
+      "pronunciation": "/.../ ",
+      "category": "verb",
+      "frequency": 186,
+      "examples": [
+        {
+          "en": "Call me.",
+          "pt": "Me ligue."
+        },
+        {
+          "en": "What do you call it?",
+          "pt": "Como você chama isso?"
+        }
+      ]
+    },
+    {
+      "id": 187,
+      "word": "keep",
+      "translation": "manter, guardar",
+      "pronunciation": "/.../ ",
+      "category": "verb",
+      "frequency": 187,
+      "examples": [
+        {
+          "en": "Keep going.",
+          "pt": "Continue."
+        },
+        {
+          "en": "Keep it.",
+          "pt": "Fique com isso."
+        }
+      ]
+    },
+    {
+      "id": 188,
+      "word": "interest",
+      "translation": "interesse",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 188,
+      "examples": [
+        {
+          "en": "No interest.",
+          "pt": "Sem interesse."
+        },
+        {
+          "en": "Of interest.",
+          "pt": "De interesse."
+        }
+      ]
+    },
+    {
+      "id": 189,
+      "word": "large",
+      "translation": "grande",
+      "pronunciation": "/.../ ",
+      "category": "adjective",
+      "frequency": 189,
+      "examples": [
+        {
+          "en": "A large pizza.",
+          "pt": "Uma pizza grande."
+        },
+        {
+          "en": "Large scale.",
+          "pt": "Grande escala."
+        }
+      ]
+    },
+    {
+      "id": 190,
+      "word": "person",
+      "translation": "pessoa",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 190,
+      "examples": [
+        {
+          "en": "Nice person.",
+          "pt": "Pessoa legal."
+        },
+        {
+          "en": "In person.",
+          "pt": "Pessoalmente."
+        }
+      ]
+    },
+    {
+      "id": 191,
+      "word": "believe",
+      "translation": "acreditar",
+      "pronunciation": "/.../ ",
+      "category": "verb",
+      "frequency": 191,
+      "examples": [
+        {
+          "en": "I believe you.",
+          "pt": "Eu acredito em você."
+        },
+        {
+          "en": "Believe in yourself.",
+          "pt": "Acredite em si mesmo."
+        }
+      ]
+    },
+    {
+      "id": 192,
+      "word": "hold",
+      "translation": "segurar",
+      "pronunciation": "/.../ ",
+      "category": "verb",
+      "frequency": 192,
+      "examples": [
+        {
+          "en": "Hold my hand.",
+          "pt": "Segure minha mão."
+        },
+        {
+          "en": "Hold on.",
+          "pt": "Espere."
+        }
+      ]
+    },
+    {
+      "id": 193,
+      "word": "today",
+      "translation": "hoje",
+      "pronunciation": "/.../ ",
+      "category": "adverb",
+      "frequency": 193,
+      "examples": [
+        {
+          "en": "Today is the day.",
+          "pt": "Hoje é o dia."
+        },
+        {
+          "en": "Not today.",
+          "pt": "Hoje não."
+        }
+      ]
+    },
+    {
+      "id": 194,
+      "word": "bring",
+      "translation": "trazer",
+      "pronunciation": "/.../ ",
+      "category": "verb",
+      "frequency": 194,
+      "examples": [
+        {
+          "en": "Bring it here.",
+          "pt": "Traga aqui."
+        },
+        {
+          "en": "Bring me water.",
+          "pt": "Traga-me água."
+        }
+      ]
+    },
+    {
+      "id": 195,
+      "word": "happen",
+      "translation": "acontecer",
+      "pronunciation": "/.../ ",
+      "category": "verb",
+      "frequency": 195,
+      "examples": [
+        {
+          "en": "What happened?",
+          "pt": "O que aconteceu?"
+        },
+        {
+          "en": "It happens.",
+          "pt": "Acontece."
+        }
+      ]
+    },
+    {
+      "id": 196,
+      "word": "next",
+      "translation": "próximo",
+      "pronunciation": "/.../ ",
+      "category": "adjective",
+      "frequency": 196,
+      "examples": [
+        {
+          "en": "Next time.",
+          "pt": "Próxima vez."
+        },
+        {
+          "en": "What's next?",
+          "pt": "O que vem a seguir?"
+        }
+      ]
+    },
+    {
+      "id": 197,
+      "word": "without",
+      "translation": "sem",
+      "pronunciation": "/.../ ",
+      "category": "preposition",
+      "frequency": 197,
+      "examples": [
+        {
+          "en": "Without you.",
+          "pt": "Sem você."
+        },
+        {
+          "en": "Without doubt.",
+          "pt": "Sem dúvida."
+        }
+      ]
+    },
+    {
+      "id": 198,
+      "word": "before",
+      "translation": "antes",
+      "pronunciation": "/.../ ",
+      "category": "preposition",
+      "frequency": 198,
+      "examples": [
+        {
+          "en": "Before you go.",
+          "pt": "Antes de você ir."
+        },
+        {
+          "en": "Never before.",
+          "pt": "Nunca antes."
+        }
+      ]
+    },
+    {
+      "id": 199,
+      "word": "turn",
+      "translation": "virar, vez",
+      "pronunciation": "/.../ ",
+      "category": "verb",
+      "frequency": 199,
+      "examples": [
+        {
+          "en": "Turn around.",
+          "pt": "Vire-se."
+        },
+        {
+          "en": "My turn.",
+          "pt": "Minha vez."
+        }
+      ]
+    },
+    {
+      "id": 200,
+      "word": "same",
+      "translation": "mesmo",
+      "pronunciation": "/.../ ",
+      "category": "adjective",
+      "frequency": 200,
+      "examples": [
+        {
+          "en": "The same thing.",
+          "pt": "A mesma coisa."
+        },
+        {
+          "en": "Same here.",
+          "pt": "Eu também."
+        }
+      ]
+    },
+    {
+      "id": 201,
+      "word": "mean",
+      "translation": "significar, mau",
+      "pronunciation": "/.../ ",
+      "category": "verb",
+      "frequency": 201,
+      "examples": [
+        {
+          "en": "What do you mean?",
+          "pt": "O que você quer dizer?"
+        },
+        {
+          "en": "I didn't mean it.",
+          "pt": "Não foi minha intenção."
+        }
+      ]
+    },
+    {
+      "id": 202,
+      "word": "different",
+      "translation": "diferente",
+      "pronunciation": "/.../ ",
+      "category": "adjective",
+      "frequency": 202,
+      "examples": [
+        {
+          "en": "Something different.",
+          "pt": "Algo diferente."
+        },
+        {
+          "en": "Very different.",
+          "pt": "Muito diferente."
+        }
+      ]
+    },
+    {
+      "id": 203,
+      "word": "move",
+      "translation": "mover",
+      "pronunciation": "/.../ ",
+      "category": "verb",
+      "frequency": 203,
+      "examples": [
+        {
+          "en": "Don't move!",
+          "pt": "Não se mova!"
+        },
+        {
+          "en": "Move on.",
+          "pt": "Siga em frente."
+        }
+      ]
+    },
+    {
+      "id": 204,
+      "word": "pay",
+      "translation": "pagar",
+      "pronunciation": "/.../ ",
+      "category": "verb",
+      "frequency": 204,
+      "examples": [
+        {
+          "en": "I'll pay.",
+          "pt": "Eu pago."
+        },
+        {
+          "en": "Pay attention.",
+          "pt": "Preste atenção."
+        }
+      ]
+    },
+    {
+      "id": 205,
+      "word": "light",
+      "translation": "luz, leve",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 205,
+      "examples": [
+        {
+          "en": "Turn on the light.",
+          "pt": "Acenda a luz."
+        },
+        {
+          "en": "Light weight.",
+          "pt": "Peso leve."
+        }
+      ]
+    },
+    {
+      "id": 206,
+      "word": "change",
+      "translation": "mudar, troco",
+      "pronunciation": "/.../ ",
+      "category": "verb",
+      "frequency": 206,
+      "examples": [
+        {
+          "en": "Change your mind.",
+          "pt": "Mude de ideia."
+        },
+        {
+          "en": "Keep the change.",
+          "pt": "Fique com o troco."
+        }
+      ]
+    },
+    {
+      "id": 207,
+      "word": "follow",
+      "translation": "seguir",
+      "pronunciation": "/.../ ",
+      "category": "verb",
+      "frequency": 207,
+      "examples": [
+        {
+          "en": "Follow me.",
+          "pt": "Siga-me."
+        },
+        {
+          "en": "Follow the rules.",
+          "pt": "Siga as regras."
+        }
+      ]
+    },
+    {
+      "id": 208,
+      "word": "such",
+      "translation": "tal, tão",
+      "pronunciation": "/.../ ",
+      "category": "adjective",
+      "frequency": 208,
+      "examples": [
+        {
+          "en": "Such a nice day.",
+          "pt": "Um dia tão bom."
+        },
+        {
+          "en": "No such thing.",
+          "pt": "Não existe tal coisa."
+        }
+      ]
+    },
+    {
+      "id": 209,
+      "word": "act",
+      "translation": "agir, ato",
+      "pronunciation": "/.../ ",
+      "category": "verb",
+      "frequency": 209,
+      "examples": [
+        {
+          "en": "Act now.",
+          "pt": "Aja agora."
+        },
+        {
+          "en": "In the act.",
+          "pt": "Em flagrante."
+        }
+      ]
+    },
+    {
+      "id": 210,
+      "word": "why",
+      "translation": "por que",
+      "pronunciation": "/.../ ",
+      "category": "adverb",
+      "frequency": 210,
+      "examples": [
+        {
+          "en": "Why not?",
+          "pt": "Por que não?"
+        },
+        {
+          "en": "That's why.",
+          "pt": "É por isso."
+        }
+      ]
+    },
+    {
+      "id": 211,
+      "word": "must",
+      "translation": "dever, precisar",
+      "pronunciation": "/.../ ",
+      "category": "verb",
+      "frequency": 211,
+      "examples": [
+        {
+          "en": "I must go.",
+          "pt": "Eu preciso ir."
+        },
+        {
+          "en": "You must try.",
+          "pt": "Você deve tentar."
+        }
+      ]
+    },
+    {
+      "id": 212,
+      "word": "big",
+      "translation": "grande",
+      "pronunciation": "/.../ ",
+      "category": "adjective",
+      "frequency": 212,
+      "examples": [
+        {
+          "en": "Big house.",
+          "pt": "Casa grande."
+        },
+        {
+          "en": "Big deal.",
+          "pt": "Grande coisa."
+        }
+      ]
+    },
+    {
+      "id": 213,
+      "word": "again",
+      "translation": "novamente",
+      "pronunciation": "/.../ ",
+      "category": "adverb",
+      "frequency": 213,
+      "examples": [
+        {
+          "en": "Try again.",
+          "pt": "Tente novamente."
+        },
+        {
+          "en": "Once again.",
+          "pt": "Mais uma vez."
+        }
+      ]
+    },
+    {
+      "id": 214,
+      "word": "off",
+      "translation": "desligado, fora",
+      "pronunciation": "/.../ ",
+      "category": "adverb",
+      "frequency": 214,
+      "examples": [
+        {
+          "en": "Turn it off.",
+          "pt": "Desligue."
+        },
+        {
+          "en": "Day off.",
+          "pt": "Dia de folga."
+        }
+      ]
+    },
+    {
+      "id": 215,
+      "word": "still",
+      "translation": "ainda",
+      "pronunciation": "/.../ ",
+      "category": "adverb",
+      "frequency": 215,
+      "examples": [
+        {
+          "en": "I still love you.",
+          "pt": "Ainda te amo."
+        },
+        {
+          "en": "Still waiting.",
+          "pt": "Ainda esperando."
+        }
+      ]
+    },
+    {
+      "id": 216,
+      "word": "learn",
+      "translation": "aprender",
+      "pronunciation": "/.../ ",
+      "category": "verb",
+      "frequency": 216,
+      "examples": [
+        {
+          "en": "Learn English.",
+          "pt": "Aprender inglês."
+        },
+        {
+          "en": "Live and learn.",
+          "pt": "Vivendo e aprendendo."
+        }
+      ]
+    },
+    {
+      "id": 217,
+      "word": "should",
+      "translation": "deveria",
+      "pronunciation": "/.../ ",
+      "category": "verb",
+      "frequency": 217,
+      "examples": [
+        {
+          "en": "You should go.",
+          "pt": "Você deveria ir."
+        },
+        {
+          "en": "I should know.",
+          "pt": "Eu deveria saber."
+        }
+      ]
+    },
+    {
+      "id": 218,
+      "word": "American",
+      "translation": "americano",
+      "pronunciation": "/.../ ",
+      "category": "adjective",
+      "frequency": 218,
+      "examples": [
+        {
+          "en": "American dream.",
+          "pt": "Sonho americano."
+        },
+        {
+          "en": "American food.",
+          "pt": "Comida americana."
+        }
+      ]
+    },
+    {
+      "id": 219,
+      "word": "never",
+      "translation": "nunca",
+      "pronunciation": "/.../ ",
+      "category": "adverb",
+      "frequency": 219,
+      "examples": [
+        {
+          "en": "Never give up.",
+          "pt": "Nunca desista."
+        },
+        {
+          "en": "Never again.",
+          "pt": "Nunca mais."
+        }
+      ]
+    },
+    {
+      "id": 220,
+      "word": "start",
+      "translation": "começar",
+      "pronunciation": "/.../ ",
+      "category": "verb",
+      "frequency": 220,
+      "examples": [
+        {
+          "en": "Let's start.",
+          "pt": "Vamos começar."
+        },
+        {
+          "en": "Start over.",
+          "pt": "Recomeçar."
+        }
+      ]
+    },
+    {
+      "id": 221,
+      "word": "run",
+      "translation": "correr",
+      "pronunciation": "/.../ ",
+      "category": "verb",
+      "frequency": 221,
+      "examples": [
+        {
+          "en": "Run fast.",
+          "pt": "Corra rápido."
+        },
+        {
+          "en": "Run away.",
+          "pt": "Fugir."
+        }
+      ]
+    },
+    {
+      "id": 222,
+      "word": "write",
+      "translation": "escrever",
+      "pronunciation": "/.../ ",
+      "category": "verb",
+      "frequency": 222,
+      "examples": [
+        {
+          "en": "Write a letter.",
+          "pt": "Escreva uma carta."
+        },
+        {
+          "en": "Write it down.",
+          "pt": "Anote."
+        }
+      ]
+    },
+    {
+      "id": 223,
+      "word": "read",
+      "translation": "ler",
+      "pronunciation": "/.../ ",
+      "category": "verb",
+      "frequency": 223,
+      "examples": [
+        {
+          "en": "Read a book.",
+          "pt": "Ler um livro."
+        },
+        {
+          "en": "Read aloud.",
+          "pt": "Ler em voz alta."
+        }
+      ]
+    },
+    {
+      "id": 224,
+      "word": "live",
+      "translation": "viver, morar",
+      "pronunciation": "/.../ ",
+      "category": "verb",
+      "frequency": 224,
+      "examples": [
+        {
+          "en": "Where do you live?",
+          "pt": "Onde você mora?"
+        },
+        {
+          "en": "Live your life.",
+          "pt": "Viva sua vida."
+        }
+      ]
+    },
+    {
+      "id": 225,
+      "word": "feel",
+      "translation": "sentir",
+      "pronunciation": "/.../ ",
+      "category": "verb",
+      "frequency": 225,
+      "examples": [
+        {
+          "en": "I feel good.",
+          "pt": "Me sinto bem."
+        },
+        {
+          "en": "How do you feel?",
+          "pt": "Como você se sente?"
+        }
+      ]
+    },
+    {
+      "id": 226,
+      "word": "become",
+      "translation": "tornar-se",
+      "pronunciation": "/.../ ",
+      "category": "verb",
+      "frequency": 226,
+      "examples": [
+        {
+          "en": "Become better.",
+          "pt": "Tornar-se melhor."
+        },
+        {
+          "en": "Dreams become reality.",
+          "pt": "Sonhos se tornam realidade."
+        }
+      ]
+    },
+    {
+      "id": 227,
+      "word": "between",
+      "translation": "entre",
+      "pronunciation": "/.../ ",
+      "category": "preposition",
+      "frequency": 227,
+      "examples": [
+        {
+          "en": "Between us.",
+          "pt": "Entre nós."
+        },
+        {
+          "en": "Between the lines.",
+          "pt": "Entre as linhas."
+        }
+      ]
+    },
+    {
+      "id": 228,
+      "word": "old",
+      "translation": "velho, antigo",
+      "pronunciation": "/.../ ",
+      "category": "adjective",
+      "frequency": 228,
+      "examples": [
+        {
+          "en": "Old friend.",
+          "pt": "Velho amigo."
+        },
+        {
+          "en": "How old are you?",
+          "pt": "Quantos anos você tem?"
+        }
+      ]
+    },
+    {
+      "id": 229,
+      "word": "both",
+      "translation": "ambos",
+      "pronunciation": "/.../ ",
+      "category": "pronoun",
+      "frequency": 229,
+      "examples": [
+        {
+          "en": "Both of us.",
+          "pt": "Nós dois."
+        },
+        {
+          "en": "Both ways.",
+          "pt": "Ambos os caminhos."
+        }
+      ]
+    },
+    {
+      "id": 230,
+      "word": "under",
+      "translation": "sob, embaixo",
+      "pronunciation": "/.../ ",
+      "category": "preposition",
+      "frequency": 230,
+      "examples": [
+        {
+          "en": "Under the table.",
+          "pt": "Embaixo da mesa."
+        },
+        {
+          "en": "Under control.",
+          "pt": "Sob controle."
+        }
+      ]
+    },
+    {
+      "id": 231,
+      "word": "long",
+      "translation": "longo",
+      "pronunciation": "/.../ ",
+      "category": "adjective",
+      "frequency": 231,
+      "examples": [
+        {
+          "en": "Long time.",
+          "pt": "Muito tempo."
+        },
+        {
+          "en": "How long?",
+          "pt": "Quanto tempo?"
+        }
+      ]
+    },
+    {
+      "id": 232,
+      "word": "seem",
+      "translation": "parecer",
+      "pronunciation": "/.../ ",
+      "category": "verb",
+      "frequency": 232,
+      "examples": [
+        {
+          "en": "It seems so.",
+          "pt": "Parece que sim."
+        },
+        {
+          "en": "You seem tired.",
+          "pt": "Você parece cansado."
+        }
+      ]
+    },
+    {
+      "id": 233,
+      "word": "might",
+      "translation": "poderia, talvez",
+      "pronunciation": "/.../ ",
+      "category": "verb",
+      "frequency": 233,
+      "examples": [
+        {
+          "en": "I might go.",
+          "pt": "Talvez eu vá."
+        },
+        {
+          "en": "It might rain.",
+          "pt": "Pode chover."
+        }
+      ]
+    },
+    {
+      "id": 234,
+      "word": "together",
+      "translation": "juntos",
+      "pronunciation": "/.../ ",
+      "category": "adverb",
+      "frequency": 234,
+      "examples": [
+        {
+          "en": "Together forever.",
+          "pt": "Juntos para sempre."
+        },
+        {
+          "en": "Work together.",
+          "pt": "Trabalhar juntos."
+        }
+      ]
+    },
+    {
+      "id": 235,
+      "word": "show",
+      "translation": "mostrar, show",
+      "pronunciation": "/.../ ",
+      "category": "verb",
+      "frequency": 235,
+      "examples": [
+        {
+          "en": "Show me.",
+          "pt": "Me mostre."
+        },
+        {
+          "en": "TV show.",
+          "pt": "Programa de TV."
+        }
+      ]
+    },
+    {
+      "id": 236,
+      "word": "own",
+      "translation": "próprio, possuir",
+      "pronunciation": "/.../ ",
+      "category": "adjective",
+      "frequency": 236,
+      "examples": [
+        {
+          "en": "My own house.",
+          "pt": "Minha própria casa."
+        },
+        {
+          "en": "On your own.",
+          "pt": "Por conta própria."
+        }
+      ]
+    },
+    {
+      "id": 237,
+      "word": "through",
+      "translation": "através",
+      "pronunciation": "/.../ ",
+      "category": "preposition",
+      "frequency": 237,
+      "examples": [
+        {
+          "en": "Through the door.",
+          "pt": "Pela porta."
+        },
+        {
+          "en": "Go through.",
+          "pt": "Passar por."
+        }
+      ]
+    },
+    {
+      "id": 238,
+      "word": "face",
+      "translation": "rosto, enfrentar",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 238,
+      "examples": [
+        {
+          "en": "Beautiful face.",
+          "pt": "Rosto bonito."
+        },
+        {
+          "en": "Face the truth.",
+          "pt": "Enfrente a verdade."
+        }
+      ]
+    },
+    {
+      "id": 239,
+      "word": "sure",
+      "translation": "certo, com certeza",
+      "pronunciation": "/.../ ",
+      "category": "adjective",
+      "frequency": 239,
+      "examples": [
+        {
+          "en": "Are you sure?",
+          "pt": "Você tem certeza?"
+        },
+        {
+          "en": "For sure.",
+          "pt": "Com certeza."
+        }
+      ]
+    },
+    {
+      "id": 240,
+      "word": "public",
+      "translation": "público",
+      "pronunciation": "/.../ ",
+      "category": "adjective",
+      "frequency": 240,
+      "examples": [
+        {
+          "en": "Public place.",
+          "pt": "Lugar público."
+        },
+        {
+          "en": "In public.",
+          "pt": "Em público."
+        }
+      ]
+    },
+    {
+      "id": 241,
+      "word": "bad",
+      "translation": "mau, ruim",
+      "pronunciation": "/.../ ",
+      "category": "adjective",
+      "frequency": 241,
+      "examples": [
+        {
+          "en": "Bad news.",
+          "pt": "Más notícias."
+        },
+        {
+          "en": "Not bad.",
+          "pt": "Nada mal."
+        }
+      ]
+    },
+    {
+      "id": 242,
+      "word": "enough",
+      "translation": "suficiente",
+      "pronunciation": "/.../ ",
+      "category": "adverb",
+      "frequency": 242,
+      "examples": [
+        {
+          "en": "That's enough.",
+          "pt": "Isso é suficiente."
+        },
+        {
+          "en": "Good enough.",
+          "pt": "Bom o suficiente."
+        }
+      ]
+    },
+    {
+      "id": 243,
+      "word": "stand",
+      "translation": "ficar de pé",
+      "pronunciation": "/.../ ",
+      "category": "verb",
+      "frequency": 243,
+      "examples": [
+        {
+          "en": "Stand up.",
+          "pt": "Levante-se."
+        },
+        {
+          "en": "I can't stand it.",
+          "pt": "Não aguento isso."
+        }
+      ]
+    },
+    {
+      "id": 244,
+      "word": "lose",
+      "translation": "perder",
+      "pronunciation": "/.../ ",
+      "category": "verb",
+      "frequency": 244,
+      "examples": [
+        {
+          "en": "Don't lose hope.",
+          "pt": "Não perca a esperança."
+        },
+        {
+          "en": "Lose weight.",
+          "pt": "Perder peso."
+        }
+      ]
+    },
+    {
+      "id": 245,
+      "word": "however",
+      "translation": "no entanto",
+      "pronunciation": "/.../ ",
+      "category": "adverb",
+      "frequency": 245,
+      "examples": [
+        {
+          "en": "However, I disagree.",
+          "pt": "No entanto, discordo."
+        },
+        {
+          "en": "However you want.",
+          "pt": "Como você quiser."
+        }
+      ]
+    },
+    {
+      "id": 246,
+      "word": "member",
+      "translation": "membro",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 246,
+      "examples": [
+        {
+          "en": "Team member.",
+          "pt": "Membro da equipe."
+        },
+        {
+          "en": "Family member.",
+          "pt": "Membro da família."
+        }
+      ]
+    },
+    {
+      "id": 247,
+      "word": "meet",
+      "translation": "encontrar, conhecer",
+      "pronunciation": "/.../ ",
+      "category": "verb",
+      "frequency": 247,
+      "examples": [
+        {
+          "en": "Nice to meet you.",
+          "pt": "Prazer em conhecê-lo."
+        },
+        {
+          "en": "Let's meet.",
+          "pt": "Vamos nos encontrar."
+        }
+      ]
+    },
+    {
+      "id": 248,
+      "word": "far",
+      "translation": "longe",
+      "pronunciation": "/.../ ",
+      "category": "adverb",
+      "frequency": 248,
+      "examples": [
+        {
+          "en": "How far?",
+          "pt": "Quão longe?"
+        },
+        {
+          "en": "So far so good.",
+          "pt": "Até agora tudo bem."
+        }
+      ]
+    },
+    {
+      "id": 249,
+      "word": "away",
+      "translation": "longe, embora",
+      "pronunciation": "/.../ ",
+      "category": "adverb",
+      "frequency": 249,
+      "examples": [
+        {
+          "en": "Go away.",
+          "pt": "Vá embora."
+        },
+        {
+          "en": "Far away.",
+          "pt": "Muito longe."
+        }
+      ]
+    },
+    {
+      "id": 250,
+      "word": "yet",
+      "translation": "ainda, já",
+      "pronunciation": "/.../ ",
+      "category": "adverb",
+      "frequency": 250,
+      "examples": [
+        {
+          "en": "Not yet.",
+          "pt": "Ainda não."
+        },
+        {
+          "en": "The best yet.",
+          "pt": "O melhor até agora."
+        }
+      ]
+    },
+    {
+      "id": 251,
+      "word": "able",
+      "translation": "capaz",
+      "pronunciation": "/.../ ",
+      "category": "adjective",
+      "frequency": 251,
+      "examples": [
+        {
+          "en": "I'm able to help.",
+          "pt": "Sou capaz de ajudar."
+        },
+        {
+          "en": "Be able to.",
+          "pt": "Ser capaz de."
+        }
+      ]
+    },
+    {
+      "id": 252,
+      "word": "age",
+      "translation": "idade",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 252,
+      "examples": [
+        {
+          "en": "What's your age?",
+          "pt": "Qual sua idade?"
+        },
+        {
+          "en": "At my age.",
+          "pt": "Na minha idade."
+        }
+      ]
+    },
+    {
+      "id": 253,
+      "word": "office",
+      "translation": "escritório",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 253,
+      "examples": [
+        {
+          "en": "Go to the office.",
+          "pt": "Ir ao escritório."
+        },
+        {
+          "en": "Office hours.",
+          "pt": "Horário de expediente."
+        }
+      ]
+    },
+    {
+      "id": 254,
+      "word": "door",
+      "translation": "porta",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 254,
+      "examples": [
+        {
+          "en": "Open the door.",
+          "pt": "Abra a porta."
+        },
+        {
+          "en": "Next door.",
+          "pt": "Ao lado."
+        }
+      ]
+    },
+    {
+      "id": 255,
+      "word": "health",
+      "translation": "saúde",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 255,
+      "examples": [
+        {
+          "en": "Good health.",
+          "pt": "Boa saúde."
+        },
+        {
+          "en": "Health care.",
+          "pt": "Cuidados de saúde."
+        }
+      ]
+    },
+    {
+      "id": 256,
+      "word": "true",
+      "translation": "verdadeiro",
+      "pronunciation": "/.../ ",
+      "category": "adjective",
+      "frequency": 256,
+      "examples": [
+        {
+          "en": "It's true.",
+          "pt": "É verdade."
+        },
+        {
+          "en": "True love.",
+          "pt": "Amor verdadeiro."
+        }
+      ]
+    },
+    {
+      "id": 257,
+      "word": "during",
+      "translation": "durante",
+      "pronunciation": "/.../ ",
+      "category": "preposition",
+      "frequency": 257,
+      "examples": [
+        {
+          "en": "During the day.",
+          "pt": "Durante o dia."
+        },
+        {
+          "en": "During the meeting.",
+          "pt": "Durante a reunião."
+        }
+      ]
+    },
+    {
+      "id": 258,
+      "word": "market",
+      "translation": "mercado",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 258,
+      "examples": [
+        {
+          "en": "Stock market.",
+          "pt": "Mercado de ações."
+        },
+        {
+          "en": "Go to the market.",
+          "pt": "Ir ao mercado."
+        }
+      ]
+    },
+    {
+      "id": 259,
+      "word": "half",
+      "translation": "metade",
+      "pronunciation": "/.../ ",
+      "category": "noun",
+      "frequency": 259,
+      "examples": [
+        {
+          "en": "Half price.",
+          "pt": "Metade do preço."
+        },
+        {
+          "en": "Half an hour.",
+          "pt": "Meia hora."
+        }
+      ]
+    },
+    {
+      "id": 260,
+      "word": "real",
+      "translation": "real, verdadeiro",
+      "pronunciation": "/.../ ",
+      "category": "adjective",
+      "frequency": 260,
+      "examples": [
+        {
+          "en": "Is it real?",
+          "pt": "É real?"
+        },
+        {
+          "en": "Real life.",
+          "pt": "Vida real."
+        }
+      ]
+    },
+    {
+      "id": 261,
+      "word": "eat",
+      "translation": "comer",
+      "pronunciation": "/iːt/",
+      "category": "verb",
+      "frequency": 261,
+      "examples": [
+        {
+          "en": "Let's eat.",
+          "pt": "Vamos comer."
+        },
+        {
+          "en": "I eat breakfast.",
+          "pt": "Eu tomo café da manhã."
+        }
+      ]
+    },
+    {
+      "id": 262,
+      "word": "drink",
+      "translation": "beber",
+      "pronunciation": "/drɪŋk/",
+      "category": "verb",
+      "frequency": 262,
+      "examples": [
+        {
+          "en": "Drink water.",
+          "pt": "Beba água."
+        },
+        {
+          "en": "I drink coffee.",
+          "pt": "Eu bebo café."
+        }
+      ]
+    },
+    {
+      "id": 263,
+      "word": "sleep",
+      "translation": "dormir",
+      "pronunciation": "/sliːp/",
+      "category": "verb",
+      "frequency": 263,
+      "examples": [
+        {
+          "en": "I need to sleep.",
+          "pt": "Preciso dormir."
+        },
+        {
+          "en": "Sleep well.",
+          "pt": "Durma bem."
+        }
+      ]
+    },
+    {
+      "id": 264,
+      "word": "walk",
+      "translation": "andar, caminhar",
+      "pronunciation": "/wɔːk/",
+      "category": "verb",
+      "frequency": 264,
+      "examples": [
+        {
+          "en": "Let's walk.",
+          "pt": "Vamos caminhar."
+        },
+        {
+          "en": "Walk slowly.",
+          "pt": "Ande devagar."
+        }
+      ]
+    },
+    {
+      "id": 265,
+      "word": "talk",
+      "translation": "falar, conversar",
+      "pronunciation": "/tɔːk/",
+      "category": "verb",
+      "frequency": 265,
+      "examples": [
+        {
+          "en": "We need to talk.",
+          "pt": "Precisamos conversar."
+        },
+        {
+          "en": "Don't talk.",
+          "pt": "Não fale."
+        }
+      ]
+    },
+    {
+      "id": 266,
+      "word": "listen",
+      "translation": "ouvir, escutar",
+      "pronunciation": "/ˈlɪsən/",
+      "category": "verb",
+      "frequency": 266,
+      "examples": [
+        {
+          "en": "Listen to me.",
+          "pt": "Me escute."
+        },
+        {
+          "en": "Listen carefully.",
+          "pt": "Escute com atenção."
+        }
+      ]
+    },
+    {
+      "id": 267,
+      "word": "speak",
+      "translation": "falar",
+      "pronunciation": "/spiːk/",
+      "category": "verb",
+      "frequency": 267,
+      "examples": [
+        {
+          "en": "Speak English.",
+          "pt": "Fale inglês."
+        },
+        {
+          "en": "Speak louder.",
+          "pt": "Fale mais alto."
+        }
+      ]
+    },
+    {
+      "id": 268,
+      "word": "wait",
+      "translation": "esperar",
+      "pronunciation": "/weɪt/",
+      "category": "verb",
+      "frequency": 268,
+      "examples": [
+        {
+          "en": "Wait for me.",
+          "pt": "Espere por mim."
+        },
+        {
+          "en": "Please wait.",
+          "pt": "Por favor, espere."
+        }
+      ]
+    },
+    {
+      "id": 269,
+      "word": "stop",
+      "translation": "parar",
+      "pronunciation": "/stɒp/",
+      "category": "verb",
+      "frequency": 269,
+      "examples": [
+        {
+          "en": "Stop it!",
+          "pt": "Pare com isso!"
+        },
+        {
+          "en": "Don't stop.",
+          "pt": "Não pare."
+        }
+      ]
+    },
+    {
+      "id": 270,
+      "word": "open",
+      "translation": "abrir",
+      "pronunciation": "/ˈəʊpən/",
+      "category": "verb",
+      "frequency": 270,
+      "examples": [
+        {
+          "en": "Open the door.",
+          "pt": "Abra a porta."
+        },
+        {
+          "en": "Open your eyes.",
+          "pt": "Abra seus olhos."
+        }
+      ]
+    },
+    {
+      "id": 271,
+      "word": "close",
+      "translation": "fechar",
+      "pronunciation": "/kləʊz/",
+      "category": "verb",
+      "frequency": 271,
+      "examples": [
+        {
+          "en": "Close the window.",
+          "pt": "Feche a janela."
+        },
+        {
+          "en": "Close your eyes.",
+          "pt": "Feche seus olhos."
+        }
+      ]
+    },
+    {
+      "id": 272,
+      "word": "sit",
+      "translation": "sentar",
+      "pronunciation": "/sɪt/",
+      "category": "verb",
+      "frequency": 272,
+      "examples": [
+        {
+          "en": "Sit down.",
+          "pt": "Sente-se."
+        },
+        {
+          "en": "Sit here.",
+          "pt": "Sente aqui."
+        }
+      ]
+    },
+    {
+      "id": 273,
+      "word": "buy",
+      "translation": "comprar",
+      "pronunciation": "/baɪ/",
+      "category": "verb",
+      "frequency": 273,
+      "examples": [
+        {
+          "en": "I want to buy.",
+          "pt": "Quero comprar."
+        },
+        {
+          "en": "Buy it now.",
+          "pt": "Compre agora."
+        }
+      ]
+    },
+    {
+      "id": 274,
+      "word": "sell",
+      "translation": "vender",
+      "pronunciation": "/sel/",
+      "category": "verb",
+      "frequency": 274,
+      "examples": [
+        {
+          "en": "I want to sell.",
+          "pt": "Quero vender."
+        },
+        {
+          "en": "Sell your car.",
+          "pt": "Venda seu carro."
+        }
+      ]
+    },
+    {
+      "id": 275,
+      "word": "send",
+      "translation": "enviar",
+      "pronunciation": "/send/",
+      "category": "verb",
+      "frequency": 275,
+      "examples": [
+        {
+          "en": "Send me a message.",
+          "pt": "Me envie uma mensagem."
+        },
+        {
+          "en": "Send it now.",
+          "pt": "Envie agora."
+        }
+      ]
+    },
+    {
+      "id": 276,
+      "word": "receive",
+      "translation": "receber",
+      "pronunciation": "/rɪˈsiːv/",
+      "category": "verb",
+      "frequency": 276,
+      "examples": [
+        {
+          "en": "I received your email.",
+          "pt": "Recebi seu email."
+        },
+        {
+          "en": "Did you receive it?",
+          "pt": "Você recebeu?"
+        }
+      ]
+    },
+    {
+      "id": 277,
+      "word": "remember",
+      "translation": "lembrar",
+      "pronunciation": "/rɪˈmembər/",
+      "category": "verb",
+      "frequency": 277,
+      "examples": [
+        {
+          "en": "I remember you.",
+          "pt": "Eu me lembro de você."
+        },
+        {
+          "en": "Remember this.",
+          "pt": "Lembre-se disso."
+        }
+      ]
+    },
+    {
+      "id": 278,
+      "word": "forget",
+      "translation": "esquecer",
+      "pronunciation": "/fərˈɡet/",
+      "category": "verb",
+      "frequency": 278,
+      "examples": [
+        {
+          "en": "Don't forget.",
+          "pt": "Não esqueça."
+        },
+        {
+          "en": "I forgot.",
+          "pt": "Eu esqueci."
+        }
+      ]
+    },
+    {
+      "id": 279,
+      "word": "understand",
+      "translation": "entender",
+      "pronunciation": "/ˌʌndərˈstænd/",
+      "category": "verb",
+      "frequency": 279,
+      "examples": [
+        {
+          "en": "I understand.",
+          "pt": "Eu entendo."
+        },
+        {
+          "en": "Do you understand?",
+          "pt": "Você entende?"
+        }
+      ]
+    },
+    {
+      "id": 280,
+      "word": "explain",
+      "translation": "explicar",
+      "pronunciation": "/ɪkˈspleɪn/",
+      "category": "verb",
+      "frequency": 280,
+      "examples": [
+        {
+          "en": "Please explain.",
+          "pt": "Por favor, explique."
+        },
+        {
+          "en": "Let me explain.",
+          "pt": "Deixe-me explicar."
+        }
+      ]
+    },
+    {
+      "id": 281,
+      "word": "help",
+      "translation": "ajudar",
+      "pronunciation": "/help/",
+      "category": "verb",
+      "frequency": 281,
+      "examples": [
+        {
+          "en": "Can you help me?",
+          "pt": "Você pode me ajudar?"
+        },
+        {
+          "en": "I need help.",
+          "pt": "Preciso de ajuda."
+        }
+      ]
+    },
+    {
+      "id": 282,
+      "word": "watch",
+      "translation": "assistir, observar",
+      "pronunciation": "/wɒtʃ/",
+      "category": "verb",
+      "frequency": 282,
+      "examples": [
+        {
+          "en": "Watch TV.",
+          "pt": "Assistir TV."
+        },
+        {
+          "en": "Watch out!",
+          "pt": "Cuidado!"
+        }
+      ]
+    },
+    {
+      "id": 283,
+      "word": "hear",
+      "translation": "ouvir",
+      "pronunciation": "/hɪər/",
+      "category": "verb",
+      "frequency": 283,
+      "examples": [
+        {
+          "en": "I can hear you.",
+          "pt": "Posso te ouvir."
+        },
+        {
+          "en": "Did you hear that?",
+          "pt": "Você ouviu isso?"
+        }
+      ]
+    },
+    {
+      "id": 284,
+      "word": "answer",
+      "translation": "responder",
+      "pronunciation": "/ˈɑːnsər/",
+      "category": "verb",
+      "frequency": 284,
+      "examples": [
+        {
+          "en": "Answer the phone.",
+          "pt": "Atenda o telefone."
+        },
+        {
+          "en": "Answer me.",
+          "pt": "Me responda."
+        }
+      ]
+    },
+    {
+      "id": 285,
+      "word": "build",
+      "translation": "construir",
+      "pronunciation": "/bɪld/",
+      "category": "verb",
+      "frequency": 285,
+      "examples": [
+        {
+          "en": "Build a house.",
+          "pt": "Construir uma casa."
+        },
+        {
+          "en": "Build your future.",
+          "pt": "Construa seu futuro."
+        }
+      ]
+    },
+    {
+      "id": 286,
+      "word": "break",
+      "translation": "quebrar",
+      "pronunciation": "/breɪk/",
+      "category": "verb",
+      "frequency": 286,
+      "examples": [
+        {
+          "en": "Don't break it.",
+          "pt": "Não quebre."
+        },
+        {
+          "en": "Break the rules.",
+          "pt": "Quebrar as regras."
+        }
+      ]
+    },
+    {
+      "id": 287,
+      "word": "cut",
+      "translation": "cortar",
+      "pronunciation": "/kʌt/",
+      "category": "verb",
+      "frequency": 287,
+      "examples": [
+        {
+          "en": "Cut the paper.",
+          "pt": "Corte o papel."
+        },
+        {
+          "en": "Cut it out.",
+          "pt": "Para com isso."
+        }
+      ]
+    },
+    {
+      "id": 288,
+      "word": "grow",
+      "translation": "crescer",
+      "pronunciation": "/ɡrəʊ/",
+      "category": "verb",
+      "frequency": 288,
+      "examples": [
+        {
+          "en": "Children grow fast.",
+          "pt": "Crianças crescem rápido."
+        },
+        {
+          "en": "Grow up.",
+          "pt": "Cresça."
+        }
+      ]
+    },
+    {
+      "id": 289,
+      "word": "win",
+      "translation": "ganhar, vencer",
+      "pronunciation": "/wɪn/",
+      "category": "verb",
+      "frequency": 289,
+      "examples": [
+        {
+          "en": "I want to win.",
+          "pt": "Quero vencer."
+        },
+        {
+          "en": "We won!",
+          "pt": "Nós ganhamos!"
+        }
+      ]
+    },
+    {
+      "id": 290,
+      "word": "die",
+      "translation": "morrer",
+      "pronunciation": "/daɪ/",
+      "category": "verb",
+      "frequency": 290,
+      "examples": [
+        {
+          "en": "Never say die.",
+          "pt": "Nunca desista."
+        },
+        {
+          "en": "I could die.",
+          "pt": "Eu poderia morrer."
+        }
+      ]
+    },
+    {
+      "id": 291,
+      "word": "kill",
+      "translation": "matar",
+      "pronunciation": "/kɪl/",
+      "category": "verb",
+      "frequency": 291,
+      "examples": [
+        {
+          "en": "Don't kill.",
+          "pt": "Não mate."
+        },
+        {
+          "en": "Kill time.",
+          "pt": "Matar tempo."
+        }
+      ]
+    },
+    {
+      "id": 292,
+      "word": "fight",
+      "translation": "lutar",
+      "pronunciation": "/faɪt/",
+      "category": "verb",
+      "frequency": 292,
+      "examples": [
+        {
+          "en": "Fight for it.",
+          "pt": "Lute por isso."
+        },
+        {
+          "en": "Don't fight.",
+          "pt": "Não briguem."
+        }
+      ]
+    },
+    {
+      "id": 293,
+      "word": "save",
+      "translation": "salvar, economizar",
+      "pronunciation": "/seɪv/",
+      "category": "verb",
+      "frequency": 293,
+      "examples": [
+        {
+          "en": "Save money.",
+          "pt": "Economize dinheiro."
+        },
+        {
+          "en": "Save me.",
+          "pt": "Me salve."
+        }
+      ]
+    },
+    {
+      "id": 294,
+      "word": "spend",
+      "translation": "gastar",
+      "pronunciation": "/spend/",
+      "category": "verb",
+      "frequency": 294,
+      "examples": [
+        {
+          "en": "Don't spend too much.",
+          "pt": "Não gaste muito."
+        },
+        {
+          "en": "Spend time.",
+          "pt": "Passar tempo."
+        }
+      ]
+    },
+    {
+      "id": 295,
+      "word": "choose",
+      "translation": "escolher",
+      "pronunciation": "/tʃuːz/",
+      "category": "verb",
+      "frequency": 295,
+      "examples": [
+        {
+          "en": "Choose wisely.",
+          "pt": "Escolha sabiamente."
+        },
+        {
+          "en": "I choose you.",
+          "pt": "Eu escolho você."
+        }
+      ]
+    },
+    {
+      "id": 296,
+      "word": "decide",
+      "translation": "decidir",
+      "pronunciation": "/dɪˈsaɪd/",
+      "category": "verb",
+      "frequency": 296,
+      "examples": [
+        {
+          "en": "You decide.",
+          "pt": "Você decide."
+        },
+        {
+          "en": "I can't decide.",
+          "pt": "Não consigo decidir."
+        }
+      ]
+    },
+    {
+      "id": 297,
+      "word": "agree",
+      "translation": "concordar",
+      "pronunciation": "/əˈɡriː/",
+      "category": "verb",
+      "frequency": 297,
+      "examples": [
+        {
+          "en": "I agree.",
+          "pt": "Eu concordo."
+        },
+        {
+          "en": "Do you agree?",
+          "pt": "Você concorda?"
+        }
+      ]
+    },
+    {
+      "id": 298,
+      "word": "accept",
+      "translation": "aceitar",
+      "pronunciation": "/əkˈsept/",
+      "category": "verb",
+      "frequency": 298,
+      "examples": [
+        {
+          "en": "I accept.",
+          "pt": "Eu aceito."
+        },
+        {
+          "en": "Accept the truth.",
+          "pt": "Aceite a verdade."
+        }
+      ]
+    },
+    {
+      "id": 299,
+      "word": "refuse",
+      "translation": "recusar",
+      "pronunciation": "/rɪˈfjuːz/",
+      "category": "verb",
+      "frequency": 299,
+      "examples": [
+        {
+          "en": "I refuse.",
+          "pt": "Eu recuso."
+        },
+        {
+          "en": "Don't refuse.",
+          "pt": "Não recuse."
+        }
+      ]
+    },
+    {
+      "id": 300,
+      "word": "allow",
+      "translation": "permitir",
+      "pronunciation": "/əˈlaʊ/",
+      "category": "verb",
+      "frequency": 300,
+      "examples": [
+        {
+          "en": "Allow me.",
+          "pt": "Permita-me."
+        },
+        {
+          "en": "Not allowed.",
+          "pt": "Não permitido."
+        }
+      ]
+    },
+    {
+      "id": 301,
+      "word": "food",
+      "translation": "comida",
+      "pronunciation": "/fuːd/",
+      "category": "noun",
+      "frequency": 301,
+      "examples": [
+        {
+          "en": "I love food.",
+          "pt": "Amo comida."
+        },
+        {
+          "en": "Fast food.",
+          "pt": "Comida rápida."
+        }
+      ]
+    },
+    {
+      "id": 302,
+      "word": "woman",
+      "translation": "mulher",
+      "pronunciation": "/ˈwʊmən/",
+      "category": "noun",
+      "frequency": 302,
+      "examples": [
+        {
+          "en": "A beautiful woman.",
+          "pt": "Uma mulher bonita."
+        },
+        {
+          "en": "Woman and man.",
+          "pt": "Mulher e homem."
+        }
+      ]
+    },
+    {
+      "id": 303,
+      "word": "child",
+      "translation": "criança",
+      "pronunciation": "/tʃaɪld/",
+      "category": "noun",
+      "frequency": 303,
+      "examples": [
+        {
+          "en": "A happy child.",
+          "pt": "Uma criança feliz."
+        },
+        {
+          "en": "My child.",
+          "pt": "Meu filho."
+        }
+      ]
+    },
+    {
+      "id": 304,
+      "word": "children",
+      "translation": "crianças",
+      "pronunciation": "/ˈtʃɪldrən/",
+      "category": "noun",
+      "frequency": 304,
+      "examples": [
+        {
+          "en": "The children play.",
+          "pt": "As crianças brincam."
+        },
+        {
+          "en": "My children.",
+          "pt": "Meus filhos."
+        }
+      ]
+    },
+    {
+      "id": 305,
+      "word": "boy",
+      "translation": "menino",
+      "pronunciation": "/bɔɪ/",
+      "category": "noun",
+      "frequency": 305,
+      "examples": [
+        {
+          "en": "A young boy.",
+          "pt": "Um menino jovem."
+        },
+        {
+          "en": "Good boy.",
+          "pt": "Bom menino."
+        }
+      ]
+    },
+    {
+      "id": 306,
+      "word": "girl",
+      "translation": "menina",
+      "pronunciation": "/ɡɜːl/",
+      "category": "noun",
+      "frequency": 306,
+      "examples": [
+        {
+          "en": "A pretty girl.",
+          "pt": "Uma menina bonita."
+        },
+        {
+          "en": "Good girl.",
+          "pt": "Boa menina."
+        }
+      ]
+    },
+    {
+      "id": 307,
+      "word": "baby",
+      "translation": "bebê",
+      "pronunciation": "/ˈbeɪbi/",
+      "category": "noun",
+      "frequency": 307,
+      "examples": [
+        {
+          "en": "A cute baby.",
+          "pt": "Um bebê fofo."
+        },
+        {
+          "en": "Baby steps.",
+          "pt": "Passos de bebê."
+        }
+      ]
+    },
+    {
+      "id": 308,
+      "word": "dog",
+      "translation": "cachorro",
+      "pronunciation": "/dɒɡ/",
+      "category": "noun",
+      "frequency": 308,
+      "examples": [
+        {
+          "en": "I have a dog.",
+          "pt": "Tenho um cachorro."
+        },
+        {
+          "en": "Good dog.",
+          "pt": "Bom cachorro."
+        }
+      ]
+    },
+    {
+      "id": 309,
+      "word": "cat",
+      "translation": "gato",
+      "pronunciation": "/kæt/",
+      "category": "noun",
+      "frequency": 309,
+      "examples": [
+        {
+          "en": "I love cats.",
+          "pt": "Amo gatos."
+        },
+        {
+          "en": "Black cat.",
+          "pt": "Gato preto."
+        }
+      ]
+    },
+    {
+      "id": 310,
+      "word": "bird",
+      "translation": "pássaro",
+      "pronunciation": "/bɜːd/",
+      "category": "noun",
+      "frequency": 310,
+      "examples": [
+        {
+          "en": "A beautiful bird.",
+          "pt": "Um pássaro bonito."
+        },
+        {
+          "en": "Birds fly.",
+          "pt": "Pássaros voam."
+        }
+      ]
+    },
+    {
+      "id": 311,
+      "word": "tree",
+      "translation": "árvore",
+      "pronunciation": "/triː/",
+      "category": "noun",
+      "frequency": 311,
+      "examples": [
+        {
+          "en": "A big tree.",
+          "pt": "Uma árvore grande."
+        },
+        {
+          "en": "Family tree.",
+          "pt": "Árvore genealógica."
+        }
+      ]
+    },
+    {
+      "id": 312,
+      "word": "flower",
+      "translation": "flor",
+      "pronunciation": "/ˈflaʊər/",
+      "category": "noun",
+      "frequency": 312,
+      "examples": [
+        {
+          "en": "Beautiful flowers.",
+          "pt": "Flores bonitas."
+        },
+        {
+          "en": "Give her flowers.",
+          "pt": "Dê flores a ela."
+        }
+      ]
+    },
+    {
+      "id": 313,
+      "word": "sun",
+      "translation": "sol",
+      "pronunciation": "/sʌn/",
+      "category": "noun",
+      "frequency": 313,
+      "examples": [
+        {
+          "en": "The sun is shining.",
+          "pt": "O sol está brilhando."
+        },
+        {
+          "en": "Sunrise.",
+          "pt": "Nascer do sol."
+        }
+      ]
+    },
+    {
+      "id": 314,
+      "word": "moon",
+      "translation": "lua",
+      "pronunciation": "/muːn/",
+      "category": "noun",
+      "frequency": 314,
+      "examples": [
+        {
+          "en": "Full moon.",
+          "pt": "Lua cheia."
+        },
+        {
+          "en": "Moonlight.",
+          "pt": "Luar."
+        }
+      ]
+    },
+    {
+      "id": 315,
+      "word": "star",
+      "translation": "estrela",
+      "pronunciation": "/stɑːr/",
+      "category": "noun",
+      "frequency": 315,
+      "examples": [
+        {
+          "en": "A bright star.",
+          "pt": "Uma estrela brilhante."
+        },
+        {
+          "en": "Movie star.",
+          "pt": "Estrela de cinema."
+        }
+      ]
+    },
+    {
+      "id": 316,
+      "word": "sky",
+      "translation": "céu",
+      "pronunciation": "/skaɪ/",
+      "category": "noun",
+      "frequency": 316,
+      "examples": [
+        {
+          "en": "Blue sky.",
+          "pt": "Céu azul."
+        },
+        {
+          "en": "The sky is the limit.",
+          "pt": "O céu é o limite."
+        }
+      ]
+    },
+    {
+      "id": 317,
+      "word": "rain",
+      "translation": "chuva",
+      "pronunciation": "/reɪn/",
+      "category": "noun",
+      "frequency": 317,
+      "examples": [
+        {
+          "en": "It's raining.",
+          "pt": "Está chovendo."
+        },
+        {
+          "en": "Heavy rain.",
+          "pt": "Chuva forte."
+        }
+      ]
+    },
+    {
+      "id": 318,
+      "word": "snow",
+      "translation": "neve",
+      "pronunciation": "/snəʊ/",
+      "category": "noun",
+      "frequency": 318,
+      "examples": [
+        {
+          "en": "It's snowing.",
+          "pt": "Está nevando."
+        },
+        {
+          "en": "White snow.",
+          "pt": "Neve branca."
+        }
+      ]
+    },
+    {
+      "id": 319,
+      "word": "wind",
+      "translation": "vento",
+      "pronunciation": "/wɪnd/",
+      "category": "noun",
+      "frequency": 319,
+      "examples": [
+        {
+          "en": "Strong wind.",
+          "pt": "Vento forte."
+        },
+        {
+          "en": "The wind blows.",
+          "pt": "O vento sopra."
+        }
+      ]
+    },
+    {
+      "id": 320,
+      "word": "fire",
+      "translation": "fogo",
+      "pronunciation": "/ˈfaɪər/",
+      "category": "noun",
+      "frequency": 320,
+      "examples": [
+        {
+          "en": "Fire!",
+          "pt": "Fogo!"
+        },
+        {
+          "en": "Play with fire.",
+          "pt": "Brincar com fogo."
+        }
+      ]
+    },
+    {
+      "id": 321,
+      "word": "air",
+      "translation": "ar",
+      "pronunciation": "/eər/",
+      "category": "noun",
+      "frequency": 321,
+      "examples": [
+        {
+          "en": "Fresh air.",
+          "pt": "Ar fresco."
+        },
+        {
+          "en": "In the air.",
+          "pt": "No ar."
+        }
+      ]
+    },
+    {
+      "id": 322,
+      "word": "earth",
+      "translation": "terra",
+      "pronunciation": "/ɜːθ/",
+      "category": "noun",
+      "frequency": 322,
+      "examples": [
+        {
+          "en": "Planet Earth.",
+          "pt": "Planeta Terra."
+        },
+        {
+          "en": "Down to earth.",
+          "pt": "Pé no chão."
+        }
+      ]
+    },
+    {
+      "id": 323,
+      "word": "sea",
+      "translation": "mar",
+      "pronunciation": "/siː/",
+      "category": "noun",
+      "frequency": 323,
+      "examples": [
+        {
+          "en": "The sea is blue.",
+          "pt": "O mar é azul."
+        },
+        {
+          "en": "By the sea.",
+          "pt": "À beira-mar."
+        }
+      ]
+    },
+    {
+      "id": 324,
+      "word": "river",
+      "translation": "rio",
+      "pronunciation": "/ˈrɪvər/",
+      "category": "noun",
+      "frequency": 324,
+      "examples": [
+        {
+          "en": "A long river.",
+          "pt": "Um rio longo."
+        },
+        {
+          "en": "Cross the river.",
+          "pt": "Atravessar o rio."
+        }
+      ]
+    },
+    {
+      "id": 325,
+      "word": "mountain",
+      "translation": "montanha",
+      "pronunciation": "/ˈmaʊntɪn/",
+      "category": "noun",
+      "frequency": 325,
+      "examples": [
+        {
+          "en": "High mountain.",
+          "pt": "Montanha alta."
+        },
+        {
+          "en": "Mountain view.",
+          "pt": "Vista da montanha."
+        }
+      ]
+    },
+    {
+      "id": 326,
+      "word": "road",
+      "translation": "estrada",
+      "pronunciation": "/rəʊd/",
+      "category": "noun",
+      "frequency": 326,
+      "examples": [
+        {
+          "en": "Long road.",
+          "pt": "Estrada longa."
+        },
+        {
+          "en": "On the road.",
+          "pt": "Na estrada."
+        }
+      ]
+    },
+    {
+      "id": 327,
+      "word": "street",
+      "translation": "rua",
+      "pronunciation": "/striːt/",
+      "category": "noun",
+      "frequency": 327,
+      "examples": [
+        {
+          "en": "Main street.",
+          "pt": "Rua principal."
+        },
+        {
+          "en": "Cross the street.",
+          "pt": "Atravesse a rua."
+        }
+      ]
+    },
+    {
+      "id": 328,
+      "word": "town",
+      "translation": "cidade pequena",
+      "pronunciation": "/taʊn/",
+      "category": "noun",
+      "frequency": 328,
+      "examples": [
+        {
+          "en": "Small town.",
+          "pt": "Cidade pequena."
+        },
+        {
+          "en": "Downtown.",
+          "pt": "Centro da cidade."
+        }
+      ]
+    },
+    {
+      "id": 329,
+      "word": "country",
+      "translation": "país, campo",
+      "pronunciation": "/ˈkʌntri/",
+      "category": "noun",
+      "frequency": 329,
+      "examples": [
+        {
+          "en": "My country.",
+          "pt": "Meu país."
+        },
+        {
+          "en": "In the country.",
+          "pt": "No campo."
+        }
+      ]
+    },
+    {
+      "id": 330,
+      "word": "table",
+      "translation": "mesa",
+      "pronunciation": "/ˈteɪbl/",
+      "category": "noun",
+      "frequency": 330,
+      "examples": [
+        {
+          "en": "On the table.",
+          "pt": "Na mesa."
+        },
+        {
+          "en": "Dinner table.",
+          "pt": "Mesa de jantar."
+        }
+      ]
+    },
+    {
+      "id": 331,
+      "word": "chair",
+      "translation": "cadeira",
+      "pronunciation": "/tʃeər/",
+      "category": "noun",
+      "frequency": 331,
+      "examples": [
+        {
+          "en": "Sit on the chair.",
+          "pt": "Sente na cadeira."
+        },
+        {
+          "en": "Office chair.",
+          "pt": "Cadeira de escritório."
+        }
+      ]
+    },
+    {
+      "id": 332,
+      "word": "bed",
+      "translation": "cama",
+      "pronunciation": "/bed/",
+      "category": "noun",
+      "frequency": 332,
+      "examples": [
+        {
+          "en": "Go to bed.",
+          "pt": "Vá para a cama."
+        },
+        {
+          "en": "In bed.",
+          "pt": "Na cama."
+        }
+      ]
+    },
+    {
+      "id": 333,
+      "word": "window",
+      "translation": "janela",
+      "pronunciation": "/ˈwɪndəʊ/",
+      "category": "noun",
+      "frequency": 333,
+      "examples": [
+        {
+          "en": "Open the window.",
+          "pt": "Abra a janela."
+        },
+        {
+          "en": "Window seat.",
+          "pt": "Assento na janela."
+        }
+      ]
+    },
+    {
+      "id": 334,
+      "word": "wall",
+      "translation": "parede",
+      "pronunciation": "/wɔːl/",
+      "category": "noun",
+      "frequency": 334,
+      "examples": [
+        {
+          "en": "On the wall.",
+          "pt": "Na parede."
+        },
+        {
+          "en": "Brick wall.",
+          "pt": "Parede de tijolos."
+        }
+      ]
+    },
+    {
+      "id": 335,
+      "word": "floor",
+      "translation": "chão, andar",
+      "pronunciation": "/flɔːr/",
+      "category": "noun",
+      "frequency": 335,
+      "examples": [
+        {
+          "en": "On the floor.",
+          "pt": "No chão."
+        },
+        {
+          "en": "First floor.",
+          "pt": "Primeiro andar."
+        }
+      ]
+    },
+    {
+      "id": 336,
+      "word": "phone",
+      "translation": "telefone",
+      "pronunciation": "/fəʊn/",
+      "category": "noun",
+      "frequency": 336,
+      "examples": [
+        {
+          "en": "Answer the phone.",
+          "pt": "Atenda o telefone."
+        },
+        {
+          "en": "Cell phone.",
+          "pt": "Celular."
+        }
+      ]
+    },
+    {
+      "id": 337,
+      "word": "computer",
+      "translation": "computador",
+      "pronunciation": "/kəmˈpjuːtər/",
+      "category": "noun",
+      "frequency": 337,
+      "examples": [
+        {
+          "en": "Use the computer.",
+          "pt": "Use o computador."
+        },
+        {
+          "en": "Computer screen.",
+          "pt": "Tela do computador."
+        }
+      ]
+    },
+    {
+      "id": 338,
+      "word": "internet",
+      "translation": "internet",
+      "pronunciation": "/ˈɪntərnet/",
+      "category": "noun",
+      "frequency": 338,
+      "examples": [
+        {
+          "en": "On the internet.",
+          "pt": "Na internet."
+        },
+        {
+          "en": "Internet connection.",
+          "pt": "Conexão de internet."
+        }
+      ]
+    },
+    {
+      "id": 339,
+      "word": "email",
+      "translation": "email",
+      "pronunciation": "/ˈiːmeɪl/",
+      "category": "noun",
+      "frequency": 339,
+      "examples": [
+        {
+          "en": "Send an email.",
+          "pt": "Envie um email."
+        },
+        {
+          "en": "Check your email.",
+          "pt": "Verifique seu email."
+        }
+      ]
+    },
+    {
+      "id": 340,
+      "word": "picture",
+      "translation": "foto, imagem",
+      "pronunciation": "/ˈpɪktʃər/",
+      "category": "noun",
+      "frequency": 340,
+      "examples": [
+        {
+          "en": "Take a picture.",
+          "pt": "Tire uma foto."
+        },
+        {
+          "en": "Beautiful picture.",
+          "pt": "Foto bonita."
+        }
+      ]
+    },
+    {
+      "id": 341,
+      "word": "movie",
+      "translation": "filme",
+      "pronunciation": "/ˈmuːvi/",
+      "category": "noun",
+      "frequency": 341,
+      "examples": [
+        {
+          "en": "Watch a movie.",
+          "pt": "Assistir um filme."
+        },
+        {
+          "en": "Good movie.",
+          "pt": "Bom filme."
+        }
+      ]
+    },
+    {
+      "id": 342,
+      "word": "song",
+      "translation": "música, canção",
+      "pronunciation": "/sɒŋ/",
+      "category": "noun",
+      "frequency": 342,
+      "examples": [
+        {
+          "en": "My favorite song.",
+          "pt": "Minha música favorita."
+        },
+        {
+          "en": "Love song.",
+          "pt": "Canção de amor."
+        }
+      ]
+    },
+    {
+      "id": 343,
+      "word": "color",
+      "translation": "cor",
+      "pronunciation": "/ˈkʌlər/",
+      "category": "noun",
+      "frequency": 343,
+      "examples": [
+        {
+          "en": "What color?",
+          "pt": "Que cor?"
+        },
+        {
+          "en": "Favorite color.",
+          "pt": "Cor favorita."
+        }
+      ]
+    },
+    {
+      "id": 344,
+      "word": "size",
+      "translation": "tamanho",
+      "pronunciation": "/saɪz/",
+      "category": "noun",
+      "frequency": 344,
+      "examples": [
+        {
+          "en": "What size?",
+          "pt": "Que tamanho?"
+        },
+        {
+          "en": "Large size.",
+          "pt": "Tamanho grande."
+        }
+      ]
+    },
+    {
+      "id": 345,
+      "word": "price",
+      "translation": "preço",
+      "pronunciation": "/praɪs/",
+      "category": "noun",
+      "frequency": 345,
+      "examples": [
+        {
+          "en": "What's the price?",
+          "pt": "Qual é o preço?"
+        },
+        {
+          "en": "Good price.",
+          "pt": "Bom preço."
+        }
+      ]
+    },
+    {
+      "id": 346,
+      "word": "problem",
+      "translation": "problema",
+      "pronunciation": "/ˈprɒbləm/",
+      "category": "noun",
+      "frequency": 346,
+      "examples": [
+        {
+          "en": "No problem.",
+          "pt": "Sem problema."
+        },
+        {
+          "en": "Big problem.",
+          "pt": "Grande problema."
+        }
+      ]
+    },
+    {
+      "id": 347,
+      "word": "idea",
+      "translation": "ideia",
+      "pronunciation": "/aɪˈdɪə/",
+      "category": "noun",
+      "frequency": 347,
+      "examples": [
+        {
+          "en": "Good idea!",
+          "pt": "Boa ideia!"
+        },
+        {
+          "en": "I have an idea.",
+          "pt": "Tenho uma ideia."
+        }
+      ]
+    },
+    {
+      "id": 348,
+      "word": "reason",
+      "translation": "razão, motivo",
+      "pronunciation": "/ˈriːzən/",
+      "category": "noun",
+      "frequency": 348,
+      "examples": [
+        {
+          "en": "For this reason.",
+          "pt": "Por essa razão."
+        },
+        {
+          "en": "The reason why.",
+          "pt": "O motivo pelo qual."
+        }
+      ]
+    },
+    {
+      "id": 349,
+      "word": "example",
+      "translation": "exemplo",
+      "pronunciation": "/ɪɡˈzɑːmpl/",
+      "category": "noun",
+      "frequency": 349,
+      "examples": [
+        {
+          "en": "For example.",
+          "pt": "Por exemplo."
+        },
+        {
+          "en": "Good example.",
+          "pt": "Bom exemplo."
+        }
+      ]
+    },
+    {
+      "id": 350,
+      "word": "answer",
+      "translation": "resposta",
+      "pronunciation": "/ˈɑːnsər/",
+      "category": "noun",
+      "frequency": 350,
+      "examples": [
+        {
+          "en": "The right answer.",
+          "pt": "A resposta certa."
+        },
+        {
+          "en": "I need an answer.",
+          "pt": "Preciso de uma resposta."
+        }
+      ]
+    },
+    {
+      "id": 351,
+      "word": "news",
+      "translation": "notícias",
+      "pronunciation": "/njuːz/",
+      "category": "noun",
+      "frequency": 351,
+      "examples": [
+        {
+          "en": "Good news!",
+          "pt": "Boas notícias!"
+        },
+        {
+          "en": "Bad news.",
+          "pt": "Más notícias."
+        }
+      ]
+    },
+    {
+      "id": 352,
+      "word": "information",
+      "translation": "informação",
+      "pronunciation": "/ˌɪnfərˈmeɪʃən/",
+      "category": "noun",
+      "frequency": 352,
+      "examples": [
+        {
+          "en": "More information.",
+          "pt": "Mais informação."
+        },
+        {
+          "en": "Important information.",
+          "pt": "Informação importante."
+        }
+      ]
+    },
+    {
+      "id": 353,
+      "word": "truth",
+      "translation": "verdade",
+      "pronunciation": "/truːθ/",
+      "category": "noun",
+      "frequency": 353,
+      "examples": [
+        {
+          "en": "The truth is...",
+          "pt": "A verdade é..."
+        },
+        {
+          "en": "Tell the truth.",
+          "pt": "Diga a verdade."
+        }
+      ]
+    },
+    {
+      "id": 354,
+      "word": "lie",
+      "translation": "mentira",
+      "pronunciation": "/laɪ/",
+      "category": "noun",
+      "frequency": 354,
+      "examples": [
+        {
+          "en": "That's a lie.",
+          "pt": "Isso é mentira."
+        },
+        {
+          "en": "Don't lie.",
+          "pt": "Não minta."
+        }
+      ]
+    },
+    {
+      "id": 355,
+      "word": "dream",
+      "translation": "sonho",
+      "pronunciation": "/driːm/",
+      "category": "noun",
+      "frequency": 355,
+      "examples": [
+        {
+          "en": "I have a dream.",
+          "pt": "Eu tenho um sonho."
+        },
+        {
+          "en": "Sweet dreams.",
+          "pt": "Bons sonhos."
+        }
+      ]
+    },
+    {
+      "id": 356,
+      "word": "hope",
+      "translation": "esperança",
+      "pronunciation": "/həʊp/",
+      "category": "noun",
+      "frequency": 356,
+      "examples": [
+        {
+          "en": "I hope so.",
+          "pt": "Espero que sim."
+        },
+        {
+          "en": "Don't lose hope.",
+          "pt": "Não perca a esperança."
+        }
+      ]
+    },
+    {
+      "id": 357,
+      "word": "fear",
+      "translation": "medo",
+      "pronunciation": "/fɪər/",
+      "category": "noun",
+      "frequency": 357,
+      "examples": [
+        {
+          "en": "No fear.",
+          "pt": "Sem medo."
+        },
+        {
+          "en": "Face your fears.",
+          "pt": "Enfrente seus medos."
+        }
+      ]
+    },
+    {
+      "id": 358,
+      "word": "pain",
+      "translation": "dor",
+      "pronunciation": "/peɪn/",
+      "category": "noun",
+      "frequency": 358,
+      "examples": [
+        {
+          "en": "No pain, no gain.",
+          "pt": "Sem dor, sem ganho."
+        },
+        {
+          "en": "I feel pain.",
+          "pt": "Sinto dor."
+        }
+      ]
+    },
+    {
+      "id": 359,
+      "word": "happiness",
+      "translation": "felicidade",
+      "pronunciation": "/ˈhæpinəs/",
+      "category": "noun",
+      "frequency": 359,
+      "examples": [
+        {
+          "en": "Find happiness.",
+          "pt": "Encontre a felicidade."
+        },
+        {
+          "en": "True happiness.",
+          "pt": "Felicidade verdadeira."
+        }
+      ]
+    },
+    {
+      "id": 360,
+      "word": "success",
+      "translation": "sucesso",
+      "pronunciation": "/səkˈses/",
+      "category": "noun",
+      "frequency": 360,
+      "examples": [
+        {
+          "en": "Great success!",
+          "pt": "Grande sucesso!"
+        },
+        {
+          "en": "Key to success.",
+          "pt": "Chave do sucesso."
+        }
+      ]
+    },
+    {
+      "id": 361,
+      "word": "future",
+      "translation": "futuro",
+      "pronunciation": "/ˈfjuːtʃər/",
+      "category": "noun",
+      "frequency": 361,
+      "examples": [
+        {
+          "en": "In the future.",
+          "pt": "No futuro."
+        },
+        {
+          "en": "Bright future.",
+          "pt": "Futuro brilhante."
+        }
+      ]
+    },
+    {
+      "id": 362,
+      "word": "past",
+      "translation": "passado",
+      "pronunciation": "/pɑːst/",
+      "category": "noun",
+      "frequency": 362,
+      "examples": [
+        {
+          "en": "In the past.",
+          "pt": "No passado."
+        },
+        {
+          "en": "Forget the past.",
+          "pt": "Esqueça o passado."
+        }
+      ]
+    },
+    {
+      "id": 363,
+      "word": "present",
+      "translation": "presente",
+      "pronunciation": "/ˈprezənt/",
+      "category": "noun",
+      "frequency": 363,
+      "examples": [
+        {
+          "en": "Live in the present.",
+          "pt": "Viva o presente."
+        },
+        {
+          "en": "A present for you.",
+          "pt": "Um presente para você."
+        }
+      ]
+    },
+    {
+      "id": 364,
+      "word": "beautiful",
+      "translation": "bonito, lindo",
+      "pronunciation": "/ˈbjuːtɪfl/",
+      "category": "adjective",
+      "frequency": 364,
+      "examples": [
+        {
+          "en": "Beautiful day.",
+          "pt": "Dia lindo."
+        },
+        {
+          "en": "You're beautiful.",
+          "pt": "Você é linda."
+        }
+      ]
+    },
+    {
+      "id": 365,
+      "word": "ugly",
+      "translation": "feio",
+      "pronunciation": "/ˈʌɡli/",
+      "category": "adjective",
+      "frequency": 365,
+      "examples": [
+        {
+          "en": "Ugly truth.",
+          "pt": "Verdade feia."
+        },
+        {
+          "en": "Not ugly.",
+          "pt": "Não é feio."
+        }
+      ]
+    },
+    {
+      "id": 366,
+      "word": "happy",
+      "translation": "feliz",
+      "pronunciation": "/ˈhæpi/",
+      "category": "adjective",
+      "frequency": 366,
+      "examples": [
+        {
+          "en": "I'm happy.",
+          "pt": "Estou feliz."
+        },
+        {
+          "en": "Happy birthday!",
+          "pt": "Feliz aniversário!"
+        }
+      ]
+    },
+    {
+      "id": 367,
+      "word": "sad",
+      "translation": "triste",
+      "pronunciation": "/sæd/",
+      "category": "adjective",
+      "frequency": 367,
+      "examples": [
+        {
+          "en": "I'm sad.",
+          "pt": "Estou triste."
+        },
+        {
+          "en": "Sad story.",
+          "pt": "História triste."
+        }
+      ]
+    },
+    {
+      "id": 368,
+      "word": "angry",
+      "translation": "com raiva",
+      "pronunciation": "/ˈæŋɡri/",
+      "category": "adjective",
+      "frequency": 368,
+      "examples": [
+        {
+          "en": "Don't be angry.",
+          "pt": "Não fique com raiva."
+        },
+        {
+          "en": "I'm angry.",
+          "pt": "Estou com raiva."
+        }
+      ]
+    },
+    {
+      "id": 369,
+      "word": "tired",
+      "translation": "cansado",
+      "pronunciation": "/ˈtaɪəd/",
+      "category": "adjective",
+      "frequency": 369,
+      "examples": [
+        {
+          "en": "I'm tired.",
+          "pt": "Estou cansado."
+        },
+        {
+          "en": "So tired.",
+          "pt": "Tão cansado."
+        }
+      ]
+    },
+    {
+      "id": 370,
+      "word": "hungry",
+      "translation": "com fome",
+      "pronunciation": "/ˈhʌŋɡri/",
+      "category": "adjective",
+      "frequency": 370,
+      "examples": [
+        {
+          "en": "I'm hungry.",
+          "pt": "Estou com fome."
+        },
+        {
+          "en": "Very hungry.",
+          "pt": "Muito faminto."
+        }
+      ]
+    },
+    {
+      "id": 371,
+      "word": "thirsty",
+      "translation": "com sede",
+      "pronunciation": "/ˈθɜːsti/",
+      "category": "adjective",
+      "frequency": 371,
+      "examples": [
+        {
+          "en": "I'm thirsty.",
+          "pt": "Estou com sede."
+        },
+        {
+          "en": "Very thirsty.",
+          "pt": "Muita sede."
+        }
+      ]
+    },
+    {
+      "id": 372,
+      "word": "hot",
+      "translation": "quente",
+      "pronunciation": "/hɒt/",
+      "category": "adjective",
+      "frequency": 372,
+      "examples": [
+        {
+          "en": "It's hot.",
+          "pt": "Está quente."
+        },
+        {
+          "en": "Hot weather.",
+          "pt": "Tempo quente."
+        }
+      ]
+    },
+    {
+      "id": 373,
+      "word": "cold",
+      "translation": "frio",
+      "pronunciation": "/kəʊld/",
+      "category": "adjective",
+      "frequency": 373,
+      "examples": [
+        {
+          "en": "It's cold.",
+          "pt": "Está frio."
+        },
+        {
+          "en": "Cold water.",
+          "pt": "Água fria."
+        }
+      ]
+    },
+    {
+      "id": 374,
+      "word": "warm",
+      "translation": "morno, aconchegante",
+      "pronunciation": "/wɔːm/",
+      "category": "adjective",
+      "frequency": 374,
+      "examples": [
+        {
+          "en": "Warm weather.",
+          "pt": "Tempo ameno."
+        },
+        {
+          "en": "Warm welcome.",
+          "pt": "Recepção calorosa."
+        }
+      ]
+    },
+    {
+      "id": 375,
+      "word": "cool",
+      "translation": "legal, fresco",
+      "pronunciation": "/kuːl/",
+      "category": "adjective",
+      "frequency": 375,
+      "examples": [
+        {
+          "en": "That's cool!",
+          "pt": "Isso é legal!"
+        },
+        {
+          "en": "Cool breeze.",
+          "pt": "Brisa fresca."
+        }
+      ]
+    },
+    {
+      "id": 376,
+      "word": "fast",
+      "translation": "rápido",
+      "pronunciation": "/fɑːst/",
+      "category": "adjective",
+      "frequency": 376,
+      "examples": [
+        {
+          "en": "Fast car.",
+          "pt": "Carro rápido."
+        },
+        {
+          "en": "Run fast.",
+          "pt": "Corra rápido."
+        }
+      ]
+    },
+    {
+      "id": 377,
+      "word": "slow",
+      "translation": "lento",
+      "pronunciation": "/sləʊ/",
+      "category": "adjective",
+      "frequency": 377,
+      "examples": [
+        {
+          "en": "Slow down.",
+          "pt": "Diminua a velocidade."
+        },
+        {
+          "en": "Too slow.",
+          "pt": "Muito lento."
+        }
+      ]
+    },
+    {
+      "id": 378,
+      "word": "easy",
+      "translation": "fácil",
+      "pronunciation": "/ˈiːzi/",
+      "category": "adjective",
+      "frequency": 378,
+      "examples": [
+        {
+          "en": "It's easy.",
+          "pt": "É fácil."
+        },
+        {
+          "en": "Easy to learn.",
+          "pt": "Fácil de aprender."
+        }
+      ]
+    },
+    {
+      "id": 379,
+      "word": "hard",
+      "translation": "difícil, duro",
+      "pronunciation": "/hɑːd/",
+      "category": "adjective",
+      "frequency": 379,
+      "examples": [
+        {
+          "en": "It's hard.",
+          "pt": "É difícil."
+        },
+        {
+          "en": "Hard work.",
+          "pt": "Trabalho duro."
+        }
+      ]
+    },
+    {
+      "id": 380,
+      "word": "difficult",
+      "translation": "difícil",
+      "pronunciation": "/ˈdɪfɪkəlt/",
+      "category": "adjective",
+      "frequency": 380,
+      "examples": [
+        {
+          "en": "Very difficult.",
+          "pt": "Muito difícil."
+        },
+        {
+          "en": "Difficult question.",
+          "pt": "Pergunta difícil."
+        }
+      ]
+    },
+    {
+      "id": 381,
+      "word": "simple",
+      "translation": "simples",
+      "pronunciation": "/ˈsɪmpl/",
+      "category": "adjective",
+      "frequency": 381,
+      "examples": [
+        {
+          "en": "Keep it simple.",
+          "pt": "Mantenha simples."
+        },
+        {
+          "en": "Simple answer.",
+          "pt": "Resposta simples."
+        }
+      ]
+    },
+    {
+      "id": 382,
+      "word": "possible",
+      "translation": "possível",
+      "pronunciation": "/ˈpɒsəbl/",
+      "category": "adjective",
+      "frequency": 382,
+      "examples": [
+        {
+          "en": "Is it possible?",
+          "pt": "É possível?"
+        },
+        {
+          "en": "Everything is possible.",
+          "pt": "Tudo é possível."
+        }
+      ]
+    },
+    {
+      "id": 383,
+      "word": "impossible",
+      "translation": "impossível",
+      "pronunciation": "/ɪmˈpɒsəbl/",
+      "category": "adjective",
+      "frequency": 383,
+      "examples": [
+        {
+          "en": "Nothing is impossible.",
+          "pt": "Nada é impossível."
+        },
+        {
+          "en": "Mission impossible.",
+          "pt": "Missão impossível."
+        }
+      ]
+    },
+    {
+      "id": 384,
+      "word": "free",
+      "translation": "livre, grátis",
+      "pronunciation": "/friː/",
+      "category": "adjective",
+      "frequency": 384,
+      "examples": [
+        {
+          "en": "Free time.",
+          "pt": "Tempo livre."
+        },
+        {
+          "en": "It's free.",
+          "pt": "É grátis."
+        }
+      ]
+    },
+    {
+      "id": 385,
+      "word": "busy",
+      "translation": "ocupado",
+      "pronunciation": "/ˈbɪzi/",
+      "category": "adjective",
+      "frequency": 385,
+      "examples": [
+        {
+          "en": "I'm busy.",
+          "pt": "Estou ocupado."
+        },
+        {
+          "en": "Busy day.",
+          "pt": "Dia ocupado."
+        }
+      ]
+    },
+    {
+      "id": 386,
+      "word": "ready",
+      "translation": "pronto",
+      "pronunciation": "/ˈredi/",
+      "category": "adjective",
+      "frequency": 386,
+      "examples": [
+        {
+          "en": "I'm ready.",
+          "pt": "Estou pronto."
+        },
+        {
+          "en": "Get ready.",
+          "pt": "Prepare-se."
+        }
+      ]
+    },
+    {
+      "id": 387,
+      "word": "wrong",
+      "translation": "errado",
+      "pronunciation": "/rɒŋ/",
+      "category": "adjective",
+      "frequency": 387,
+      "examples": [
+        {
+          "en": "You're wrong.",
+          "pt": "Você está errado."
+        },
+        {
+          "en": "Something is wrong.",
+          "pt": "Algo está errado."
+        }
+      ]
+    },
+    {
+      "id": 388,
+      "word": "safe",
+      "translation": "seguro",
+      "pronunciation": "/seɪf/",
+      "category": "adjective",
+      "frequency": 388,
+      "examples": [
+        {
+          "en": "Stay safe.",
+          "pt": "Fique seguro."
+        },
+        {
+          "en": "Safe place.",
+          "pt": "Lugar seguro."
+        }
+      ]
+    },
+    {
+      "id": 389,
+      "word": "dangerous",
+      "translation": "perigoso",
+      "pronunciation": "/ˈdeɪndʒərəs/",
+      "category": "adjective",
+      "frequency": 389,
+      "examples": [
+        {
+          "en": "It's dangerous.",
+          "pt": "É perigoso."
+        },
+        {
+          "en": "Dangerous road.",
+          "pt": "Estrada perigosa."
+        }
+      ]
+    },
+    {
+      "id": 390,
+      "word": "strong",
+      "translation": "forte",
+      "pronunciation": "/strɒŋ/",
+      "category": "adjective",
+      "frequency": 390,
+      "examples": [
+        {
+          "en": "Stay strong.",
+          "pt": "Fique forte."
+        },
+        {
+          "en": "Strong man.",
+          "pt": "Homem forte."
+        }
+      ]
+    },
+    {
+      "id": 391,
+      "word": "weak",
+      "translation": "fraco",
+      "pronunciation": "/wiːk/",
+      "category": "adjective",
+      "frequency": 391,
+      "examples": [
+        {
+          "en": "I feel weak.",
+          "pt": "Me sinto fraco."
+        },
+        {
+          "en": "Weak point.",
+          "pt": "Ponto fraco."
+        }
+      ]
+    },
+    {
+      "id": 392,
+      "word": "rich",
+      "translation": "rico",
+      "pronunciation": "/rɪtʃ/",
+      "category": "adjective",
+      "frequency": 392,
+      "examples": [
+        {
+          "en": "Get rich.",
+          "pt": "Ficar rico."
+        },
+        {
+          "en": "Rich people.",
+          "pt": "Pessoas ricas."
+        }
+      ]
+    },
+    {
+      "id": 393,
+      "word": "poor",
+      "translation": "pobre",
+      "pronunciation": "/pɔːr/",
+      "category": "adjective",
+      "frequency": 393,
+      "examples": [
+        {
+          "en": "Poor people.",
+          "pt": "Pessoas pobres."
+        },
+        {
+          "en": "Poor thing.",
+          "pt": "Coitado."
+        }
+      ]
+    },
+    {
+      "id": 394,
+      "word": "cheap",
+      "translation": "barato",
+      "pronunciation": "/tʃiːp/",
+      "category": "adjective",
+      "frequency": 394,
+      "examples": [
+        {
+          "en": "It's cheap.",
+          "pt": "É barato."
+        },
+        {
+          "en": "Cheap price.",
+          "pt": "Preço barato."
+        }
+      ]
+    },
+    {
+      "id": 395,
+      "word": "expensive",
+      "translation": "caro",
+      "pronunciation": "/ɪkˈspensɪv/",
+      "category": "adjective",
+      "frequency": 395,
+      "examples": [
+        {
+          "en": "Too expensive.",
+          "pt": "Muito caro."
+        },
+        {
+          "en": "Expensive car.",
+          "pt": "Carro caro."
+        }
+      ]
+    },
+    {
+      "id": 396,
+      "word": "clean",
+      "translation": "limpo",
+      "pronunciation": "/kliːn/",
+      "category": "adjective",
+      "frequency": 396,
+      "examples": [
+        {
+          "en": "Keep it clean.",
+          "pt": "Mantenha limpo."
+        },
+        {
+          "en": "Clean water.",
+          "pt": "Água limpa."
+        }
+      ]
+    },
+    {
+      "id": 397,
+      "word": "dirty",
+      "translation": "sujo",
+      "pronunciation": "/ˈdɜːti/",
+      "category": "adjective",
+      "frequency": 397,
+      "examples": [
+        {
+          "en": "It's dirty.",
+          "pt": "Está sujo."
+        },
+        {
+          "en": "Dirty hands.",
+          "pt": "Mãos sujas."
+        }
+      ]
+    },
+    {
+      "id": 398,
+      "word": "full",
+      "translation": "cheio",
+      "pronunciation": "/fʊl/",
+      "category": "adjective",
+      "frequency": 398,
+      "examples": [
+        {
+          "en": "I'm full.",
+          "pt": "Estou cheio."
+        },
+        {
+          "en": "Full moon.",
+          "pt": "Lua cheia."
+        }
+      ]
+    },
+    {
+      "id": 399,
+      "word": "empty",
+      "translation": "vazio",
+      "pronunciation": "/ˈempti/",
+      "category": "adjective",
+      "frequency": 399,
+      "examples": [
+        {
+          "en": "It's empty.",
+          "pt": "Está vazio."
+        },
+        {
+          "en": "Empty room.",
+          "pt": "Quarto vazio."
+        }
+      ]
+    },
+    {
+      "id": 400,
+      "word": "open",
+      "translation": "aberto",
+      "pronunciation": "/ˈəʊpən/",
+      "category": "adjective",
+      "frequency": 400,
+      "examples": [
+        {
+          "en": "It's open.",
+          "pt": "Está aberto."
+        },
+        {
+          "en": "Open mind.",
+          "pt": "Mente aberta."
+        }
+      ]
+    },
+    {
+      "id": 401,
+      "word": "closed",
+      "translation": "fechado",
+      "pronunciation": "/.../ ",
+      "category": "adjective",
+      "frequency": 401,
+      "examples": [
+        {
+          "en": "It's closed.",
+          "pt": "Está fechado."
+        },
+        {
+          "en": "Closed door.",
+          "pt": "Porta fechada."
+        }
+      ]
+    },
+    {
+      "id": 402,
+      "word": "near",
+      "translation": "perto",
+      "pronunciation": "/nɪər/",
+      "category": "adjective",
+      "frequency": 402,
+      "examples": [
+        {
+          "en": "It's near.",
+          "pt": "É perto."
+        },
+        {
+          "en": "Near future.",
+          "pt": "Futuro próximo."
+        }
+      ]
+    },
+    {
+      "id": 403,
+      "word": "short",
+      "translation": "curto, baixo",
+      "pronunciation": "/ʃɔːt/",
+      "category": "adjective",
+      "frequency": 403,
+      "examples": [
+        {
+          "en": "Short time.",
+          "pt": "Pouco tempo."
+        },
+        {
+          "en": "Short hair.",
+          "pt": "Cabelo curto."
+        }
+      ]
+    },
+    {
+      "id": 404,
+      "word": "tall",
+      "translation": "alto",
+      "pronunciation": "/tɔːl/",
+      "category": "adjective",
+      "frequency": 404,
+      "examples": [
+        {
+          "en": "He's tall.",
+          "pt": "Ele é alto."
+        },
+        {
+          "en": "Tall building.",
+          "pt": "Prédio alto."
+        }
+      ]
+    },
+    {
+      "id": 405,
+      "word": "wide",
+      "translation": "largo",
+      "pronunciation": "/waɪd/",
+      "category": "adjective",
+      "frequency": 405,
+      "examples": [
+        {
+          "en": "Wide road.",
+          "pt": "Estrada larga."
+        },
+        {
+          "en": "Wide open.",
+          "pt": "Bem aberto."
+        }
+      ]
+    },
+    {
+      "id": 406,
+      "word": "deep",
+      "translation": "profundo",
+      "pronunciation": "/diːp/",
+      "category": "adjective",
+      "frequency": 406,
+      "examples": [
+        {
+          "en": "Deep water.",
+          "pt": "Água profunda."
+        },
+        {
+          "en": "Deep thought.",
+          "pt": "Pensamento profundo."
+        }
+      ]
+    },
+    {
+      "id": 407,
+      "word": "dark",
+      "translation": "escuro",
+      "pronunciation": "/dɑːk/",
+      "category": "adjective",
+      "frequency": 407,
+      "examples": [
+        {
+          "en": "It's dark.",
+          "pt": "Está escuro."
+        },
+        {
+          "en": "Dark night.",
+          "pt": "Noite escura."
+        }
+      ]
+    },
+    {
+      "id": 408,
+      "word": "bright",
+      "translation": "brilhante, claro",
+      "pronunciation": "/braɪt/",
+      "category": "adjective",
+      "frequency": 408,
+      "examples": [
+        {
+          "en": "Bright future.",
+          "pt": "Futuro brilhante."
+        },
+        {
+          "en": "Bright light.",
+          "pt": "Luz forte."
+        }
+      ]
+    },
+    {
+      "id": 409,
+      "word": "quiet",
+      "translation": "quieto, silencioso",
+      "pronunciation": "/ˈkwaɪət/",
+      "category": "adjective",
+      "frequency": 409,
+      "examples": [
+        {
+          "en": "Be quiet.",
+          "pt": "Fique quieto."
+        },
+        {
+          "en": "Quiet place.",
+          "pt": "Lugar silencioso."
+        }
+      ]
+    },
+    {
+      "id": 410,
+      "word": "loud",
+      "translation": "alto (som)",
+      "pronunciation": "/laʊd/",
+      "category": "adjective",
+      "frequency": 410,
+      "examples": [
+        {
+          "en": "Too loud.",
+          "pt": "Muito alto."
+        },
+        {
+          "en": "Loud music.",
+          "pt": "Música alta."
+        }
+      ]
+    },
+    {
+      "id": 411,
+      "word": "soft",
+      "translation": "macio, suave",
+      "pronunciation": "/sɒft/",
+      "category": "adjective",
+      "frequency": 411,
+      "examples": [
+        {
+          "en": "Soft skin.",
+          "pt": "Pele macia."
+        },
+        {
+          "en": "Soft voice.",
+          "pt": "Voz suave."
+        }
+      ]
+    },
+    {
+      "id": 412,
+      "word": "sweet",
+      "translation": "doce",
+      "pronunciation": "/swiːt/",
+      "category": "adjective",
+      "frequency": 412,
+      "examples": [
+        {
+          "en": "Sweet dreams.",
+          "pt": "Bons sonhos."
+        },
+        {
+          "en": "Sweet taste.",
+          "pt": "Gosto doce."
+        }
+      ]
+    },
+    {
+      "id": 413,
+      "word": "sour",
+      "translation": "azedo",
+      "pronunciation": "/ˈsaʊər/",
+      "category": "adjective",
+      "frequency": 413,
+      "examples": [
+        {
+          "en": "Sour taste.",
+          "pt": "Gosto azedo."
+        },
+        {
+          "en": "Sour grapes.",
+          "pt": "Uvas azedas."
+        }
+      ]
+    },
+    {
+      "id": 414,
+      "word": "fresh",
+      "translation": "fresco",
+      "pronunciation": "/freʃ/",
+      "category": "adjective",
+      "frequency": 414,
+      "examples": [
+        {
+          "en": "Fresh air.",
+          "pt": "Ar fresco."
+        },
+        {
+          "en": "Fresh food.",
+          "pt": "Comida fresca."
+        }
+      ]
+    },
+    {
+      "id": 415,
+      "word": "sick",
+      "translation": "doente",
+      "pronunciation": "/sɪk/",
+      "category": "adjective",
+      "frequency": 415,
+      "examples": [
+        {
+          "en": "I'm sick.",
+          "pt": "Estou doente."
+        },
+        {
+          "en": "Sick of it.",
+          "pt": "Cansado disso."
+        }
+      ]
+    },
+    {
+      "id": 416,
+      "word": "healthy",
+      "translation": "saudável",
+      "pronunciation": "/ˈhelθi/",
+      "category": "adjective",
+      "frequency": 416,
+      "examples": [
+        {
+          "en": "Stay healthy.",
+          "pt": "Fique saudável."
+        },
+        {
+          "en": "Healthy food.",
+          "pt": "Comida saudável."
+        }
+      ]
+    },
+    {
+      "id": 417,
+      "word": "alive",
+      "translation": "vivo",
+      "pronunciation": "/əˈlaɪv/",
+      "category": "adjective",
+      "frequency": 417,
+      "examples": [
+        {
+          "en": "I'm alive.",
+          "pt": "Estou vivo."
+        },
+        {
+          "en": "Stay alive.",
+          "pt": "Fique vivo."
+        }
+      ]
+    },
+    {
+      "id": 418,
+      "word": "dead",
+      "translation": "morto",
+      "pronunciation": "/ded/",
+      "category": "adjective",
+      "frequency": 418,
+      "examples": [
+        {
+          "en": "He's dead.",
+          "pt": "Ele está morto."
+        },
+        {
+          "en": "Dead end.",
+          "pt": "Beco sem saída."
+        }
+      ]
+    },
+    {
+      "id": 419,
+      "word": "alone",
+      "translation": "sozinho",
+      "pronunciation": "/əˈləʊn/",
+      "category": "adjective",
+      "frequency": 419,
+      "examples": [
+        {
+          "en": "I'm alone.",
+          "pt": "Estou sozinho."
+        },
+        {
+          "en": "Leave me alone.",
+          "pt": "Me deixe em paz."
+        }
+      ]
+    },
+    {
+      "id": 420,
+      "word": "special",
+      "translation": "especial",
+      "pronunciation": "/ˈspeʃəl/",
+      "category": "adjective",
+      "frequency": 420,
+      "examples": [
+        {
+          "en": "You're special.",
+          "pt": "Você é especial."
+        },
+        {
+          "en": "Special day.",
+          "pt": "Dia especial."
+        }
+      ]
+    },
+    {
+      "id": 421,
+      "word": "normal",
+      "translation": "normal",
+      "pronunciation": "/ˈnɔːməl/",
+      "category": "adjective",
+      "frequency": 421,
+      "examples": [
+        {
+          "en": "It's normal.",
+          "pt": "É normal."
+        },
+        {
+          "en": "Normal life.",
+          "pt": "Vida normal."
+        }
+      ]
+    },
+    {
+      "id": 422,
+      "word": "strange",
+      "translation": "estranho",
+      "pronunciation": "/streɪndʒ/",
+      "category": "adjective",
+      "frequency": 422,
+      "examples": [
+        {
+          "en": "That's strange.",
+          "pt": "Isso é estranho."
+        },
+        {
+          "en": "Strange feeling.",
+          "pt": "Sensação estranha."
+        }
+      ]
+    },
+    {
+      "id": 423,
+      "word": "crazy",
+      "translation": "louco",
+      "pronunciation": "/ˈkreɪzi/",
+      "category": "adjective",
+      "frequency": 423,
+      "examples": [
+        {
+          "en": "That's crazy!",
+          "pt": "Isso é loucura!"
+        },
+        {
+          "en": "Crazy idea.",
+          "pt": "Ideia maluca."
+        }
+      ]
+    },
+    {
+      "id": 424,
+      "word": "perfect",
+      "translation": "perfeito",
+      "pronunciation": "/ˈpɜːfɪkt/",
+      "category": "adjective",
+      "frequency": 424,
+      "examples": [
+        {
+          "en": "It's perfect.",
+          "pt": "É perfeito."
+        },
+        {
+          "en": "Perfect day.",
+          "pt": "Dia perfeito."
+        }
+      ]
+    },
+    {
+      "id": 425,
+      "word": "terrible",
+      "translation": "terrível",
+      "pronunciation": "/ˈterəbl/",
+      "category": "adjective",
+      "frequency": 425,
+      "examples": [
+        {
+          "en": "Terrible news.",
+          "pt": "Notícias terríveis."
+        },
+        {
+          "en": "I feel terrible.",
+          "pt": "Me sinto péssimo."
+        }
+      ]
+    },
+    {
+      "id": 426,
+      "word": "wonderful",
+      "translation": "maravilhoso",
+      "pronunciation": "/ˈwʌndərfl/",
+      "category": "adjective",
+      "frequency": 426,
+      "examples": [
+        {
+          "en": "Wonderful day!",
+          "pt": "Dia maravilhoso!"
+        },
+        {
+          "en": "How wonderful!",
+          "pt": "Que maravilha!"
+        }
+      ]
+    },
+    {
+      "id": 427,
+      "word": "amazing",
+      "translation": "incrível",
+      "pronunciation": "/əˈmeɪzɪŋ/",
+      "category": "adjective",
+      "frequency": 427,
+      "examples": [
+        {
+          "en": "That's amazing!",
+          "pt": "Isso é incrível!"
+        },
+        {
+          "en": "Amazing view.",
+          "pt": "Vista incrível."
+        }
+      ]
+    },
+    {
+      "id": 428,
+      "word": "interesting",
+      "translation": "interessante",
+      "pronunciation": "/ˈɪntrəstɪŋ/",
+      "category": "adjective",
+      "frequency": 428,
+      "examples": [
+        {
+          "en": "Very interesting.",
+          "pt": "Muito interessante."
+        },
+        {
+          "en": "Interesting story.",
+          "pt": "História interessante."
+        }
+      ]
+    },
+    {
+      "id": 429,
+      "word": "boring",
+      "translation": "chato, entediante",
+      "pronunciation": "/ˈbɔːrɪŋ/",
+      "category": "adjective",
+      "frequency": 429,
+      "examples": [
+        {
+          "en": "It's boring.",
+          "pt": "É chato."
+        },
+        {
+          "en": "Boring movie.",
+          "pt": "Filme chato."
+        }
+      ]
+    },
+    {
+      "id": 430,
+      "word": "funny",
+      "translation": "engraçado",
+      "pronunciation": "/ˈfʌni/",
+      "category": "adjective",
+      "frequency": 430,
+      "examples": [
+        {
+          "en": "That's funny!",
+          "pt": "Isso é engraçado!"
+        },
+        {
+          "en": "Funny joke.",
+          "pt": "Piada engraçada."
+        }
+      ]
+    },
+    {
+      "id": 431,
+      "word": "serious",
+      "translation": "sério",
+      "pronunciation": "/ˈsɪəriəs/",
+      "category": "adjective",
+      "frequency": 431,
+      "examples": [
+        {
+          "en": "I'm serious.",
+          "pt": "Estou falando sério."
+        },
+        {
+          "en": "Serious problem.",
+          "pt": "Problema sério."
+        }
+      ]
+    },
+    {
+      "id": 432,
+      "word": "very",
+      "translation": "muito",
+      "pronunciation": "/ˈveri/",
+      "category": "adverb",
+      "frequency": 432,
+      "examples": [
+        {
+          "en": "Very good.",
+          "pt": "Muito bom."
+        },
+        {
+          "en": "Very much.",
+          "pt": "Muito."
+        }
+      ]
+    },
+    {
+      "id": 433,
+      "word": "really",
+      "translation": "realmente",
+      "pronunciation": "/ˈrɪəli/",
+      "category": "adverb",
+      "frequency": 433,
+      "examples": [
+        {
+          "en": "Really?",
+          "pt": "Sério?"
+        },
+        {
+          "en": "I really like it.",
+          "pt": "Eu realmente gosto."
+        }
+      ]
+    },
+    {
+      "id": 434,
+      "word": "too",
+      "translation": "também, demais",
+      "pronunciation": "/tuː/",
+      "category": "adverb",
+      "frequency": 434,
+      "examples": [
+        {
+          "en": "Me too.",
+          "pt": "Eu também."
+        },
+        {
+          "en": "Too much.",
+          "pt": "Demais."
+        }
+      ]
+    },
+    {
+      "id": 435,
+      "word": "maybe",
+      "translation": "talvez",
+      "pronunciation": "/ˈmeɪbi/",
+      "category": "adverb",
+      "frequency": 435,
+      "examples": [
+        {
+          "en": "Maybe later.",
+          "pt": "Talvez depois."
+        },
+        {
+          "en": "Maybe not.",
+          "pt": "Talvez não."
+        }
+      ]
+    },
+    {
+      "id": 436,
+      "word": "probably",
+      "translation": "provavelmente",
+      "pronunciation": "/ˈprɒbəbli/",
+      "category": "adverb",
+      "frequency": 436,
+      "examples": [
+        {
+          "en": "Probably yes.",
+          "pt": "Provavelmente sim."
+        },
+        {
+          "en": "Probably not.",
+          "pt": "Provavelmente não."
+        }
+      ]
+    },
+    {
+      "id": 437,
+      "word": "already",
+      "translation": "já",
+      "pronunciation": "/ɔːlˈredi/",
+      "category": "adverb",
+      "frequency": 437,
+      "examples": [
+        {
+          "en": "I already know.",
+          "pt": "Eu já sei."
+        },
+        {
+          "en": "Already done.",
+          "pt": "Já feito."
+        }
+      ]
+    },
+    {
+      "id": 438,
+      "word": "soon",
+      "translation": "em breve",
+      "pronunciation": "/suːn/",
+      "category": "adverb",
+      "frequency": 438,
+      "examples": [
+        {
+          "en": "See you soon.",
+          "pt": "Te vejo em breve."
+        },
+        {
+          "en": "Coming soon.",
+          "pt": "Em breve."
+        }
+      ]
+    },
+    {
+      "id": 439,
+      "word": "later",
+      "translation": "depois, mais tarde",
+      "pronunciation": "/ˈleɪtər/",
+      "category": "adverb",
+      "frequency": 439,
+      "examples": [
+        {
+          "en": "See you later.",
+          "pt": "Até mais."
+        },
+        {
+          "en": "Later today.",
+          "pt": "Mais tarde hoje."
+        }
+      ]
+    },
+    {
+      "id": 440,
+      "word": "early",
+      "translation": "cedo",
+      "pronunciation": "/ˈɜːli/",
+      "category": "adverb",
+      "frequency": 440,
+      "examples": [
+        {
+          "en": "Wake up early.",
+          "pt": "Acorde cedo."
+        },
+        {
+          "en": "Too early.",
+          "pt": "Muito cedo."
+        }
+      ]
+    },
+    {
+      "id": 441,
+      "word": "quickly",
+      "translation": "rapidamente",
+      "pronunciation": "/ˈkwɪkli/",
+      "category": "adverb",
+      "frequency": 441,
+      "examples": [
+        {
+          "en": "Come quickly.",
+          "pt": "Venha rápido."
+        },
+        {
+          "en": "Finish quickly.",
+          "pt": "Termine rápido."
+        }
+      ]
+    },
+    {
+      "id": 442,
+      "word": "slowly",
+      "translation": "devagar",
+      "pronunciation": "/ˈsləʊli/",
+      "category": "adverb",
+      "frequency": 442,
+      "examples": [
+        {
+          "en": "Speak slowly.",
+          "pt": "Fale devagar."
+        },
+        {
+          "en": "Walk slowly.",
+          "pt": "Ande devagar."
+        }
+      ]
+    },
+    {
+      "id": 443,
+      "word": "finally",
+      "translation": "finalmente",
+      "pronunciation": "/ˈfaɪnəli/",
+      "category": "adverb",
+      "frequency": 443,
+      "examples": [
+        {
+          "en": "Finally!",
+          "pt": "Finalmente!"
+        },
+        {
+          "en": "Finally done.",
+          "pt": "Finalmente terminado."
+        }
+      ]
+    },
+    {
+      "id": 444,
+      "word": "usually",
+      "translation": "geralmente",
+      "pronunciation": "/ˈjuːʒuəli/",
+      "category": "adverb",
+      "frequency": 444,
+      "examples": [
+        {
+          "en": "I usually wake up early.",
+          "pt": "Geralmente acordo cedo."
+        },
+        {
+          "en": "Usually not.",
+          "pt": "Geralmente não."
+        }
+      ]
+    },
+    {
+      "id": 445,
+      "word": "sometimes",
+      "translation": "às vezes",
+      "pronunciation": "/ˈsʌmtaɪmz/",
+      "category": "adverb",
+      "frequency": 445,
+      "examples": [
+        {
+          "en": "Sometimes I forget.",
+          "pt": "Às vezes eu esqueço."
+        },
+        {
+          "en": "Sometimes yes.",
+          "pt": "Às vezes sim."
+        }
+      ]
+    },
+    {
+      "id": 446,
+      "word": "often",
+      "translation": "frequentemente",
+      "pronunciation": "/ˈɒfən/",
+      "category": "adverb",
+      "frequency": 446,
+      "examples": [
+        {
+          "en": "I often go there.",
+          "pt": "Vou lá frequentemente."
+        },
+        {
+          "en": "How often?",
+          "pt": "Com que frequência?"
+        }
+      ]
+    },
+    {
+      "id": 447,
+      "word": "seldom",
+      "translation": "raramente",
+      "pronunciation": "/ˈseldəm/",
+      "category": "adverb",
+      "frequency": 447,
+      "examples": [
+        {
+          "en": "I seldom eat meat.",
+          "pt": "Raramente como carne."
+        },
+        {
+          "en": "Seldom seen.",
+          "pt": "Raramente visto."
+        }
+      ]
+    },
+    {
+      "id": 448,
+      "word": "everywhere",
+      "translation": "em todo lugar",
+      "pronunciation": "/ˈevriweər/",
+      "category": "adverb",
+      "frequency": 448,
+      "examples": [
+        {
+          "en": "Everywhere I go.",
+          "pt": "Em todo lugar que vou."
+        },
+        {
+          "en": "It's everywhere.",
+          "pt": "Está em todo lugar."
+        }
+      ]
+    },
+    {
+      "id": 449,
+      "word": "somewhere",
+      "translation": "em algum lugar",
+      "pronunciation": "/ˈsʌmweər/",
+      "category": "adverb",
+      "frequency": 449,
+      "examples": [
+        {
+          "en": "Somewhere out there.",
+          "pt": "Em algum lugar por aí."
+        },
+        {
+          "en": "Let's go somewhere.",
+          "pt": "Vamos a algum lugar."
+        }
+      ]
+    },
+    {
+      "id": 450,
+      "word": "nowhere",
+      "translation": "em lugar nenhum",
+      "pronunciation": "/ˈnəʊweər/",
+      "category": "adverb",
+      "frequency": 450,
+      "examples": [
+        {
+          "en": "Going nowhere.",
+          "pt": "Indo a lugar nenhum."
+        },
+        {
+          "en": "Nowhere to go.",
+          "pt": "Sem lugar para ir."
+        }
+      ]
+    },
+    {
+      "id": 451,
+      "word": "inside",
+      "translation": "dentro",
+      "pronunciation": "/ˌɪnˈsaɪd/",
+      "category": "adverb",
+      "frequency": 451,
+      "examples": [
+        {
+          "en": "Come inside.",
+          "pt": "Entre."
+        },
+        {
+          "en": "Stay inside.",
+          "pt": "Fique dentro."
+        }
+      ]
+    },
+    {
+      "id": 452,
+      "word": "outside",
+      "translation": "fora",
+      "pronunciation": "/ˌaʊtˈsaɪd/",
+      "category": "adverb",
+      "frequency": 452,
+      "examples": [
+        {
+          "en": "Go outside.",
+          "pt": "Vá para fora."
+        },
+        {
+          "en": "It's cold outside.",
+          "pt": "Está frio lá fora."
+        }
+      ]
+    },
+    {
+      "id": 453,
+      "word": "above",
+      "translation": "acima",
+      "pronunciation": "/əˈbʌv/",
+      "category": "preposition",
+      "frequency": 453,
+      "examples": [
+        {
+          "en": "Above the clouds.",
+          "pt": "Acima das nuvens."
+        },
+        {
+          "en": "See above.",
+          "pt": "Veja acima."
+        }
+      ]
+    },
+    {
+      "id": 454,
+      "word": "below",
+      "translation": "abaixo",
+      "pronunciation": "/bɪˈləʊ/",
+      "category": "preposition",
+      "frequency": 454,
+      "examples": [
+        {
+          "en": "Below zero.",
+          "pt": "Abaixo de zero."
+        },
+        {
+          "en": "See below.",
+          "pt": "Veja abaixo."
+        }
+      ]
+    },
+    {
+      "id": 455,
+      "word": "behind",
+      "translation": "atrás",
+      "pronunciation": "/bɪˈhaɪnd/",
+      "category": "preposition",
+      "frequency": 455,
+      "examples": [
+        {
+          "en": "Behind you.",
+          "pt": "Atrás de você."
+        },
+        {
+          "en": "Stay behind.",
+          "pt": "Fique atrás."
+        }
+      ]
+    },
+    {
+      "id": 456,
+      "word": "beside",
+      "translation": "ao lado",
+      "pronunciation": "/bɪˈsaɪd/",
+      "category": "preposition",
+      "frequency": 456,
+      "examples": [
+        {
+          "en": "Beside me.",
+          "pt": "Ao meu lado."
+        },
+        {
+          "en": "Sit beside me.",
+          "pt": "Sente ao meu lado."
+        }
+      ]
+    },
+    {
+      "id": 457,
+      "word": "across",
+      "translation": "através, do outro lado",
+      "pronunciation": "/əˈkrɒs/",
+      "category": "preposition",
+      "frequency": 457,
+      "examples": [
+        {
+          "en": "Across the street.",
+          "pt": "Do outro lado da rua."
+        },
+        {
+          "en": "Walk across.",
+          "pt": "Atravesse."
+        }
+      ]
+    },
+    {
+      "id": 458,
+      "word": "along",
+      "translation": "ao longo",
+      "pronunciation": "/əˈlɒŋ/",
+      "category": "preposition",
+      "frequency": 458,
+      "examples": [
+        {
+          "en": "Along the way.",
+          "pt": "Ao longo do caminho."
+        },
+        {
+          "en": "Come along.",
+          "pt": "Venha junto."
+        }
+      ]
+    },
+    {
+      "id": 459,
+      "word": "around",
+      "translation": "ao redor",
+      "pronunciation": "/əˈraʊnd/",
+      "category": "preposition",
+      "frequency": 459,
+      "examples": [
+        {
+          "en": "Around the world.",
+          "pt": "Ao redor do mundo."
+        },
+        {
+          "en": "Look around.",
+          "pt": "Olhe ao redor."
+        }
+      ]
+    },
+    {
+      "id": 460,
+      "word": "toward",
+      "translation": "em direção a",
+      "pronunciation": "/təˈwɔːd/",
+      "category": "preposition",
+      "frequency": 460,
+      "examples": [
+        {
+          "en": "Walk toward me.",
+          "pt": "Caminhe em minha direção."
+        },
+        {
+          "en": "Toward the end.",
+          "pt": "Em direção ao fim."
+        }
+      ]
+    },
+    {
+      "id": 461,
+      "word": "until",
+      "translation": "até",
+      "pronunciation": "/ənˈtɪl/",
+      "category": "preposition",
+      "frequency": 461,
+      "examples": [
+        {
+          "en": "Until tomorrow.",
+          "pt": "Até amanhã."
+        },
+        {
+          "en": "Wait until then.",
+          "pt": "Espere até lá."
+        }
+      ]
+    },
+    {
+      "id": 462,
+      "word": "within",
+      "translation": "dentro de",
+      "pronunciation": "/wɪˈðɪn/",
+      "category": "preposition",
+      "frequency": 462,
+      "examples": [
+        {
+          "en": "Within a week.",
+          "pt": "Dentro de uma semana."
+        },
+        {
+          "en": "Within reach.",
+          "pt": "Ao alcance."
+        }
+      ]
+    },
+    {
+      "id": 463,
+      "word": "three",
+      "translation": "três",
+      "pronunciation": "/θriː/",
+      "category": "number",
+      "frequency": 463,
+      "examples": [
+        {
+          "en": "Three times.",
+          "pt": "Três vezes."
+        },
+        {
+          "en": "Three people.",
+          "pt": "Três pessoas."
+        }
+      ]
+    },
+    {
+      "id": 464,
+      "word": "four",
+      "translation": "quatro",
+      "pronunciation": "/fɔːr/",
+      "category": "number",
+      "frequency": 464,
+      "examples": [
+        {
+          "en": "Four seasons.",
+          "pt": "Quatro estações."
+        },
+        {
+          "en": "Four years.",
+          "pt": "Quatro anos."
+        }
+      ]
+    },
+    {
+      "id": 465,
+      "word": "five",
+      "translation": "cinco",
+      "pronunciation": "/faɪv/",
+      "category": "number",
+      "frequency": 465,
+      "examples": [
+        {
+          "en": "Five minutes.",
+          "pt": "Cinco minutos."
+        },
+        {
+          "en": "High five!",
+          "pt": "Toca aqui!"
+        }
+      ]
+    },
+    {
+      "id": 466,
+      "word": "six",
+      "translation": "seis",
+      "pronunciation": "/sɪks/",
+      "category": "number",
+      "frequency": 466,
+      "examples": [
+        {
+          "en": "Six o'clock.",
+          "pt": "Seis horas."
+        },
+        {
+          "en": "Six days.",
+          "pt": "Seis dias."
+        }
+      ]
+    },
+    {
+      "id": 467,
+      "word": "seven",
+      "translation": "sete",
+      "pronunciation": "/ˈsevən/",
+      "category": "number",
+      "frequency": 467,
+      "examples": [
+        {
+          "en": "Seven days.",
+          "pt": "Sete dias."
+        },
+        {
+          "en": "Lucky seven.",
+          "pt": "Sete da sorte."
+        }
+      ]
+    },
+    {
+      "id": 468,
+      "word": "eight",
+      "translation": "oito",
+      "pronunciation": "/eɪt/",
+      "category": "number",
+      "frequency": 468,
+      "examples": [
+        {
+          "en": "Eight hours.",
+          "pt": "Oito horas."
+        },
+        {
+          "en": "Figure eight.",
+          "pt": "Figura de oito."
+        }
+      ]
+    },
+    {
+      "id": 469,
+      "word": "nine",
+      "translation": "nove",
+      "pronunciation": "/naɪn/",
+      "category": "number",
+      "frequency": 469,
+      "examples": [
+        {
+          "en": "Nine lives.",
+          "pt": "Nove vidas."
+        },
+        {
+          "en": "Nine o'clock.",
+          "pt": "Nove horas."
+        }
+      ]
+    },
+    {
+      "id": 470,
+      "word": "ten",
+      "translation": "dez",
+      "pronunciation": "/ten/",
+      "category": "number",
+      "frequency": 470,
+      "examples": [
+        {
+          "en": "Ten minutes.",
+          "pt": "Dez minutos."
+        },
+        {
+          "en": "Top ten.",
+          "pt": "Os dez melhores."
+        }
+      ]
+    },
+    {
+      "id": 471,
+      "word": "hundred",
+      "translation": "cem",
+      "pronunciation": "/ˈhʌndrəd/",
+      "category": "number",
+      "frequency": 471,
+      "examples": [
+        {
+          "en": "One hundred.",
+          "pt": "Cem."
+        },
+        {
+          "en": "A hundred times.",
+          "pt": "Cem vezes."
+        }
+      ]
+    },
+    {
+      "id": 472,
+      "word": "thousand",
+      "translation": "mil",
+      "pronunciation": "/ˈθaʊzənd/",
+      "category": "number",
+      "frequency": 472,
+      "examples": [
+        {
+          "en": "One thousand.",
+          "pt": "Mil."
+        },
+        {
+          "en": "A thousand words.",
+          "pt": "Mil palavras."
+        }
+      ]
+    },
+    {
+      "id": 473,
+      "word": "million",
+      "translation": "milhão",
+      "pronunciation": "/ˈmɪljən/",
+      "category": "number",
+      "frequency": 473,
+      "examples": [
+        {
+          "en": "One million.",
+          "pt": "Um milhão."
+        },
+        {
+          "en": "A million dollars.",
+          "pt": "Um milhão de dólares."
+        }
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": "article",
+      "name": "Artigos",
+      "color": "#6366f1"
+    },
+    {
+      "id": "verb",
+      "name": "Verbos",
+      "color": "#22c55e"
+    },
+    {
+      "id": "preposition",
+      "name": "Preposições",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "pronoun",
+      "name": "Pronomes",
+      "color": "#ec4899"
+    },
+    {
+      "id": "conjunction",
+      "name": "Conjunções",
+      "color": "#8b5cf6"
+    },
+    {
+      "id": "adverb",
+      "name": "Advérbios",
+      "color": "#14b8a6"
+    },
+    {
+      "id": "noun",
+      "name": "Substantivos",
+      "color": "#f97316"
+    },
+    {
+      "id": "adjective",
+      "name": "Adjetivos",
+      "color": "#06b6d4"
+    },
+    {
+      "id": "number",
+      "name": "Números",
+      "color": "#84cc16"
+    }
+  ]
+}
