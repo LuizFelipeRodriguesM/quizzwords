@@ -1,103 +1,103 @@
 # 📚 QuizzWords
 
-Um aplicativo de flashcards para aprendizado de vocabulário em inglês, construído com Next.js 16 e React 19.
+A flashcard app for learning English vocabulary, built with Next.js 16 and React 19.
 
 ![Next.js](https://img.shields.io/badge/Next.js-16.1.2-black?logo=next.js)
 ![React](https://img.shields.io/badge/React-19.2.3-61DAFB?logo=react)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-4-38B2AC?logo=tailwindcss)
 
-## ✨ Funcionalidades
+## ✨ Features
 
-- **Flashcards Interativos**: Cards com animações suaves usando GSAP
-- **Síntese de Voz**: Ouça a pronúncia das palavras em inglês
-- **Categorização**: Palavras organizadas por categorias (verbos, substantivos, adjetivos, etc.)
-- **Progresso**: Marque palavras como "sei" ou "não sei" para acompanhar seu aprendizado
-- **Lista de Palavras**: Visualize todas as palavras em formato de tabela com busca
-- **Atalhos de Teclado**: Navegue rapidamente usando o teclado
-- **Design Responsivo**: Interface otimizada para mobile e desktop
+- **Interactive Flashcards**: Cards with smooth animations using GSAP
+- **Text-to-Speech**: Listen to word pronunciations in English
+- **Categorization**: Words organized by categories (verbs, nouns, adjectives, etc.)
+- **Progress Tracking**: Mark words as "known" or "unknown" to track your learning
+- **Word List**: View all words in a searchable table format
+- **Keyboard Shortcuts**: Navigate quickly using keyboard
+- **Responsive Design**: Interface optimized for mobile and desktop
 
-## 🚀 Começando
+## 🚀 Getting Started
 
-### Pré-requisitos
+### Prerequisites
 
 - Node.js 18+
-- Bun (recomendado) ou npm/yarn
+- Bun (recommended) or npm/yarn
 
-### Instalação
+### Installation
 
 ```bash
-# Clone o repositório
-git clone https://github.com/seu-usuario/quizzwords.git
+# Clone the repository
+git clone https://github.com/your-username/quizzwords.git
 cd quizzwords
 
-# Instale as dependências
+# Install dependencies
 bun install
 
-# Inicie o servidor de desenvolvimento
+# Start the development server
 bun dev
 ```
 
-Acesse [http://localhost:3000](http://localhost:3000) no seu navegador.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-## ⌨️ Atalhos de Teclado
+## ⌨️ Keyboard Shortcuts
 
-| Tecla | Ação |
-|-------|------|
-| `Espaço` / `Enter` | Virar o card |
-| `←` | Card anterior |
-| `→` | Próximo card |
-| `K` ou `1` | Marcar como "Sei" |
-| `U` ou `2` | Marcar como "Não sei" |
+| Key | Action |
+|-----|--------|
+| `Space` / `Enter` | Flip the card |
+| `←` | Previous card |
+| `→` | Next card |
+| `K` or `1` | Mark as "Known" |
+| `U` or `2` | Mark as "Unknown" |
 
-## 🛠️ Tecnologias
+## 🛠️ Tech Stack
 
 - **Framework**: [Next.js 16](https://nextjs.org/)
 - **UI**: [React 19](https://react.dev/)
-- **Estilização**: [Tailwind CSS 4](https://tailwindcss.com/)
-- **Componentes**: [shadcn/ui](https://ui.shadcn.com/) + [Radix UI](https://www.radix-ui.com/)
-- **Animações**: [GSAP](https://gsap.com/)
-- **Ícones**: [Lucide React](https://lucide.dev/)
-- **Linguagem**: [TypeScript](https://www.typescriptlang.org/)
+- **Styling**: [Tailwind CSS 4](https://tailwindcss.com/)
+- **Components**: [shadcn/ui](https://ui.shadcn.com/) + [Radix UI](https://www.radix-ui.com/)
+- **Animations**: [GSAP](https://gsap.com/)
+- **Icons**: [Lucide React](https://lucide.dev/)
+- **Language**: [TypeScript](https://www.typescriptlang.org/)
 
-## 📁 Estrutura do Projeto
+## 📁 Project Structure
 
 ```
 quizzwords/
-├── app/                  # App Router do Next.js
-│   ├── layout.tsx        # Layout principal
-│   ├── page.tsx          # Página inicial
-│   └── globals.css       # Estilos globais
-├── components/           # Componentes React
-│   ├── flashcard.tsx     # Componente de flashcard
-│   ├── words-table.tsx   # Tabela de palavras
-│   └── ui/               # Componentes UI (shadcn)
-├── data/                 # Dados estáticos
-│   └── words.json        # Base de palavras
+├── app/                  # Next.js App Router
+│   ├── layout.tsx        # Root layout
+│   ├── page.tsx          # Home page
+│   └── globals.css       # Global styles
+├── components/           # React components
+│   ├── flashcard.tsx     # Flashcard component
+│   ├── words-table.tsx   # Words table
+│   └── ui/               # UI components (shadcn)
+├── data/                 # Static data
+│   └── words.json        # Words database
 ├── hooks/                # Custom hooks
-│   └── use-speech.ts     # Hook de síntese de voz
-├── scripts/              # Scripts utilitários
-│   └── generate-words.ts # Gerador de palavras
-├── types/                # Definições TypeScript
-│   └── word.ts           # Tipos de palavras
-└── lib/                  # Utilitários
-    └── utils.ts          # Funções auxiliares
+│   └── use-speech.ts     # Text-to-speech hook
+├── scripts/              # Utility scripts
+│   └── generate-words.ts # Word generator
+├── types/                # TypeScript definitions
+│   └── word.ts           # Word types
+└── lib/                  # Utilities
+    └── utils.ts          # Helper functions
 ```
 
-## 📝 Scripts Disponíveis
+## 📝 Available Scripts
 
 ```bash
-bun dev      # Inicia o servidor de desenvolvimento
-bun build    # Cria a build de produção
-bun start    # Inicia o servidor de produção
-bun lint     # Executa o linter
+bun dev      # Start development server
+bun build    # Create production build
+bun start    # Start production server
+bun lint     # Run linter
 ```
 
-## 🎨 Personalização
+## 🎨 Customization
 
-### Adicionando Novas Palavras
+### Adding New Words
 
-Edite o arquivo `data/words.json` seguindo a estrutura:
+Edit the `data/words.json` file following this structure:
 
 ```json
 {
@@ -116,11 +116,10 @@ Edite o arquivo `data/words.json` seguindo a estrutura:
 }
 ```
 
-## 📄 Licença
+## 📄 License
 
-Este projeto está sob a licença MIT.
+This project is under the MIT license.
 
 ---
 
-Feito com ❤️ para aprender inglês de forma divertida!
-
+Made with ❤️ to make learning English fun!
