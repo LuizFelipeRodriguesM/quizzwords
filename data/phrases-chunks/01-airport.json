@@ -1,0 +1,604 @@
+{
+  "phrases": [
+    {
+      "en": "I'm here on vacation.",
+      "pt": "Estou aqui de férias.",
+      "category": "airport",
+      "context": "Resposta padrão pra imigração quando perguntam o motivo da viagem"
+    },
+    {
+      "en": "I'll be staying for two weeks.",
+      "pt": "Vou ficar por duas semanas.",
+      "category": "airport",
+      "context": "Imigração — quanto tempo vai ficar"
+    },
+    {
+      "en": "This is my first time in the United States.",
+      "pt": "É minha primeira vez nos Estados Unidos.",
+      "category": "airport",
+      "context": "Comum de mencionar pro oficial de imigração"
+    },
+    {
+      "en": "I'm staying at a hotel in Manhattan.",
+      "pt": "Vou ficar num hotel em Manhattan.",
+      "category": "airport",
+      "context": "Imigração — onde vai ficar hospedado"
+    },
+    {
+      "en": "Here's my hotel reservation.",
+      "pt": "Aqui está a reserva do hotel.",
+      "category": "airport",
+      "context": "Quando o oficial pede comprovante de hospedagem"
+    },
+    {
+      "en": "Yes, I have a return ticket.",
+      "pt": "Sim, eu tenho passagem de volta.",
+      "category": "airport",
+      "context": "Resposta pra 'do you have a return ticket?'"
+    },
+    {
+      "en": "I'm flying back on May 15th.",
+      "pt": "Volto no dia 15 de maio.",
+      "category": "airport",
+      "context": "Quando o oficial pergunta a data do voo de volta"
+    },
+    {
+      "en": "I'm traveling alone.",
+      "pt": "Estou viajando sozinho.",
+      "category": "airport",
+      "context": "Resposta comum na imigração"
+    },
+    {
+      "en": "I'm traveling with my family.",
+      "pt": "Estou viajando com a minha família.",
+      "category": "airport",
+      "context": "Imigração — com quem você está viajando"
+    },
+    {
+      "en": "I'm traveling with my wife and kids.",
+      "pt": "Estou viajando com minha esposa e filhos.",
+      "category": "airport",
+      "context": "Imigração — composição familiar"
+    },
+    {
+      "en": "I'm visiting friends.",
+      "pt": "Vim visitar amigos.",
+      "category": "airport",
+      "context": "Motivo da viagem"
+    },
+    {
+      "en": "I'm visiting family.",
+      "pt": "Vim visitar a família.",
+      "category": "airport",
+      "context": "Motivo da viagem"
+    },
+    {
+      "en": "I'm here for a business meeting.",
+      "pt": "Estou aqui para uma reunião de negócios.",
+      "category": "airport",
+      "context": "Caso a viagem seja a trabalho"
+    },
+    {
+      "en": "I work as a software engineer in Brazil.",
+      "pt": "Trabalho como engenheiro de software no Brasil.",
+      "category": "airport",
+      "context": "Imigração às vezes pergunta sua profissão"
+    },
+    {
+      "en": "I don't speak English very well, sorry.",
+      "pt": "Eu não falo inglês muito bem, desculpa.",
+      "category": "airport",
+      "context": "Útil pra avisar antes que peça pra repetir"
+    },
+    {
+      "en": "Could you repeat that, please?",
+      "pt": "Você pode repetir, por favor?",
+      "category": "airport",
+      "context": "Quando não entendeu o oficial"
+    },
+    {
+      "en": "Could you speak a little slower, please?",
+      "pt": "Você pode falar um pouco mais devagar, por favor?",
+      "category": "airport",
+      "context": "Quando o oficial fala rápido demais"
+    },
+    {
+      "en": "I'm not sure I understood. Can you say it again?",
+      "pt": "Acho que não entendi. Pode falar de novo?",
+      "category": "airport",
+      "context": "Forma educada de pedir pra repetir"
+    },
+    {
+      "en": "I'm checking in for the flight to Miami.",
+      "pt": "Estou fazendo o check-in pro voo pra Miami.",
+      "category": "airport",
+      "context": "No balcão de check-in"
+    },
+    {
+      "en": "Here's my passport and booking confirmation.",
+      "pt": "Aqui estão meu passaporte e a confirmação da reserva.",
+      "category": "airport",
+      "context": "No check-in"
+    },
+    {
+      "en": "I'd like to check one bag, please.",
+      "pt": "Eu queria despachar uma mala, por favor.",
+      "category": "airport",
+      "context": "Check-in — despachar bagagem"
+    },
+    {
+      "en": "I have two bags to check in.",
+      "pt": "Tenho duas malas pra despachar.",
+      "category": "airport",
+      "context": "Check-in — quantidade de malas"
+    },
+    {
+      "en": "How much can my checked bag weigh?",
+      "pt": "Quanto a mala despachada pode pesar?",
+      "category": "airport",
+      "context": "Check-in — limite de peso"
+    },
+    {
+      "en": "Is my carry-on the right size?",
+      "pt": "Minha mala de mão está no tamanho certo?",
+      "category": "airport",
+      "context": "Check-in — verificar tamanho da bagagem de mão"
+    },
+    {
+      "en": "How much is the overweight fee?",
+      "pt": "Quanto é a taxa por excesso de peso?",
+      "category": "airport",
+      "context": "Quando a mala passa do peso permitido"
+    },
+    {
+      "en": "Can I get a window seat, please?",
+      "pt": "Posso ficar na janela, por favor?",
+      "category": "airport",
+      "context": "Pedindo assento na janela"
+    },
+    {
+      "en": "Can I get an aisle seat?",
+      "pt": "Posso ficar no corredor?",
+      "category": "airport",
+      "context": "Pedindo assento no corredor"
+    },
+    {
+      "en": "Are there any seats together for two?",
+      "pt": "Tem dois lugares juntos?",
+      "category": "airport",
+      "context": "Quando viaja em dupla e quer sentar junto"
+    },
+    {
+      "en": "What time does boarding start?",
+      "pt": "Que horas começa o embarque?",
+      "category": "airport",
+      "context": "Pergunta no check-in ou no portão"
+    },
+    {
+      "en": "What gate is my flight at?",
+      "pt": "Em que portão é meu voo?",
+      "category": "airport",
+      "context": "Pra encontrar o portão de embarque"
+    },
+    {
+      "en": "Has the gate changed?",
+      "pt": "Mudou o portão?",
+      "category": "airport",
+      "context": "Confirmar se o portão de embarque foi alterado"
+    },
+    {
+      "en": "Is the flight on time?",
+      "pt": "O voo está no horário?",
+      "category": "airport",
+      "context": "Pra checar atraso"
+    },
+    {
+      "en": "Is the flight delayed?",
+      "pt": "O voo está atrasado?",
+      "category": "airport",
+      "context": "Pra confirmar atraso"
+    },
+    {
+      "en": "How long is the delay?",
+      "pt": "Qual o tempo de atraso?",
+      "category": "airport",
+      "context": "Quando o voo está atrasado"
+    },
+    {
+      "en": "Where can I find the security line?",
+      "pt": "Onde fica a fila do raio-x?",
+      "category": "airport",
+      "context": "Procurando a área de segurança"
+    },
+    {
+      "en": "Do I need to take my laptop out?",
+      "pt": "Preciso tirar o notebook da mala?",
+      "category": "airport",
+      "context": "Na segurança/TSA"
+    },
+    {
+      "en": "Do I need to take my shoes off?",
+      "pt": "Preciso tirar os sapatos?",
+      "category": "airport",
+      "context": "Na segurança/TSA"
+    },
+    {
+      "en": "Can I keep my belt on?",
+      "pt": "Posso ficar com o cinto?",
+      "category": "airport",
+      "context": "Na segurança/TSA"
+    },
+    {
+      "en": "Can I take this water bottle through?",
+      "pt": "Posso passar com essa garrafa de água?",
+      "category": "airport",
+      "context": "Na segurança — pergunta sobre líquidos"
+    },
+    {
+      "en": "Is this liquid okay to bring?",
+      "pt": "Posso levar esse líquido?",
+      "category": "airport",
+      "context": "Dúvida sobre regras de líquidos na segurança"
+    },
+    {
+      "en": "I have medication in my bag.",
+      "pt": "Tenho remédio na minha bolsa.",
+      "category": "airport",
+      "context": "Avisando a segurança sobre médicação"
+    },
+    {
+      "en": "I have a laptop and a tablet.",
+      "pt": "Tenho um notebook e um tablet.",
+      "category": "airport",
+      "context": "Declarando eletrônicos na segurança"
+    },
+    {
+      "en": "Where do I go for passport control?",
+      "pt": "Onde é o controle de passaportes?",
+      "category": "airport",
+      "context": "Procurando a imigração após o pouso"
+    },
+    {
+      "en": "Which line should I be in?",
+      "pt": "Em qual fila eu devo ficar?",
+      "category": "airport",
+      "context": "Imigração — fila de visitantes vs cidadãos"
+    },
+    {
+      "en": "I'm a visitor.",
+      "pt": "Eu sou visitante.",
+      "category": "airport",
+      "context": "Imigração — pra escolher fila certa"
+    },
+    {
+      "en": "I have a tourist visa.",
+      "pt": "Eu tenho visto de turista.",
+      "category": "airport",
+      "context": "Imigração — tipo de visto"
+    },
+    {
+      "en": "I'm not carrying any food.",
+      "pt": "Não estou levando comida.",
+      "category": "airport",
+      "context": "Alfândega — declaração de comida"
+    },
+    {
+      "en": "I have some snacks and chocolate.",
+      "pt": "Tenho alguns lanchinhos e chocolate.",
+      "category": "airport",
+      "context": "Alfândega — declarando comida pequena"
+    },
+    {
+      "en": "I have nothing to declare.",
+      "pt": "Não tenho nada a declarar.",
+      "category": "airport",
+      "context": "Alfândega"
+    },
+    {
+      "en": "I'm bringing one bottle of wine as a gift.",
+      "pt": "Estou trazendo uma garrafa de vinho de presente.",
+      "category": "airport",
+      "context": "Alfândega — declarando bebida"
+    },
+    {
+      "en": "What's the limit for alcohol?",
+      "pt": "Qual é o limite pra bebida alcoólica?",
+      "category": "airport",
+      "context": "Alfândega — dúvida sobre limites"
+    },
+    {
+      "en": "I'm carrying about three thousand dollars in cash.",
+      "pt": "Estou com cerca de três mil dólares em dinheiro.",
+      "category": "airport",
+      "context": "Alfândega — declarando dinheiro (acima de 10k é obrigatório)"
+    },
+    {
+      "en": "I'm not carrying more than ten thousand dollars.",
+      "pt": "Não estou com mais de dez mil dólares.",
+      "category": "airport",
+      "context": "Alfândega — confirmar limite legal"
+    },
+    {
+      "en": "These are personal items only.",
+      "pt": "São só itens pessoais.",
+      "category": "airport",
+      "context": "Alfândega — explicando o conteúdo da mala"
+    },
+    {
+      "en": "It's a gift for a friend.",
+      "pt": "É um presente pra um amigo.",
+      "category": "airport",
+      "context": "Alfândega — explicando um item específico"
+    },
+    {
+      "en": "Where's the baggage claim?",
+      "pt": "Onde é a esteira de bagagem?",
+      "category": "airport",
+      "context": "Pra retirar a mala despachada"
+    },
+    {
+      "en": "Which carousel is for flight 245?",
+      "pt": "Qual esteira é do voo 245?",
+      "category": "airport",
+      "context": "Esteiras de bagagem"
+    },
+    {
+      "en": "My bag hasn't come out yet.",
+      "pt": "Minha mala ainda não saiu.",
+      "category": "airport",
+      "context": "Esperando bagagem demorada"
+    },
+    {
+      "en": "I think my bag is missing.",
+      "pt": "Acho que minha mala sumiu.",
+      "category": "airport",
+      "context": "Bagagem extraviada"
+    },
+    {
+      "en": "Where can I report a lost bag?",
+      "pt": "Onde eu posso reclamar de uma mala perdida?",
+      "category": "airport",
+      "context": "Procurando o balcão de bagagem extraviada"
+    },
+    {
+      "en": "My luggage didn't arrive.",
+      "pt": "Minha bagagem não chegou.",
+      "category": "airport",
+      "context": "Reclamando no balcão de bagagem"
+    },
+    {
+      "en": "It's a black hard-shell suitcase.",
+      "pt": "É uma mala rígida preta.",
+      "category": "airport",
+      "context": "Descrevendo a mala perdida"
+    },
+    {
+      "en": "It's a large blue suitcase with wheels.",
+      "pt": "É uma mala grande azul com rodinhas.",
+      "category": "airport",
+      "context": "Descrição detalhada da mala"
+    },
+    {
+      "en": "Here's my baggage tag.",
+      "pt": "Aqui está minha etiqueta da bagagem.",
+      "category": "airport",
+      "context": "Provando a bagagem no balcão"
+    },
+    {
+      "en": "My bag is damaged.",
+      "pt": "Minha mala chegou danificada.",
+      "category": "airport",
+      "context": "Reclamando de mala estragada"
+    },
+    {
+      "en": "The wheel is broken.",
+      "pt": "A rodinha quebrou.",
+      "category": "airport",
+      "context": "Descrevendo o dano"
+    },
+    {
+      "en": "The zipper is broken.",
+      "pt": "O zíper quebrou.",
+      "category": "airport",
+      "context": "Descrevendo o dano"
+    },
+    {
+      "en": "Can I get compensation for this?",
+      "pt": "Posso receber alguma compensação por isso?",
+      "category": "airport",
+      "context": "Pedindo indenização por dano/perda"
+    },
+    {
+      "en": "When will my bag arrive?",
+      "pt": "Quando minha mala vai chegar?",
+      "category": "airport",
+      "context": "Bagagem extraviada — previsão"
+    },
+    {
+      "en": "Can you deliver it to my hotel?",
+      "pt": "Vocês podem entregar no meu hotel?",
+      "category": "airport",
+      "context": "Bagagem extraviada — pedir entrega"
+    },
+    {
+      "en": "Here's my phone number and hotel address.",
+      "pt": "Aqui está meu telefone e o endereço do hotel.",
+      "category": "airport",
+      "context": "Deixando contato pra bagagem perdida"
+    },
+    {
+      "en": "Where's my connecting flight?",
+      "pt": "Onde é minha conexão?",
+      "category": "airport",
+      "context": "Procurando próximo voo"
+    },
+    {
+      "en": "How do I get to terminal B?",
+      "pt": "Como eu chego no terminal B?",
+      "category": "airport",
+      "context": "Mudança entre terminais"
+    },
+    {
+      "en": "Is there a shuttle between terminals?",
+      "pt": "Tem ônibus entre os terminais?",
+      "category": "airport",
+      "context": "Conexão"
+    },
+    {
+      "en": "How long is the layover?",
+      "pt": "De quanto tempo é a conexão?",
+      "category": "airport",
+      "context": "Confirmando tempo de escala"
+    },
+    {
+      "en": "Do I need to pick up my bag and check it in again?",
+      "pt": "Preciso pegar a mala e despachar de novo?",
+      "category": "airport",
+      "context": "Conexão internacional — dúvida comum"
+    },
+    {
+      "en": "I missed my connecting flight.",
+      "pt": "Perdi a conexão.",
+      "category": "airport",
+      "context": "Quando perde o próximo voo"
+    },
+    {
+      "en": "My flight got canceled. What do I do?",
+      "pt": "Meu voo foi cancelado. O que eu faço?",
+      "category": "airport",
+      "context": "Voo cancelado"
+    },
+    {
+      "en": "Can you put me on the next flight?",
+      "pt": "Você pode me colocar no próximo voo?",
+      "category": "airport",
+      "context": "Remarcação após cancelamento"
+    },
+    {
+      "en": "Will the airline cover a hotel?",
+      "pt": "A companhia paga o hotel?",
+      "category": "airport",
+      "context": "Voo cancelado — direitos do passageiro"
+    },
+    {
+      "en": "Do you have a meal voucher?",
+      "pt": "Vocês têm voucher de comida?",
+      "category": "airport",
+      "context": "Atraso longo ou cancelamento"
+    },
+    {
+      "en": "I'd like to change my flight.",
+      "pt": "Gostaria de remarcar meu voo.",
+      "category": "airport",
+      "context": "Mudando data/horário"
+    },
+    {
+      "en": "Is there a fee to change the flight?",
+      "pt": "Tem alguma taxa pra remarcar?",
+      "category": "airport",
+      "context": "Custo da remarcação"
+    },
+    {
+      "en": "The flight is overbooked. Now what?",
+      "pt": "O voo está com overbooking. E agora?",
+      "category": "airport",
+      "context": "Quando vendem mais bilhetes que assentos"
+    },
+    {
+      "en": "Where's the bathroom?",
+      "pt": "Onde fica o banheiro?",
+      "category": "airport",
+      "context": "Pergunta básica no aeroporto"
+    },
+    {
+      "en": "Where can I find a place to eat?",
+      "pt": "Onde tem lugar pra comer?",
+      "category": "airport",
+      "context": "Procurando restaurante"
+    },
+    {
+      "en": "Is there a coffee shop nearby?",
+      "pt": "Tem cafeteria por perto?",
+      "category": "airport",
+      "context": "Procurando café"
+    },
+    {
+      "en": "What's the Wi-Fi password?",
+      "pt": "Qual a senha do Wi-Fi?",
+      "category": "airport",
+      "context": "Conectando no Wi-Fi do aeroporto"
+    },
+    {
+      "en": "Is the airport Wi-Fi free?",
+      "pt": "O Wi-Fi do aeroporto é grátis?",
+      "category": "airport",
+      "context": "Dúvida sobre Wi-Fi"
+    },
+    {
+      "en": "Where can I charge my phone?",
+      "pt": "Onde eu posso carregar o celular?",
+      "category": "airport",
+      "context": "Procurando tomada"
+    },
+    {
+      "en": "Where's the nearest ATM?",
+      "pt": "Onde tem um caixa eletrônico mais perto?",
+      "category": "airport",
+      "context": "Sacando dinheiro"
+    },
+    {
+      "en": "Where can I exchange money?",
+      "pt": "Onde eu posso trocar dinheiro?",
+      "category": "airport",
+      "context": "Casa de câmbio no aeroporto"
+    },
+    {
+      "en": "What's the exchange rate today?",
+      "pt": "Qual a taxa de câmbio hoje?",
+      "category": "airport",
+      "context": "Trocando dinheiro"
+    },
+    {
+      "en": "How do I get to the city from here?",
+      "pt": "Como eu vou pra cidade daqui?",
+      "category": "airport",
+      "context": "Saindo do aeroporto"
+    },
+    {
+      "en": "Where can I get a taxi or Uber?",
+      "pt": "Onde eu pego táxi ou Uber?",
+      "category": "airport",
+      "context": "Transporte saindo do aeroporto"
+    },
+    {
+      "en": "Is there a train to the city?",
+      "pt": "Tem trem pra cidade?",
+      "category": "airport",
+      "context": "Opção de transporte público"
+    },
+    {
+      "en": "My passport is expired. What can I do?",
+      "pt": "Meu passaporte está vencido. O que eu posso fazer?",
+      "category": "airport",
+      "context": "Problema sério na imigração"
+    },
+    {
+      "en": "I lost my boarding pass.",
+      "pt": "Perdi meu cartão de embarque.",
+      "category": "airport",
+      "context": "Problema antes do embarque"
+    },
+    {
+      "en": "Can you print my boarding pass, please?",
+      "pt": "Você pode imprimir meu cartão de embarque, por favor?",
+      "category": "airport",
+      "context": "Pedindo no balcão"
+    },
+    {
+      "en": "Thank you for your help.",
+      "pt": "Obrigado pela ajuda.",
+      "category": "airport",
+      "context": "Encerrando interação educadamente"
+    }
+  ]
+}

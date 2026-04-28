@@ -1,0 +1,604 @@
+{
+  "phrases": [
+    {
+      "en": "Hi, how are you?",
+      "pt": "Oi, tudo bem?",
+      "category": "small_talk",
+      "context": "Cumprimento padrao e educado, use com qualquer pessoa"
+    },
+    {
+      "en": "Hello, nice to meet you.",
+      "pt": "Olá, prazer em conhecer você.",
+      "category": "small_talk",
+      "context": "Apresentacao formal e educada"
+    },
+    {
+      "en": "Hey there, how's it going?",
+      "pt": "Ei, como vão as coisas?",
+      "category": "small_talk",
+      "context": "Cumprimento casual mas ainda apropriado para adultos"
+    },
+    {
+      "en": "Good morning! How are you today?",
+      "pt": "Bom dia! Como você está hoje?",
+      "category": "small_talk",
+      "context": "Cumprimento matinal padrao no hotel ou café"
+    },
+    {
+      "en": "Good afternoon.",
+      "pt": "Boa tarde.",
+      "category": "small_talk",
+      "context": "Cumprimento educado para a tarde"
+    },
+    {
+      "en": "Good evening, sir.",
+      "pt": "Boa noite, senhor.",
+      "category": "small_talk",
+      "context": "Cumprimento formal a noite, util em restaurantes"
+    },
+    {
+      "en": "How are you doing?",
+      "pt": "Como você esta?",
+      "category": "small_talk",
+      "context": "Variacao comum de how are you"
+    },
+    {
+      "en": "I'm good, thanks. And you?",
+      "pt": "Estou bem, obrigado. E você?",
+      "category": "small_talk",
+      "context": "Resposta padrao para how are you"
+    },
+    {
+      "en": "I'm doing great, thank you.",
+      "pt": "Estou muito bem, obrigado.",
+      "category": "small_talk",
+      "context": "Resposta positiva e educada"
+    },
+    {
+      "en": "Pretty good, how about you?",
+      "pt": "Bem, e você?",
+      "category": "small_talk",
+      "context": "Resposta casual e natural"
+    },
+    {
+      "en": "Not too bad, thanks for asking.",
+      "pt": "Não muito mal, obrigado por perguntar.",
+      "category": "small_talk",
+      "context": "Resposta neutra e educada"
+    },
+    {
+      "en": "Pleased to meet you.",
+      "pt": "Prazer em conhece-lo.",
+      "category": "small_talk",
+      "context": "Apresentacao formal, mais polido que nice to meet you"
+    },
+    {
+      "en": "Nice to meet you too.",
+      "pt": "Prazer em conhece-lo também.",
+      "category": "small_talk",
+      "context": "Resposta padrao quando alguem se apresenta"
+    },
+    {
+      "en": "My name is Lucas. What's yours?",
+      "pt": "Meu nome e Lucas. Qual e o seu?",
+      "category": "small_talk",
+      "context": "Apresentacao básica"
+    },
+    {
+      "en": "I'm from Brazil.",
+      "pt": "Eu sou do Brasil.",
+      "category": "small_talk",
+      "context": "Resposta para where are you from"
+    },
+    {
+      "en": "I'm from Sao Paulo, Brazil.",
+      "pt": "Eu sou de São Paulo, Brasil.",
+      "category": "small_talk",
+      "context": "Mais especifico ao falar de onde você e"
+    },
+    {
+      "en": "Have you ever been to Brazil?",
+      "pt": "Você já foi ao Brasil?",
+      "category": "small_talk",
+      "context": "Otima pergunta para puxar conversa"
+    },
+    {
+      "en": "This is my first time in the US.",
+      "pt": "Esta e a minha primeira vez nos EUA.",
+      "category": "small_talk",
+      "context": "Otima frase para puxar conversa"
+    },
+    {
+      "en": "I'm here for two weeks.",
+      "pt": "Estou aqui por duas semanas.",
+      "category": "small_talk",
+      "context": "Falando sobre duracao da viagem"
+    },
+    {
+      "en": "I'm just visiting.",
+      "pt": "Estou só visitando.",
+      "category": "small_talk",
+      "context": "Resposta simples sobre o motivo da viagem"
+    },
+    {
+      "en": "I'm here on vacation.",
+      "pt": "Estou aqui de férias.",
+      "category": "small_talk",
+      "context": "Explicando motivo da viagem"
+    },
+    {
+      "en": "I'm here for business.",
+      "pt": "Estou aqui a trabalho.",
+      "category": "small_talk",
+      "context": "Quando a viagem e profissional"
+    },
+    {
+      "en": "How long have you lived here?",
+      "pt": "Há quanto tempo você mora aqui?",
+      "category": "small_talk",
+      "context": "Boa pergunta para conhecer o local"
+    },
+    {
+      "en": "Are you from around here?",
+      "pt": "Você e daqui?",
+      "category": "small_talk",
+      "context": "Pergunta natural para puxar conversa"
+    },
+    {
+      "en": "What do you do for a living?",
+      "pt": "O que você faz da vida?",
+      "category": "small_talk",
+      "context": "Pergunta classica de small talk americano"
+    },
+    {
+      "en": "I work in technology.",
+      "pt": "Eu trabalho com tecnologia.",
+      "category": "small_talk",
+      "context": "Resposta comum sobre profissao"
+    },
+    {
+      "en": "Nice weather today, isn't it?",
+      "pt": "Tempo bom hoje, não e?",
+      "category": "small_talk",
+      "context": "Classico quebra-gelo americano"
+    },
+    {
+      "en": "It's freezing out here!",
+      "pt": "Esta um frio de congelar aqui fora!",
+      "category": "small_talk",
+      "context": "Comentario sobre frio intenso"
+    },
+    {
+      "en": "Is it always this hot?",
+      "pt": "E sempre tao quente assim?",
+      "category": "small_talk",
+      "context": "Comentando o calor com um local"
+    },
+    {
+      "en": "It's a beautiful day.",
+      "pt": "Que dia lindo.",
+      "category": "small_talk",
+      "context": "Comentario positivo sobre o clima"
+    },
+    {
+      "en": "I wasn't ready for this cold.",
+      "pt": "Eu não estava preparado para esse frio.",
+      "category": "small_talk",
+      "context": "Comentario natural sobre o tempo"
+    },
+    {
+      "en": "Does it snow a lot here?",
+      "pt": "Neva muito aqui?",
+      "category": "small_talk",
+      "context": "Curiosidade comum de brasileiro"
+    },
+    {
+      "en": "I love it here.",
+      "pt": "Eu estou amando isso aqui.",
+      "category": "small_talk",
+      "context": "Comentario positivo sobre o lugar"
+    },
+    {
+      "en": "The city is amazing.",
+      "pt": "A cidade e incrivel.",
+      "category": "small_talk",
+      "context": "Elogio comum sobre o local"
+    },
+    {
+      "en": "The people here are so friendly.",
+      "pt": "As pessoas aqui são muito simpaticas.",
+      "category": "small_talk",
+      "context": "Elogio cultural muito apreciado"
+    },
+    {
+      "en": "What's a must-see around here?",
+      "pt": "O que e imperdivel aqui na regiao?",
+      "category": "small_talk",
+      "context": "Pedindo dica de turismo"
+    },
+    {
+      "en": "Any good restaurants nearby?",
+      "pt": "Algum bom restaurante por perto?",
+      "category": "small_talk",
+      "context": "Pedindo recomendacao de comida"
+    },
+    {
+      "en": "What would you recommend?",
+      "pt": "O que você recomendaria?",
+      "category": "small_talk",
+      "context": "Pergunta aberta para sugestoes"
+    },
+    {
+      "en": "Where do the locals like to go?",
+      "pt": "Onde os locais gostam de ir?",
+      "category": "small_talk",
+      "context": "Pedindo dica autentica do lugar"
+    },
+    {
+      "en": "The portions here are huge!",
+      "pt": "As porcoes aqui são gigantes!",
+      "category": "small_talk",
+      "context": "Comentario classico de brasileiro nos EUA"
+    },
+    {
+      "en": "I can't finish all this food.",
+      "pt": "Não consigo terminar toda essa comida.",
+      "category": "small_talk",
+      "context": "Comentando porcoes grandes"
+    },
+    {
+      "en": "Is this your first time to the US?",
+      "pt": "E sua primeira vez nos EUA?",
+      "category": "small_talk",
+      "context": "Pergunta comum no avião"
+    },
+    {
+      "en": "Where are you flying from?",
+      "pt": "De onde você esta voando?",
+      "category": "small_talk",
+      "context": "Conversa no avião"
+    },
+    {
+      "en": "Where are you headed?",
+      "pt": "Para onde você esta indo?",
+      "category": "small_talk",
+      "context": "Pergunta natural em aeroporto ou avião"
+    },
+    {
+      "en": "Would you mind switching seats with me?",
+      "pt": "Você se importaria de trocar de lugar comigo?",
+      "category": "small_talk",
+      "context": "Pedindo educadamente para trocar de assento"
+    },
+    {
+      "en": "Is this seat taken?",
+      "pt": "Este lugar está ocupado?",
+      "category": "small_talk",
+      "context": "Para sentar em um lugar livre"
+    },
+    {
+      "en": "Mind if I sit here?",
+      "pt": "Posso sentar aqui?",
+      "category": "small_talk",
+      "context": "Pedindo permissao educadamente"
+    },
+    {
+      "en": "How was your flight?",
+      "pt": "Como foi seu voo?",
+      "category": "small_talk",
+      "context": "Pergunta comum apos viagem"
+    },
+    {
+      "en": "It was a long flight.",
+      "pt": "Foi um voo longo.",
+      "category": "small_talk",
+      "context": "Comentario natural depois de voar"
+    },
+    {
+      "en": "Could you say that again?",
+      "pt": "Você poderia repetir?",
+      "category": "small_talk",
+      "context": "Quando não entendeu o que foi dito"
+    },
+    {
+      "en": "Could you speak a bit slower, please?",
+      "pt": "Você poderia falar um pouco mais devagar, por favor?",
+      "category": "small_talk",
+      "context": "Pedido educado quando o inglês esta rapido"
+    },
+    {
+      "en": "I'm still learning English.",
+      "pt": "Eu ainda estou aprendendo inglês.",
+      "category": "small_talk",
+      "context": "Justificativa educada e simpatica"
+    },
+    {
+      "en": "My English isn't great, sorry.",
+      "pt": "Meu inglês não e bom, desculpe.",
+      "category": "small_talk",
+      "context": "Aviso educado sobre o nivel"
+    },
+    {
+      "en": "What does that mean?",
+      "pt": "O que isso significa?",
+      "category": "small_talk",
+      "context": "Pedindo significado de uma palavra"
+    },
+    {
+      "en": "I didn't catch that.",
+      "pt": "Eu não entendi.",
+      "category": "small_talk",
+      "context": "Forma natural de dizer que não entendeu"
+    },
+    {
+      "en": "Sorry, I don't understand.",
+      "pt": "Desculpe, eu não entendo.",
+      "category": "small_talk",
+      "context": "Forma direta e educada"
+    },
+    {
+      "en": "Thank you so much.",
+      "pt": "Muito obrigado.",
+      "category": "small_talk",
+      "context": "Agradecimento mais enfatico"
+    },
+    {
+      "en": "I really appreciate it.",
+      "pt": "Eu agradeco muito.",
+      "category": "small_talk",
+      "context": "Mostrando gratidao genuina"
+    },
+    {
+      "en": "You're welcome.",
+      "pt": "De nada.",
+      "category": "small_talk",
+      "context": "Resposta padrao para obrigado"
+    },
+    {
+      "en": "No worries.",
+      "pt": "Sem problema.",
+      "category": "small_talk",
+      "context": "Forma casual de dizer de nada ou tudo bem"
+    },
+    {
+      "en": "Excuse me.",
+      "pt": "Com licenca.",
+      "category": "small_talk",
+      "context": "Para chamar atencao ou passar"
+    },
+    {
+      "en": "Sorry about that.",
+      "pt": "Desculpa por isso.",
+      "category": "small_talk",
+      "context": "Pedido de desculpas leve"
+    },
+    {
+      "en": "After you.",
+      "pt": "Você primeiro.",
+      "category": "small_talk",
+      "context": "Segurando porta ou cedendo passagem"
+    },
+    {
+      "en": "Have a good one!",
+      "pt": "Tenha um bom dia!",
+      "category": "small_talk",
+      "context": "Despedida americana muito comum"
+    },
+    {
+      "en": "Take care.",
+      "pt": "Se cuida.",
+      "category": "small_talk",
+      "context": "Despedida calorosa e padrao"
+    },
+    {
+      "en": "See you later.",
+      "pt": "Até mais tarde.",
+      "category": "small_talk",
+      "context": "Despedida casual"
+    },
+    {
+      "en": "Bye for now.",
+      "pt": "Tchau, até mais.",
+      "category": "small_talk",
+      "context": "Despedida amigavel"
+    },
+    {
+      "en": "Nice meeting you.",
+      "pt": "Foi um prazer te conhecer.",
+      "category": "small_talk",
+      "context": "Despedida apos uma primeira conversa"
+    },
+    {
+      "en": "Have a great day!",
+      "pt": "Tenha um ótimo dia!",
+      "category": "small_talk",
+      "context": "Despedida positiva"
+    },
+    {
+      "en": "Did you watch the game last night?",
+      "pt": "Você assistiu o jogo ontem a noite?",
+      "category": "small_talk",
+      "context": "Quebra-gelo classico americano"
+    },
+    {
+      "en": "Are you a football fan?",
+      "pt": "Você e fa de futebol americano?",
+      "category": "small_talk",
+      "context": "Pergunta comum sobre esporte"
+    },
+    {
+      "en": "Who's your team?",
+      "pt": "Para qual time você torce?",
+      "category": "small_talk",
+      "context": "Pergunta classica entre fas de esporte"
+    },
+    {
+      "en": "I'm getting into football.",
+      "pt": "Estou comecando a gostar de futebol americano.",
+      "category": "small_talk",
+      "context": "Mostrando interesse cultural"
+    },
+    {
+      "en": "Are you watching the Super Bowl?",
+      "pt": "Você vai assistir o Super Bowl?",
+      "category": "small_talk",
+      "context": "Pergunta cultural muito americana"
+    },
+    {
+      "en": "In Brazil, soccer is huge.",
+      "pt": "No Brasil, futebol e enorme.",
+      "category": "small_talk",
+      "context": "Comparando culturas esportivas"
+    },
+    {
+      "en": "What do you think of Brazil?",
+      "pt": "O que você acha do Brasil?",
+      "category": "small_talk",
+      "context": "Pedindo opiniao do gringo"
+    },
+    {
+      "en": "Have you ever traveled abroad?",
+      "pt": "Você já viajou para fora?",
+      "category": "small_talk",
+      "context": "Pergunta para puxar conversa"
+    },
+    {
+      "en": "Could you take a picture of us?",
+      "pt": "Você poderia tirar uma foto da gente?",
+      "category": "small_talk",
+      "context": "Pedindo foto a um estranho"
+    },
+    {
+      "en": "Would you mind taking a photo?",
+      "pt": "Você se importaria de tirar uma foto?",
+      "category": "small_talk",
+      "context": "Forma mais educada de pedir foto"
+    },
+    {
+      "en": "Thanks, that's perfect.",
+      "pt": "Obrigado, ficou perfeita.",
+      "category": "small_talk",
+      "context": "Agradecendo apos pedir foto"
+    },
+    {
+      "en": "This line is crazy.",
+      "pt": "Essa fila esta uma loucura.",
+      "category": "small_talk",
+      "context": "Quebra-gelo em fila"
+    },
+    {
+      "en": "Have you been waiting long?",
+      "pt": "Você esta esperando faz tempo?",
+      "category": "small_talk",
+      "context": "Conversa em fila ou espera"
+    },
+    {
+      "en": "Are you waiting for someone too?",
+      "pt": "Você também esta esperando alguem?",
+      "category": "small_talk",
+      "context": "Quebra-gelo natural"
+    },
+    {
+      "en": "This place is packed tonight.",
+      "pt": "Esse lugar esta lotado hoje a noite.",
+      "category": "small_talk",
+      "context": "Comentario em bar ou restaurante"
+    },
+    {
+      "en": "Can I buy you a drink?",
+      "pt": "Posso te pagar uma bebida?",
+      "category": "small_talk",
+      "context": "Educado em bar para conhecer alguem"
+    },
+    {
+      "en": "What are you drinking?",
+      "pt": "O que você esta bebendo?",
+      "category": "small_talk",
+      "context": "Conversa em bar"
+    },
+    {
+      "en": "Cheers!",
+      "pt": "Saude!",
+      "category": "small_talk",
+      "context": "Brindando em bar ou restaurante"
+    },
+    {
+      "en": "Do you come here often?",
+      "pt": "Você vem aqui com frequencia?",
+      "category": "small_talk",
+      "context": "Pergunta classica para puxar conversa"
+    },
+    {
+      "en": "It's a lot to take in.",
+      "pt": "E muita coisa para absorver.",
+      "category": "small_talk",
+      "context": "Comentario sobre estar impressionado"
+    },
+    {
+      "en": "Everything is so different here.",
+      "pt": "Tudo e tao diferente aqui.",
+      "category": "small_talk",
+      "context": "Falando sobre choque cultural"
+    },
+    {
+      "en": "I'm having a wonderful time.",
+      "pt": "Estou me divertindo muito.",
+      "category": "small_talk",
+      "context": "Comentario positivo sobre a experiencia"
+    },
+    {
+      "en": "I love your accent.",
+      "pt": "Eu adoro seu sotaque.",
+      "category": "small_talk",
+      "context": "Elogio comum"
+    },
+    {
+      "en": "Your accent is really cool.",
+      "pt": "Seu sotaque e muito legal.",
+      "category": "small_talk",
+      "context": "Elogio descontraido"
+    },
+    {
+      "en": "Where should I visit while I'm here?",
+      "pt": "Onde eu deveria visitar enquanto estiver aqui?",
+      "category": "small_talk",
+      "context": "Pedindo dicas de turismo"
+    },
+    {
+      "en": "Is there anything I shouldn't miss?",
+      "pt": "Tem algo que eu não posso perder?",
+      "category": "small_talk",
+      "context": "Pedindo recomendacoes imperdiveis"
+    },
+    {
+      "en": "Sorry to bother you, but could I ask a quick question?",
+      "pt": "Desculpe incomodar, mas posso fazer uma pergunta rapida?",
+      "category": "small_talk",
+      "context": "Forma educada de abordar um estranho"
+    },
+    {
+      "en": "Do you have a minute?",
+      "pt": "Você tem um minuto?",
+      "category": "small_talk",
+      "context": "Pedindo um momento da pessoa"
+    },
+    {
+      "en": "That makes sense.",
+      "pt": "Isso faz sentido.",
+      "category": "small_talk",
+      "context": "Confirmando que entendeu"
+    },
+    {
+      "en": "It was great talking to you.",
+      "pt": "Foi ótimo conversar com você.",
+      "category": "small_talk",
+      "context": "Despedida apos boa conversa"
+    },
+    {
+      "en": "Hope to see you around.",
+      "pt": "Espero te ver por ai.",
+      "category": "small_talk",
+      "context": "Despedida amigavel e otimista"
+    }
+  ]
+}

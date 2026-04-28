@@ -1,0 +1,604 @@
+{
+  "phrases": [
+    {
+      "en": "Is there free Wi-Fi here?",
+      "pt": "Tem Wi-Fi grátis aqui?",
+      "category": "daily",
+      "context": "Pergunta universal em qualquer café, hotel ou loja"
+    },
+    {
+      "en": "What's the Wi-Fi password?",
+      "pt": "Qual é a senha do Wi-Fi?",
+      "category": "daily",
+      "context": "Pergunta básica em qualquer estabelecimento"
+    },
+    {
+      "en": "Could you write down the Wi-Fi password?",
+      "pt": "Você poderia escrever a senha do Wi-Fi?",
+      "category": "daily",
+      "context": "Quando a senha é complicada"
+    },
+    {
+      "en": "The Wi-Fi isn't working.",
+      "pt": "O Wi-Fi não está funcionando.",
+      "category": "daily",
+      "context": "Reclamação comum no hotel ou café"
+    },
+    {
+      "en": "I can't connect to the network.",
+      "pt": "Não consigo me conectar à rede.",
+      "category": "daily",
+      "context": "Quando o Wi-Fi não conecta"
+    },
+    {
+      "en": "Is the Wi-Fi free or do I need to pay?",
+      "pt": "O Wi-Fi é grátis ou tenho que pagar?",
+      "category": "daily",
+      "context": "Importante perguntar em aeroportos e alguns hotéis"
+    },
+    {
+      "en": "Where's the restroom?",
+      "pt": "Onde fica o banheiro?",
+      "category": "daily",
+      "context": "'restroom' é a forma educada — use em lugares públicos"
+    },
+    {
+      "en": "Where's the bathroom?",
+      "pt": "Onde fica o banheiro?",
+      "category": "daily",
+      "context": "Versão mais casual — use em casa de amigo ou Airbnb"
+    },
+    {
+      "en": "Is there a public restroom around here?",
+      "pt": "Tem algum banheiro público por aqui?",
+      "category": "daily",
+      "context": "Útil quando você está na rua e precisa achar um banheiro"
+    },
+    {
+      "en": "Do I need a code to use the restroom?",
+      "pt": "Preciso de um código pra usar o banheiro?",
+      "category": "daily",
+      "context": "Em Starbucks e cafés, o banheiro costuma ter código"
+    },
+    {
+      "en": "Could I use your restroom, please?",
+      "pt": "Posso usar o banheiro de vocês, por favor?",
+      "category": "daily",
+      "context": "Pedindo educadamente em loja ou restaurante"
+    },
+    {
+      "en": "Where's the closest ATM?",
+      "pt": "Onde fica o caixa eletrônico mais próximo?",
+      "category": "daily",
+      "context": "ATM é como se fala caixa eletrônico nos EUA"
+    },
+    {
+      "en": "Does this ATM accept foreign cards?",
+      "pt": "Esse caixa aceita cartão estrangeiro?",
+      "category": "daily",
+      "context": "Nem todo ATM aceita cartão internacional"
+    },
+    {
+      "en": "What's the withdrawal fee?",
+      "pt": "Qual é a taxa de saque?",
+      "category": "daily",
+      "context": "ATMs nos EUA cobram taxa, principalmente fora de bancos"
+    },
+    {
+      "en": "Is there a fee for using this ATM?",
+      "pt": "Tem taxa pra usar esse caixa?",
+      "category": "daily",
+      "context": "Vale checar antes de sacar"
+    },
+    {
+      "en": "The ATM ate my card.",
+      "pt": "O caixa engoliu meu cartão.",
+      "category": "daily",
+      "context": "Perrengue clássico — corra pro banco se acontecer"
+    },
+    {
+      "en": "Where can I exchange money?",
+      "pt": "Onde posso trocar dinheiro?",
+      "category": "daily",
+      "context": "Aeroportos e bancos têm casas de câmbio"
+    },
+    {
+      "en": "What's the exchange rate today?",
+      "pt": "Qual é a cotação hoje?",
+      "category": "daily",
+      "context": "Sempre pergunte antes de trocar"
+    },
+    {
+      "en": "Could I have smaller bills, please?",
+      "pt": "Pode me dar notas menores, por favor?",
+      "category": "daily",
+      "context": "Notas de 100 dólares são difíceis de usar — peça notas de 20"
+    },
+    {
+      "en": "Could you break a hundred?",
+      "pt": "Você consegue trocar uma nota de cem?",
+      "category": "daily",
+      "context": "'break' = trocar nota grande por menores"
+    },
+    {
+      "en": "Could I charge my phone here?",
+      "pt": "Posso carregar meu celular aqui?",
+      "category": "daily",
+      "context": "Comum em cafés e aeroportos"
+    },
+    {
+      "en": "Do you have a charger I can borrow?",
+      "pt": "Você tem um carregador que eu possa usar emprestado?",
+      "category": "daily",
+      "context": "Pra emergências de bateria"
+    },
+    {
+      "en": "Is there an outlet nearby?",
+      "pt": "Tem uma tomada por perto?",
+      "category": "daily",
+      "context": "'outlet' = tomada (americano). 'plug' não é a tomada"
+    },
+    {
+      "en": "My phone is about to die.",
+      "pt": "Meu celular está quase morrendo.",
+      "category": "daily",
+      "context": "Forma natural de dizer que a bateria está acabando"
+    },
+    {
+      "en": "Do you sell adapters for European plugs?",
+      "pt": "Vocês vendem adaptador pra tomada europeia?",
+      "category": "daily",
+      "context": "Tomada do Brasil é diferente da americana"
+    },
+    {
+      "en": "I'd like to buy a SIM card.",
+      "pt": "Gostaria de comprar um chip.",
+      "category": "daily",
+      "context": "Em lojas como T-Mobile, AT&T ou Best Buy"
+    },
+    {
+      "en": "Do you have prepaid plans?",
+      "pt": "Vocês têm plano pré-pago?",
+      "category": "daily",
+      "context": "Pra turista, pré-pago é a melhor opção"
+    },
+    {
+      "en": "I just need data, no calls.",
+      "pt": "Só preciso de internet, sem ligação.",
+      "category": "daily",
+      "context": "Brasileiros geralmente usam só pra WhatsApp"
+    },
+    {
+      "en": "How much data does this plan include?",
+      "pt": "Quantos GB esse plano tem?",
+      "category": "daily",
+      "context": "Importante saber antes de comprar"
+    },
+    {
+      "en": "Can I use this SIM card for two weeks?",
+      "pt": "Posso usar esse chip por duas semanas?",
+      "category": "daily",
+      "context": "Confirmando a duração do plano"
+    },
+    {
+      "en": "Where can I buy water?",
+      "pt": "Onde posso comprar água?",
+      "category": "daily",
+      "context": "Procure em drugstores como CVS ou Walgreens"
+    },
+    {
+      "en": "Do you sell sunscreen?",
+      "pt": "Vocês vendem protetor solar?",
+      "category": "daily",
+      "context": "'sunscreen' ou 'sunblock' — ambos funcionam"
+    },
+    {
+      "en": "I need bug spray.",
+      "pt": "Preciso de repelente.",
+      "category": "daily",
+      "context": "'bug spray' é a forma mais comum"
+    },
+    {
+      "en": "Do you have something for a headache?",
+      "pt": "Vocês têm algo pra dor de cabeça?",
+      "category": "daily",
+      "context": "Em farmácia americana — Advil e Tylenol são populares"
+    },
+    {
+      "en": "I'm looking for tampons.",
+      "pt": "Estou procurando absorventes internos.",
+      "category": "daily",
+      "context": "'tampons' = absorvente interno; 'pads' = absorvente externo"
+    },
+    {
+      "en": "Could you take a picture of us?",
+      "pt": "Você poderia tirar uma foto da gente?",
+      "category": "daily",
+      "context": "Pedido clássico em ponto turístico"
+    },
+    {
+      "en": "Could you take one more, please?",
+      "pt": "Pode tirar mais uma, por favor?",
+      "category": "daily",
+      "context": "Quando a primeira foto não ficou boa"
+    },
+    {
+      "en": "With the building in the background, please.",
+      "pt": "Com o prédio no fundo, por favor.",
+      "category": "daily",
+      "context": "Indicando o enquadramento"
+    },
+    {
+      "en": "Just press here.",
+      "pt": "É só apertar aqui.",
+      "category": "daily",
+      "context": "Mostrando o botão da câmera pra quem vai tirar a foto"
+    },
+    {
+      "en": "Could you take it vertical, please?",
+      "pt": "Pode tirar na vertical, por favor?",
+      "category": "daily",
+      "context": "Pra quem ainda tira foto deitada"
+    },
+    {
+      "en": "Thanks so much, that's perfect!",
+      "pt": "Muito obrigado, ficou perfeita!",
+      "category": "daily",
+      "context": "Agradecendo depois da foto"
+    },
+    {
+      "en": "What's a good place to eat around here?",
+      "pt": "Qual é um bom lugar pra comer por aqui?",
+      "category": "daily",
+      "context": "Pedindo recomendação local"
+    },
+    {
+      "en": "Any tips for tourists?",
+      "pt": "Alguma dica pra turistas?",
+      "category": "daily",
+      "context": "Conversa casual com local ou recepcionista"
+    },
+    {
+      "en": "What should I see in this neighborhood?",
+      "pt": "O que vale a pena ver nesse bairro?",
+      "category": "daily",
+      "context": "Pedindo dica do que visitar"
+    },
+    {
+      "en": "Is this area safe at night?",
+      "pt": "Essa região é segura à noite?",
+      "category": "daily",
+      "context": "Pergunta importante em cidades grandes"
+    },
+    {
+      "en": "What's the must-see spot here?",
+      "pt": "Qual é o lugar imperdível aqui?",
+      "category": "daily",
+      "context": "'must-see' = imperdível"
+    },
+    {
+      "en": "Could you call me a taxi?",
+      "pt": "Você poderia chamar um táxi pra mim?",
+      "category": "daily",
+      "context": "Pedido na recepção do hotel"
+    },
+    {
+      "en": "Could you help me get an Uber?",
+      "pt": "Você poderia me ajudar a chamar um Uber?",
+      "category": "daily",
+      "context": "Útil quando não tem internet ou app não funciona"
+    },
+    {
+      "en": "How long is the wait for a cab?",
+      "pt": "Quanto tempo de espera pro táxi?",
+      "category": "daily",
+      "context": "'cab' é como se fala táxi de rua"
+    },
+    {
+      "en": "What time do you open?",
+      "pt": "Que horas vocês abrem?",
+      "category": "daily",
+      "context": "Pergunta básica pra qualquer estabelecimento"
+    },
+    {
+      "en": "What time do you close?",
+      "pt": "Que horas vocês fecham?",
+      "category": "daily",
+      "context": "Importante saber antes de planejar a ida"
+    },
+    {
+      "en": "Are you open on weekends?",
+      "pt": "Vocês abrem nos fins de semana?",
+      "category": "daily",
+      "context": "Algumas lojas e restaurantes fecham domingo"
+    },
+    {
+      "en": "Are you open on holidays?",
+      "pt": "Vocês abrem nos feriados?",
+      "category": "daily",
+      "context": "Importante perto de Thanksgiving e Natal"
+    },
+    {
+      "en": "Do you speak Portuguese?",
+      "pt": "Você fala português?",
+      "category": "daily",
+      "context": "Sempre vale tentar — alguns americanos falam"
+    },
+    {
+      "en": "I speak a little English.",
+      "pt": "Eu falo um pouco de inglês.",
+      "category": "daily",
+      "context": "Honesto, sem pressão de falar perfeito"
+    },
+    {
+      "en": "Could you speak more slowly, please?",
+      "pt": "Pode falar mais devagar, por favor?",
+      "category": "daily",
+      "context": "Salva-vidas de qualquer conversa"
+    },
+    {
+      "en": "Could you write it down?",
+      "pt": "Pode escrever pra mim?",
+      "category": "daily",
+      "context": "Útil pra endereços e nomes complicados"
+    },
+    {
+      "en": "Could you repeat that?",
+      "pt": "Pode repetir, por favor?",
+      "category": "daily",
+      "context": "Quando não entendeu o que falaram"
+    },
+    {
+      "en": "Do you take credit cards?",
+      "pt": "Vocês aceitam cartão de crédito?",
+      "category": "daily",
+      "context": "Maioria aceita, mas alguns lugares pequenos só dinheiro"
+    },
+    {
+      "en": "Is there a minimum for cards?",
+      "pt": "Tem valor mínimo pro cartão?",
+      "category": "daily",
+      "context": "Comum em delis e lojinhas pequenas"
+    },
+    {
+      "en": "Do you take Apple Pay?",
+      "pt": "Vocês aceitam Apple Pay?",
+      "category": "daily",
+      "context": "Muito usado nos EUA, principalmente em transporte"
+    },
+    {
+      "en": "Cash only?",
+      "pt": "Só dinheiro?",
+      "category": "daily",
+      "context": "Pergunta rápida ao entrar em food truck ou bodega"
+    },
+    {
+      "en": "Is the tip included?",
+      "pt": "A gorjeta está incluída?",
+      "category": "daily",
+      "context": "Importante checar antes de adicionar gorjeta"
+    },
+    {
+      "en": "What time is it?",
+      "pt": "Que horas são?",
+      "category": "daily",
+      "context": "Clássico básico"
+    },
+    {
+      "en": "What day is today?",
+      "pt": "Que dia é hoje?",
+      "category": "daily",
+      "context": "Em viagem a gente perde a noção"
+    },
+    {
+      "en": "I'm in a hurry.",
+      "pt": "Estou com pressa.",
+      "category": "daily",
+      "context": "Útil pra acelerar atendimento"
+    },
+    {
+      "en": "I have a flight in three hours.",
+      "pt": "Tenho um voo em três horas.",
+      "category": "daily",
+      "context": "Justificativa pra urgência"
+    },
+    {
+      "en": "How long will this take?",
+      "pt": "Quanto tempo isso vai demorar?",
+      "category": "daily",
+      "context": "Pra qualquer serviço — corte de cabelo, conserto, etc"
+    },
+    {
+      "en": "Where's the post office?",
+      "pt": "Onde fica o correio?",
+      "category": "daily",
+      "context": "USPS é o correio americano"
+    },
+    {
+      "en": "How much to ship this to Brazil?",
+      "pt": "Quanto custa pra enviar isso pro Brasil?",
+      "category": "daily",
+      "context": "Pergunta no balcão do correio"
+    },
+    {
+      "en": "How long does shipping to Brazil take?",
+      "pt": "Quanto tempo demora pra chegar no Brasil?",
+      "category": "daily",
+      "context": "Geralmente 2 a 4 semanas"
+    },
+    {
+      "en": "I need to ship this with tracking.",
+      "pt": "Preciso enviar isso com rastreamento.",
+      "category": "daily",
+      "context": "Importante pra encomendas valiosas"
+    },
+    {
+      "en": "Do you sell stamps?",
+      "pt": "Vocês vendem selos?",
+      "category": "daily",
+      "context": "Pra mandar cartão postal"
+    },
+    {
+      "en": "Could the front desk hold a package for me?",
+      "pt": "A recepção pode guardar um pacote pra mim?",
+      "category": "daily",
+      "context": "Pra receber compras da Amazon no hotel"
+    },
+    {
+      "en": "I'm expecting a package this week.",
+      "pt": "Estou esperando uma encomenda essa semana.",
+      "category": "daily",
+      "context": "Avisando a recepção"
+    },
+    {
+      "en": "Has a package arrived for me?",
+      "pt": "Chegou alguma encomenda pra mim?",
+      "category": "daily",
+      "context": "Checando na recepção"
+    },
+    {
+      "en": "Is the tap water safe to drink?",
+      "pt": "A água da torneira é segura pra beber?",
+      "category": "daily",
+      "context": "Nos EUA geralmente sim, mas vale perguntar"
+    },
+    {
+      "en": "Could I have a glass of water?",
+      "pt": "Pode me dar um copo d'água?",
+      "category": "daily",
+      "context": "Em restaurantes a água da torneira costuma ser grátis"
+    },
+    {
+      "en": "Where's the laundromat?",
+      "pt": "Onde fica a lavanderia?",
+      "category": "daily",
+      "context": "'laundromat' = lavanderia self-service"
+    },
+    {
+      "en": "How does the washing machine work?",
+      "pt": "Como funciona a máquina de lavar?",
+      "category": "daily",
+      "context": "Cada lavanderia tem um sistema diferente"
+    },
+    {
+      "en": "Do you have change for the dryer?",
+      "pt": "Você tem troco pra secadora?",
+      "category": "daily",
+      "context": "Quase sempre precisa de moedas"
+    },
+    {
+      "en": "I need quarters.",
+      "pt": "Preciso de moedas de 25 centavos.",
+      "category": "daily",
+      "context": "'quarters' = moedas de 25¢, usadas em lavanderia e parquímetrô"
+    },
+    {
+      "en": "Could you give me change for a dollar?",
+      "pt": "Pode me trocar uma nota de um dólar?",
+      "category": "daily",
+      "context": "Pedindo troco em moedas"
+    },
+    {
+      "en": "Where can I get quarters?",
+      "pt": "Onde posso conseguir moedas?",
+      "category": "daily",
+      "context": "Bancos e algumas lavanderias têm máquina de troco"
+    },
+    {
+      "en": "How much per load?",
+      "pt": "Quanto custa por máquina?",
+      "category": "daily",
+      "context": "'load' = uma carga de roupa na máquina"
+    },
+    {
+      "en": "Do you sell detergent?",
+      "pt": "Vocês vendem sabão?",
+      "category": "daily",
+      "context": "Lavanderias geralmente vendem em saquinhos"
+    },
+    {
+      "en": "Could I have a bag, please?",
+      "pt": "Pode me dar uma sacola, por favor?",
+      "category": "daily",
+      "context": "Em algumas cidades sacola é paga"
+    },
+    {
+      "en": "Could you call my room?",
+      "pt": "Pode ligar pro meu quarto?",
+      "category": "daily",
+      "context": "Pedindo na recepção do hotel"
+    },
+    {
+      "en": "Could I borrow a pen?",
+      "pt": "Pode me emprestar uma caneta?",
+      "category": "daily",
+      "context": "Útil pra preencher formulários"
+    },
+    {
+      "en": "Could I have a receipt, please?",
+      "pt": "Pode me dar o recibo, por favor?",
+      "category": "daily",
+      "context": "Importante pra prestação de conta da viagem"
+    },
+    {
+      "en": "Do you have a paper map?",
+      "pt": "Vocês têm um mapa em papel?",
+      "category": "daily",
+      "context": "Útil quando o celular tá sem bateria"
+    },
+    {
+      "en": "Where's the nearest pharmacy?",
+      "pt": "Onde fica a farmácia mais próxima?",
+      "category": "daily",
+      "context": "CVS e Walgreens são as redes mais comuns"
+    },
+    {
+      "en": "I lost my phone.",
+      "pt": "Perdi meu celular.",
+      "category": "daily",
+      "context": "Frase essencial em emergência"
+    },
+    {
+      "en": "I think I left it in the cab.",
+      "pt": "Acho que esqueci no táxi.",
+      "category": "daily",
+      "context": "Lembrando onde possivelmente perdeu"
+    },
+    {
+      "en": "Could you help me find an address?",
+      "pt": "Você poderia me ajudar a achar um endereço?",
+      "category": "daily",
+      "context": "Quando GPS não tá ajudando"
+    },
+    {
+      "en": "Am I going the right way?",
+      "pt": "Estou indo pelo caminho certo?",
+      "category": "daily",
+      "context": "Confirmando direção com pessoa na rua"
+    },
+    {
+      "en": "Is it walking distance?",
+      "pt": "Dá pra ir andando?",
+      "category": "daily",
+      "context": "Pergunta importante em cidades grandes"
+    },
+    {
+      "en": "How far is it from here?",
+      "pt": "Quão longe fica daqui?",
+      "category": "daily",
+      "context": "Pra decidir entre ir a pé ou de Uber"
+    },
+    {
+      "en": "Thanks for your help, I really appreciate it.",
+      "pt": "Obrigado pela ajuda, agradeço muito.",
+      "category": "daily",
+      "context": "Forma educada de encerrar uma interação"
+    },
+    {
+      "en": "Have a great day!",
+      "pt": "Tenha um ótimo dia!",
+      "category": "daily",
+      "context": "Despedida padrão americana — sempre use"
+    }
+  ]
+}

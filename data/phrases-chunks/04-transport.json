@@ -1,0 +1,512 @@
+{
+  "phrases": [
+    {
+      "en": "I'm calling an Uber right now.",
+      "pt": "Estou chamando um Uber agora.",
+      "category": "transport"
+    },
+    {
+      "en": "My Uber will be here in three minutes.",
+      "pt": "Meu Uber chega em três minutos.",
+      "category": "transport"
+    },
+    {
+      "en": "I'm at the corner of 5th Avenue and 42nd Street.",
+      "pt": "Estou na esquina da 5ª Avenida com a Rua 42.",
+      "category": "transport",
+      "context": "Localização típica em NYC"
+    },
+    {
+      "en": "Are you the driver for Luiz?",
+      "pt": "Você é o motorista do Luiz?",
+      "category": "transport"
+    },
+    {
+      "en": "Could you confirm the destination, please?",
+      "pt": "Você poderia confirmar o destino, por favor?",
+      "category": "transport"
+    },
+    {
+      "en": "We're going to JFK Airport, right?",
+      "pt": "Vamos para o aeroporto JFK, certo?",
+      "category": "transport"
+    },
+    {
+      "en": "Could you turn the AC on, please? It's pretty hot.",
+      "pt": "Pode ligar o ar-condicionado, por favor? Está bem quente.",
+      "category": "transport"
+    },
+    {
+      "en": "Could you turn the AC down a bit? I'm freezing.",
+      "pt": "Pode diminuir um pouco o ar? Estou congelando.",
+      "category": "transport"
+    },
+    {
+      "en": "Could you go a bit faster? I'm running late.",
+      "pt": "Pode acelerar um pouco? Estou atrasado.",
+      "category": "transport"
+    },
+    {
+      "en": "Could you slow down a little, please?",
+      "pt": "Pode diminuir a velocidade, por favor?",
+      "category": "transport"
+    },
+    {
+      "en": "My driver just canceled the ride.",
+      "pt": "Meu motorista acabou de cancelar a corrida.",
+      "category": "transport"
+    },
+    {
+      "en": "I'll add the tip through the app.",
+      "pt": "Vou adicionar a gorjeta pelo aplicativo.",
+      "category": "transport"
+    },
+    {
+      "en": "How do I report a problem with my driver?",
+      "pt": "Como faço pra reportar um problema com o motorista?",
+      "category": "transport"
+    },
+    {
+      "en": "I think the driver is taking the long way.",
+      "pt": "Acho que o motorista está fazendo o caminho mais longo.",
+      "category": "transport"
+    },
+    {
+      "en": "Could you drop me off right here, please?",
+      "pt": "Pode me deixar aqui mesmo, por favor?",
+      "category": "transport"
+    },
+    {
+      "en": "Taxi! Are you available?",
+      "pt": "Táxi! Está livre?",
+      "category": "transport"
+    },
+    {
+      "en": "How much would it be to Brooklyn?",
+      "pt": "Quanto custaria até o Brooklyn?",
+      "category": "transport"
+    },
+    {
+      "en": "Could you use the meter, please?",
+      "pt": "Pode usar o taxímetrô, por favor?",
+      "category": "transport"
+    },
+    {
+      "en": "Keep the change.",
+      "pt": "Pode ficar com o troco.",
+      "category": "transport"
+    },
+    {
+      "en": "Could I get a receipt, please?",
+      "pt": "Poderia me dar um recibo, por favor?",
+      "category": "transport"
+    },
+    {
+      "en": "Do you take credit cards?",
+      "pt": "Vocês aceitam cartão de crédito?",
+      "category": "transport"
+    },
+    {
+      "en": "Where can I buy a MetroCard?",
+      "pt": "Onde posso comprar um MetroCard?",
+      "category": "transport",
+      "context": "Cartão do metrô de NYC"
+    },
+    {
+      "en": "I'd like to add twenty dollars to my MetroCard.",
+      "pt": "Queria colocar vinte dólares no meu MetroCard.",
+      "category": "transport"
+    },
+    {
+      "en": "Which line goes to Central Park?",
+      "pt": "Qual linha vai para o Central Park?",
+      "category": "transport"
+    },
+    {
+      "en": "How many stops until Wall Street?",
+      "pt": "Quantas paradas até Wall Street?",
+      "category": "transport"
+    },
+    {
+      "en": "Where do I transfer to the blue line?",
+      "pt": "Onde eu faço a baldeação para a linha azul?",
+      "category": "transport"
+    },
+    {
+      "en": "Is this the right train for downtown?",
+      "pt": "Esse é o trem certo para o centro?",
+      "category": "transport"
+    },
+    {
+      "en": "Is this train express or local?",
+      "pt": "Esse trem é expresso ou local?",
+      "category": "transport",
+      "context": "Diferença importante no metrô de NYC"
+    },
+    {
+      "en": "I missed my stop.",
+      "pt": "Perdi minha parada.",
+      "category": "transport"
+    },
+    {
+      "en": "What time does the last train run?",
+      "pt": "A que horas passa o último trem?",
+      "category": "transport"
+    },
+    {
+      "en": "The turnstile won't let me through.",
+      "pt": "A catraca não está me deixando passar.",
+      "category": "transport"
+    },
+    {
+      "en": "Does this bus go to Times Square?",
+      "pt": "Esse ônibus vai para a Times Square?",
+      "category": "transport"
+    },
+    {
+      "en": "How much is the bus fare?",
+      "pt": "Quanto custa a passagem do ônibus?",
+      "category": "transport"
+    },
+    {
+      "en": "Where's the nearest bus stop?",
+      "pt": "Onde fica o ponto de ônibus mais próximo?",
+      "category": "transport"
+    },
+    {
+      "en": "Could you let me know when we get to my stop?",
+      "pt": "Você poderia me avisar quando chegarmos na minha parada?",
+      "category": "transport"
+    },
+    {
+      "en": "Excuse me, this is my stop.",
+      "pt": "Com licença, essa é a minha parada.",
+      "category": "transport"
+    },
+    {
+      "en": "Do I pay the driver or use a card?",
+      "pt": "Pago para o motorista ou uso cartão?",
+      "category": "transport"
+    },
+    {
+      "en": "I have a reservation to pick up a car.",
+      "pt": "Tenho uma reserva para retirar um carro.",
+      "category": "transport"
+    },
+    {
+      "en": "I'd like to rent a car for a week.",
+      "pt": "Queria alugar um carro por uma semana.",
+      "category": "transport",
+      "context": "Frase padrão na locadora"
+    },
+    {
+      "en": "Here's my international driver's license.",
+      "pt": "Aqui está minha carteira de motorista internacional.",
+      "category": "transport"
+    },
+    {
+      "en": "Do you accept Brazilian driver's licenses?",
+      "pt": "Vocês aceitam carteira de motorista brasileira?",
+      "category": "transport"
+    },
+    {
+      "en": "What's the minimum age to rent a car?",
+      "pt": "Qual é a idade mínima para alugar um carro?",
+      "category": "transport"
+    },
+    {
+      "en": "I'd like a compact car, please.",
+      "pt": "Queria um carro compacto, por favor.",
+      "category": "transport"
+    },
+    {
+      "en": "Do you have any SUVs available?",
+      "pt": "Vocês têm algum SUV disponível?",
+      "category": "transport"
+    },
+    {
+      "en": "Is the car automatic or manual?",
+      "pt": "O carro é automático ou manual?",
+      "category": "transport"
+    },
+    {
+      "en": "What kind of insurance do you offer?",
+      "pt": "Que tipo de seguro vocês oferecem?",
+      "category": "transport"
+    },
+    {
+      "en": "Does the insurance cover everything?",
+      "pt": "O seguro cobre tudo?",
+      "category": "transport"
+    },
+    {
+      "en": "I'd like to add full coverage, please.",
+      "pt": "Queria adicionar cobertura total, por favor.",
+      "category": "transport"
+    },
+    {
+      "en": "Is the fuel policy full-to-full?",
+      "pt": "A política de combustível é cheio-cheio?",
+      "category": "transport",
+      "context": "Devolver com o tanque cheio"
+    },
+    {
+      "en": "Do I need to bring it back with a full tank?",
+      "pt": "Preciso devolver com o tanque cheio?",
+      "category": "transport"
+    },
+    {
+      "en": "Does the car come with a GPS?",
+      "pt": "O carro vem com GPS?",
+      "category": "transport"
+    },
+    {
+      "en": "Is there an extra charge for the GPS?",
+      "pt": "Tem cobrança extra pelo GPS?",
+      "category": "transport"
+    },
+    {
+      "en": "Can I add a second driver?",
+      "pt": "Posso adicionar um segundo motorista?",
+      "category": "transport"
+    },
+    {
+      "en": "Do I have to pay a deposit on my credit card?",
+      "pt": "Preciso pagar um depósito no cartão de crédito?",
+      "category": "transport"
+    },
+    {
+      "en": "What's the total with taxes and fees?",
+      "pt": "Qual é o total com taxas e impostos?",
+      "category": "transport"
+    },
+    {
+      "en": "Where do I return the car?",
+      "pt": "Onde eu devolvo o carro?",
+      "category": "transport"
+    },
+    {
+      "en": "What time do I have to return the car?",
+      "pt": "A que horas tenho que devolver o carro?",
+      "category": "transport"
+    },
+    {
+      "en": "I'd like to extend the rental for two more days.",
+      "pt": "Queria estender a locação por mais dois dias.",
+      "category": "transport"
+    },
+    {
+      "en": "There's a small scratch on the door.",
+      "pt": "Tem um pequeno arranhão na porta.",
+      "category": "transport"
+    },
+    {
+      "en": "I want to make sure this damage is already on the report.",
+      "pt": "Quero ter certeza que esse dano já está no relatório.",
+      "category": "transport"
+    },
+    {
+      "en": "The car won't start.",
+      "pt": "O carro não está pegando.",
+      "category": "transport"
+    },
+    {
+      "en": "I think the battery is dead.",
+      "pt": "Acho que a bateria está descarregada.",
+      "category": "transport"
+    },
+    {
+      "en": "How do I get to the highway from here?",
+      "pt": "Como eu chego na rodovia daqui?",
+      "category": "transport"
+    },
+    {
+      "en": "Can I make a U-turn here?",
+      "pt": "Posso fazer um retorno aqui?",
+      "category": "transport"
+    },
+    {
+      "en": "Is there a toll on this road?",
+      "pt": "Tem pedágio nessa estrada?",
+      "category": "transport"
+    },
+    {
+      "en": "How do I pay the toll?",
+      "pt": "Como eu pago o pedágio?",
+      "category": "transport"
+    },
+    {
+      "en": "How many miles is it to Boston?",
+      "pt": "Quantas milhas tem até Boston?",
+      "category": "transport"
+    },
+    {
+      "en": "What's the speed limit on this road?",
+      "pt": "Qual é o limite de velocidade nessa estrada?",
+      "category": "transport"
+    },
+    {
+      "en": "The GPS is telling me to take the next exit.",
+      "pt": "O GPS está mandando pegar a próxima saída.",
+      "category": "transport"
+    },
+    {
+      "en": "Where's the nearest gas station?",
+      "pt": "Onde fica o posto de gasolina mais próximo?",
+      "category": "transport"
+    },
+    {
+      "en": "Fill it up, please.",
+      "pt": "Pode encher, por favor.",
+      "category": "transport"
+    },
+    {
+      "en": "I'll take regular, please.",
+      "pt": "Vou querer gasolina comum, por favor.",
+      "category": "transport"
+    },
+    {
+      "en": "What's the difference between regular and premium?",
+      "pt": "Qual é a diferença entre comum e premium?",
+      "category": "transport"
+    },
+    {
+      "en": "Do I have to prepay before I pump?",
+      "pt": "Preciso pagar antes de abastecer?",
+      "category": "transport",
+      "context": "Comum em postos americanos"
+    },
+    {
+      "en": "Pump number four, please.",
+      "pt": "Bomba número quatro, por favor.",
+      "category": "transport"
+    },
+    {
+      "en": "The pump isn't accepting my card.",
+      "pt": "A bomba não está aceitando meu cartão.",
+      "category": "transport"
+    },
+    {
+      "en": "Could you check the tire pressure?",
+      "pt": "Você pode checar a pressão dos pneus?",
+      "category": "transport"
+    },
+    {
+      "en": "Is there a lot of traffic right now?",
+      "pt": "Tem muito trânsito agora?",
+      "category": "transport"
+    },
+    {
+      "en": "Traffic is bumper to bumper.",
+      "pt": "O trânsito está parado.",
+      "category": "transport"
+    },
+    {
+      "en": "I missed the stop sign.",
+      "pt": "Não vi a placa de pare.",
+      "category": "transport"
+    },
+    {
+      "en": "This is a one-way street.",
+      "pt": "Essa é uma rua de mão única.",
+      "category": "transport"
+    },
+    {
+      "en": "I think I just got pulled over.",
+      "pt": "Acho que acabei de ser parado pela polícia.",
+      "category": "transport",
+      "context": "Comum em viagens de carro nos EUA"
+    },
+    {
+      "en": "Good afternoon, officer. Is there a problem?",
+      "pt": "Boa tarde, oficial. Tem algum problema?",
+      "category": "transport"
+    },
+    {
+      "en": "Here's my license and the rental agreement.",
+      "pt": "Aqui está minha carteira e o contrato de locação.",
+      "category": "transport"
+    },
+    {
+      "en": "I'm a tourist from Brazil. I'm sorry, I didn't know.",
+      "pt": "Sou turista do Brasil. Desculpa, eu não sabia.",
+      "category": "transport"
+    },
+    {
+      "en": "How much is the fine?",
+      "pt": "Quanto é a multa?",
+      "category": "transport"
+    },
+    {
+      "en": "How can I pay the ticket?",
+      "pt": "Como eu pago a multa?",
+      "category": "transport"
+    },
+    {
+      "en": "Can I contest this ticket?",
+      "pt": "Posso contestar essa multa?",
+      "category": "transport"
+    },
+    {
+      "en": "Is parking free around here?",
+      "pt": "O estacionamento é gratuito por aqui?",
+      "category": "transport"
+    },
+    {
+      "en": "Where can I park?",
+      "pt": "Onde eu posso estacionar?",
+      "category": "transport"
+    },
+    {
+      "en": "How does the parking meter work?",
+      "pt": "Como funciona o parquímetrô?",
+      "category": "transport"
+    },
+    {
+      "en": "Is there a parking garage nearby?",
+      "pt": "Tem um estacionamento coberto por perto?",
+      "category": "transport"
+    },
+    {
+      "en": "Do you have valet parking?",
+      "pt": "Vocês têm manobrista?",
+      "category": "transport",
+      "context": "Comum em hotéis e restaurantes"
+    },
+    {
+      "en": "How much is parking per hour?",
+      "pt": "Quanto custa o estacionamento por hora?",
+      "category": "transport"
+    },
+    {
+      "en": "I got a parking ticket on my windshield.",
+      "pt": "Recebi uma multa de estacionamento no para-brisa.",
+      "category": "transport"
+    },
+    {
+      "en": "Could you turn left at the next light?",
+      "pt": "Pode virar à esquerda no próximo sinal?",
+      "category": "transport"
+    },
+    {
+      "en": "Take a right at the second intersection.",
+      "pt": "Vire à direita no segundo cruzamento.",
+      "category": "transport"
+    },
+    {
+      "en": "Go straight for two more blocks.",
+      "pt": "Siga reto por mais dois quarteirões.",
+      "category": "transport"
+    },
+    {
+      "en": "Could you wait a minute? I'll be right back.",
+      "pt": "Pode esperar um minuto? Já volto.",
+      "category": "transport"
+    },
+    {
+      "en": "How long does the ride to the airport usually take?",
+      "pt": "Quanto tempo costuma demorar a corrida até o aeroporto?",
+      "category": "transport"
+    }
+  ]
+}

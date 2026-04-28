@@ -1,0 +1,724 @@
+{
+  "phrases": [
+    {
+      "en": "Could I borrow a pen for a second?",
+      "pt": "Você poderia me emprestar uma caneta um instante?",
+      "category": "daily",
+      "context": "Útil em recepções, formulários de imigração, bancos"
+    },
+    {
+      "en": "Do you happen to have a phone charger I could use?",
+      "pt": "Por acaso você tem um carregador de celular que eu poderia usar?",
+      "category": "daily",
+      "context": "Em hotéis, cafés ou recepções costumam ter um sobrando"
+    },
+    {
+      "en": "Where can I print something around here?",
+      "pt": "Onde eu posso imprimir algo por aqui?",
+      "category": "daily",
+      "context": "FedEx, Staples e bibliotecas públicas costumam ter"
+    },
+    {
+      "en": "Is there a place to fill up my water bottle?",
+      "pt": "Tem algum lugar para encher minha garrafa de água?",
+      "category": "daily",
+      "context": "Bebedouros públicos são comuns em parques e museus"
+    },
+    {
+      "en": "Could I get some tap water, please?",
+      "pt": "Você poderia me dar água da torneira, por favor?",
+      "category": "daily",
+      "context": "Tap water é grátis em quase todo restaurante nos EUA"
+    },
+    {
+      "en": "Do you take cash or only card?",
+      "pt": "Vocês aceitam dinheiro ou só cartão?",
+      "category": "daily",
+      "context": "Muitos lugares nos EUA são cashless atualmente"
+    },
+    {
+      "en": "Where's the nearest ATM?",
+      "pt": "Onde fica o caixa eletrônico mais próximo?",
+      "category": "daily",
+      "context": "ATM é o termo padrão nos EUA"
+    },
+    {
+      "en": "Does this ATM charge a fee?",
+      "pt": "Esse caixa eletrônico cobra alguma taxa?",
+      "category": "daily",
+      "context": "ATMs fora da rede do seu banco cobram taxa"
+    },
+    {
+      "en": "Where can I exchange money around here?",
+      "pt": "Onde posso trocar dinheiro por aqui?",
+      "category": "daily",
+      "context": "Casas de câmbio são chamadas 'currency exchange'"
+    },
+    {
+      "en": "What's today's exchange rate?",
+      "pt": "Qual é a cotação de hoje?",
+      "category": "daily",
+      "context": "Pergunta padrão em casa de câmbio"
+    },
+    {
+      "en": "Is there a Bank of America nearby?",
+      "pt": "Tem um Bank of America por perto?",
+      "category": "daily",
+      "context": "Útil se seu banco tem parceria com algum americano"
+    },
+    {
+      "en": "Could you recommend a good neighborhood to walk around?",
+      "pt": "Você poderia recomendar um bairro bom para passear?",
+      "category": "daily",
+      "context": "Ótima pergunta para o concierge ou recepcionista"
+    },
+    {
+      "en": "What's a fun area to grab dinner around here?",
+      "pt": "Qual é uma área legal para jantar por aqui?",
+      "category": "daily",
+      "context": "Ask locals — eles sabem os melhores spots"
+    },
+    {
+      "en": "Is this neighborhood safe at night?",
+      "pt": "Esse bairro é seguro à noite?",
+      "category": "daily",
+      "context": "Pergunta razoável em qualquer cidade grande"
+    },
+    {
+      "en": "Where's the nearest pharmacy?",
+      "pt": "Onde fica a farmácia mais próxima?",
+      "category": "daily",
+      "context": "CVS, Walgreens e Rite Aid são as principais"
+    },
+    {
+      "en": "Is the pharmacy open 24 hours?",
+      "pt": "A farmácia abre 24 horas?",
+      "category": "daily",
+      "context": "Algumas filiais de CVS e Walgreens são 24h"
+    },
+    {
+      "en": "Where's the nearest post office?",
+      "pt": "Onde fica o correio mais próximo?",
+      "category": "daily",
+      "context": "USPS é o correio oficial dos EUA"
+    },
+    {
+      "en": "I'd like to send a postcard to Brazil.",
+      "pt": "Gostaria de enviar um cartão postal para o Brasil.",
+      "category": "daily",
+      "context": "Tradicional dos viajantes — pergunte por 'international stamps'"
+    },
+    {
+      "en": "How much is international postage?",
+      "pt": "Quanto custa o selo internacional?",
+      "category": "daily",
+      "context": "Para enviar cartas e cartões para o Brasil"
+    },
+    {
+      "en": "Is there a laundromat around here?",
+      "pt": "Tem uma lavanderia self-service por aqui?",
+      "category": "daily",
+      "context": "Laundromat é a lavanderia de moedas"
+    },
+    {
+      "en": "Do you have change for the laundry machines?",
+      "pt": "Você tem troco para as máquinas de lavar?",
+      "category": "daily",
+      "context": "Quartérs (moedas de 25 centavos) são essenciais"
+    },
+    {
+      "en": "How long does a wash cycle take?",
+      "pt": "Quanto tempo leva um ciclo de lavagem?",
+      "category": "daily",
+      "context": "Geralmente entre 30 e 45 minutos"
+    },
+    {
+      "en": "Could you watch my bags for a minute?",
+      "pt": "Você poderia ficar de olho nas minhas malas um minuto?",
+      "category": "daily",
+      "context": "Pergunte só para funcionários, nunca estranhos"
+    },
+    {
+      "en": "Is there a luggage storage somewhere?",
+      "pt": "Tem algum lugar para guardar bagagem?",
+      "category": "daily",
+      "context": "Hotéis e estações grandes oferecem 'luggage storage'"
+    },
+    {
+      "en": "Could I leave my bags here until check-in?",
+      "pt": "Posso deixar minhas malas aqui até o check-in?",
+      "category": "daily",
+      "context": "Hotéis quase sempre permitem"
+    },
+    {
+      "en": "Where can I buy a SIM card?",
+      "pt": "Onde posso comprar um chip de celular?",
+      "category": "daily",
+      "context": "Lojas da T-Mobile, AT&T e Verizon vendem"
+    },
+    {
+      "en": "Do you sell prepaid SIM cards for tourists?",
+      "pt": "Vocês vendem chips pré-pagos para turistas?",
+      "category": "daily",
+      "context": "Mint Mobile e US Mobile são opções baratas"
+    },
+    {
+      "en": "Is there a grocery store within walking distance?",
+      "pt": "Tem um supermercado a pé daqui?",
+      "category": "daily",
+      "context": "Trader Joe's e Whole Foods são populares"
+    },
+    {
+      "en": "Could you point me to the nearest convenience store?",
+      "pt": "Você poderia me indicar a loja de conveniência mais próxima?",
+      "category": "daily",
+      "context": "7-Eleven e CVS funcionam como conveniência"
+    },
+    {
+      "en": "Are there any public restrooms around here?",
+      "pt": "Tem algum banheiro público por aqui?",
+      "category": "daily",
+      "context": "Starbucks e cafés geralmente liberam para clientes"
+    },
+    {
+      "en": "Excuse me, could you help me out for a second?",
+      "pt": "Com licença, você poderia me ajudar um instante?",
+      "category": "directions",
+      "context": "Forma educada de abordar um estranho"
+    },
+    {
+      "en": "Sorry to bother you, do you know how to get to Times Square?",
+      "pt": "Desculpe incomodar, você sabe como chegar à Times Square?",
+      "category": "directions",
+      "context": "'Sorry to bother you' suaviza a abordagem"
+    },
+    {
+      "en": "Is this the right way to Central Park?",
+      "pt": "Esse é o caminho certo para o Central Park?",
+      "category": "directions",
+      "context": "Confirme se está indo na direção certa"
+    },
+    {
+      "en": "Am I going the right way?",
+      "pt": "Estou indo no caminho certo?",
+      "category": "directions",
+      "context": "Confirmação rápida quando está perdido"
+    },
+    {
+      "en": "Could you mark it on my map?",
+      "pt": "Você poderia marcar no meu mapa?",
+      "category": "directions",
+      "context": "Útil quando a explicação é confusa"
+    },
+    {
+      "en": "Is it walking distance from here?",
+      "pt": "Dá para ir a pé daqui?",
+      "category": "directions",
+      "context": "Pergunta-chave em cidades grandes"
+    },
+    {
+      "en": "How long does it take to walk there?",
+      "pt": "Quanto tempo leva andando até lá?",
+      "category": "directions",
+      "context": "Para decidir entre andar ou pegar Uber"
+    },
+    {
+      "en": "Should I take the subway or an Uber?",
+      "pt": "É melhor pegar o metrô ou um Uber?",
+      "category": "directions",
+      "context": "Pergunte aos locais — eles sabem o trade-off"
+    },
+    {
+      "en": "Which subway line should I take?",
+      "pt": "Qual linha de metrô eu devo pegar?",
+      "category": "directions",
+      "context": "NYC tem linhas identificadas por número e letra"
+    },
+    {
+      "en": "Is this the train to downtown?",
+      "pt": "Esse é o trem para o centro?",
+      "category": "directions",
+      "context": "'Downtown' significa centro nos EUA"
+    },
+    {
+      "en": "How many stops until Brooklyn?",
+      "pt": "Quantas paradas até o Brooklyn?",
+      "category": "directions",
+      "context": "Conte as estações para não perder a sua"
+    },
+    {
+      "en": "Could you say that one more time, please?",
+      "pt": "Você poderia repetir mais uma vez, por favor?",
+      "category": "directions",
+      "context": "Quando não entendeu a direção"
+    },
+    {
+      "en": "Could you speak a little slower, please?",
+      "pt": "Você poderia falar um pouco mais devagar, por favor?",
+      "category": "directions",
+      "context": "Pedido razoável e bem aceito"
+    },
+    {
+      "en": "I think I'm completely lost.",
+      "pt": "Acho que estou completamente perdido.",
+      "category": "directions",
+      "context": "Honest é melhor — as pessoas costumam ajudar"
+    },
+    {
+      "en": "I'm trying to find this address.",
+      "pt": "Estou tentando encontrar esse endereço.",
+      "category": "directions",
+      "context": "Mostre o endereço escrito no celular"
+    },
+    {
+      "en": "Is it on this side of the street or the other?",
+      "pt": "É desse lado da rua ou do outro?",
+      "category": "directions",
+      "context": "Endereços ímpares e pares ficam em lados opostos"
+    },
+    {
+      "en": "Do I turn left or right at the next corner?",
+      "pt": "Eu viro à esquerda ou à direita na próxima esquina?",
+      "category": "directions",
+      "context": "Confirmação direta da direção"
+    },
+    {
+      "en": "Go straight for two blocks, then turn left.",
+      "pt": "Siga reto por dois quarteirões, depois vire à esquerda.",
+      "category": "directions",
+      "context": "Direção típica que você vai ouvir"
+    },
+    {
+      "en": "It's right across the street.",
+      "pt": "É bem do outro lado da rua.",
+      "category": "directions",
+      "context": "Resposta comum quando você está perto"
+    },
+    {
+      "en": "It's just around the corner.",
+      "pt": "É logo virando a esquina.",
+      "category": "directions",
+      "context": "Você vai ouvir muito essa expressão"
+    },
+    {
+      "en": "You can't miss it.",
+      "pt": "Você não tem como errar.",
+      "category": "directions",
+      "context": "Significa que é fácil de achar"
+    },
+    {
+      "en": "It's between 5th and 6th Avenue.",
+      "pt": "Fica entre a 5ª e a 6ª Avenida.",
+      "category": "directions",
+      "context": "Endereços em NYC são explicados assim"
+    },
+    {
+      "en": "Which exit should I take?",
+      "pt": "Qual saída eu devo pegar?",
+      "category": "directions",
+      "context": "Estações de metrô têm várias saídas numeradas"
+    },
+    {
+      "en": "Is there a shortcut?",
+      "pt": "Tem um atalho?",
+      "category": "directions",
+      "context": "Locais sempre conhecem um caminho mais rápido"
+    },
+    {
+      "en": "Could you point me in the right direction?",
+      "pt": "Você poderia me apontar a direção certa?",
+      "category": "directions",
+      "context": "Quando só precisa saber para qual lado ir"
+    },
+    {
+      "en": "Do you have brochures in Portuguese?",
+      "pt": "Vocês têm folhetos em português?",
+      "category": "attractions",
+      "context": "Museus e atrações grandes costumam ter"
+    },
+    {
+      "en": "Is there an audio guide in Portuguese?",
+      "pt": "Tem audioguia em português?",
+      "category": "attractions",
+      "context": "Pergunte na bilheteria do museu"
+    },
+    {
+      "en": "How long is the wait in line right now?",
+      "pt": "Quanto tempo está a fila agora?",
+      "category": "attractions",
+      "context": "Importante na Disney e em atrações populares"
+    },
+    {
+      "en": "Is there a fast pass option?",
+      "pt": "Tem opção de fast pass?",
+      "category": "attractions",
+      "context": "Disney chama de Lightning Lane atualmente"
+    },
+    {
+      "en": "Where do I redeem my online ticket?",
+      "pt": "Onde resgato meu ingresso comprado online?",
+      "category": "attractions",
+      "context": "Will-call window é o guichê de retirada"
+    },
+    {
+      "en": "Could you take a picture of us?",
+      "pt": "Você poderia tirar uma foto da gente?",
+      "category": "attractions",
+      "context": "Mostre o botão e enquadre antes"
+    },
+    {
+      "en": "Could you take one more, just in case?",
+      "pt": "Você poderia tirar mais uma, só por garantia?",
+      "category": "attractions",
+      "context": "Pergunte com simpatia"
+    },
+    {
+      "en": "Is photography allowed inside?",
+      "pt": "É permitido tirar foto lá dentro?",
+      "category": "attractions",
+      "context": "Alguns museus proíbem flash ou fotos em geral"
+    },
+    {
+      "en": "What time does the museum close?",
+      "pt": "Que horas o museu fecha?",
+      "category": "attractions",
+      "context": "Last entry é geralmente 30-60min antes"
+    },
+    {
+      "en": "Is there a student or senior discount?",
+      "pt": "Tem desconto para estudante ou idoso?",
+      "category": "attractions",
+      "context": "Leve o documento — eles costumam pedir"
+    },
+    {
+      "en": "Do you have a city pass that includes this?",
+      "pt": "Vocês têm um city pass que inclua isso?",
+      "category": "attractions",
+      "context": "CityPASS e GoCity oferecem combos"
+    },
+    {
+      "en": "Which ride should we go on first?",
+      "pt": "Em qual brinquedo a gente deve ir primeiro?",
+      "category": "attractions",
+      "context": "Pergunta clássica na Disney e Universal"
+    },
+    {
+      "en": "Is there a height requirement?",
+      "pt": "Tem altura mínima?",
+      "category": "attractions",
+      "context": "Importante para parques de diversão"
+    },
+    {
+      "en": "What time does the show start?",
+      "pt": "Que horas começa o espetáculo?",
+      "category": "attractions",
+      "context": "Vegas é cheia de shows com horários específicos"
+    },
+    {
+      "en": "Is this venue ID-required?",
+      "pt": "Esse local exige documento?",
+      "category": "attractions",
+      "context": "Cassinos em Vegas pedem ID na entrada"
+    },
+    {
+      "en": "I lost my passport.",
+      "pt": "Perdi meu passaporte.",
+      "category": "emergency",
+      "context": "Avise primeiro a polícia, depois o consulado"
+    },
+    {
+      "en": "I'd like to file a police report.",
+      "pt": "Gostaria de registrar um boletim de ocorrência.",
+      "category": "emergency",
+      "context": "Necessário para seguro e para o consulado"
+    },
+    {
+      "en": "Could I get a copy of the report?",
+      "pt": "Posso pegar uma cópia do boletim?",
+      "category": "emergency",
+      "context": "Você vai precisar para o seguro de viagem"
+    },
+    {
+      "en": "I need to contact the Brazilian consulate.",
+      "pt": "Preciso entrar em contato com o consulado brasileiro.",
+      "category": "emergency",
+      "context": "Há consulados em várias cidades grandes dos EUA"
+    },
+    {
+      "en": "Could you call my embassy, please?",
+      "pt": "Você poderia ligar para a minha embaixada, por favor?",
+      "category": "emergency",
+      "context": "Em casos graves, peça para o hospital ou polícia ligar"
+    },
+    {
+      "en": "I had my wallet stolen.",
+      "pt": "Tive minha carteira roubada.",
+      "category": "emergency",
+      "context": "Cancele os cartões antes de ir à polícia"
+    },
+    {
+      "en": "My credit cards were stolen — I need to cancel them.",
+      "pt": "Meus cartões de crédito foram roubados — preciso cancelá-los.",
+      "category": "emergency",
+      "context": "Use o telefone do hotel se não tem celular"
+    },
+    {
+      "en": "Is there a hospital nearby?",
+      "pt": "Tem um hospital perto daqui?",
+      "category": "emergency",
+      "context": "Em emergência, ligue 911"
+    },
+    {
+      "en": "I need to go to the emergency room.",
+      "pt": "Preciso ir ao pronto-socorro.",
+      "category": "emergency",
+      "context": "ER é como chamam o pronto-socorro"
+    },
+    {
+      "en": "Do you have my travel insurance information?",
+      "pt": "Vocês têm as informações do meu seguro de viagem?",
+      "category": "emergency",
+      "context": "Mostre a apólice impressa ou no celular"
+    },
+    {
+      "en": "I don't have my ID with me right now.",
+      "pt": "Não estou com meu documento agora.",
+      "category": "emergency",
+      "context": "Eles podem pedir nome e data de nascimento"
+    },
+    {
+      "en": "Here's a photo of my passport.",
+      "pt": "Aqui está uma foto do meu passaporte.",
+      "category": "emergency",
+      "context": "Sempre tenha uma foto digital salva"
+    },
+    {
+      "en": "I think I'm having an allergic reaction.",
+      "pt": "Acho que estou tendo uma reação alérgica.",
+      "category": "emergency",
+      "context": "Mostre o que comeu ou tomou"
+    },
+    {
+      "en": "I need to refill a prescription.",
+      "pt": "Preciso comprar um remédio que tomo regularmente.",
+      "category": "emergency",
+      "context": "Leve a receita do médico brasileiro"
+    },
+    {
+      "en": "Where's the nearest police station?",
+      "pt": "Onde fica a delegacia mais próxima?",
+      "category": "emergency",
+      "context": "Police precinct ou police station"
+    },
+    {
+      "en": "Are you visiting the city too?",
+      "pt": "Você também está visitando a cidade?",
+      "category": "small_talk",
+      "context": "Forma leve de puxar conversa"
+    },
+    {
+      "en": "This is my first time in the States.",
+      "pt": "Essa é minha primeira vez nos Estados Unidos.",
+      "category": "small_talk",
+      "context": "'The States' é como os americanos chamam"
+    },
+    {
+      "en": "I'm visiting from Brazil — São Paulo.",
+      "pt": "Estou visitando o Brasil — de São Paulo.",
+      "category": "small_talk",
+      "context": "Adapte para sua cidade"
+    },
+    {
+      "en": "Have you ever been to Brazil?",
+      "pt": "Você já foi ao Brasil?",
+      "category": "small_talk",
+      "context": "Pergunta clássica para iniciar conversa"
+    },
+    {
+      "en": "Sorry, my English is still a work in progress.",
+      "pt": "Desculpe, meu inglês ainda está em progresso.",
+      "category": "small_talk",
+      "context": "Forma leve e simpática de avisar"
+    },
+    {
+      "en": "Could you bear with me? I'm still learning English.",
+      "pt": "Você poderia ter paciência comigo? Ainda estou aprendendo inglês.",
+      "category": "small_talk",
+      "context": "Pedido educado e bem recebido"
+    },
+    {
+      "en": "What part of the country are you from?",
+      "pt": "De que parte do país você é?",
+      "category": "small_talk",
+      "context": "Pergunta comum entre americanos"
+    },
+    {
+      "en": "Any recommendations for things to do this weekend?",
+      "pt": "Alguma recomendação para fazer no fim de semana?",
+      "category": "small_talk",
+      "context": "Bartenders e baristas adoram dar dicas"
+    },
+    {
+      "en": "I love how friendly people are here.",
+      "pt": "Adoro como as pessoas são simpáticas aqui.",
+      "category": "small_talk",
+      "context": "Comentário positivo sempre puxa conversa"
+    },
+    {
+      "en": "It's been an amazing trip so far.",
+      "pt": "Está sendo uma viagem incrível até agora.",
+      "category": "small_talk",
+      "context": "Resposta natural quando perguntam sobre a viagem"
+    },
+    {
+      "en": "The shower isn't draining properly.",
+      "pt": "O chuveiro não está escoando direito.",
+      "category": "hotel",
+      "context": "Reclamação comum — peça manutenção"
+    },
+    {
+      "en": "The AC is way too cold.",
+      "pt": "O ar-condicionado está frio demais.",
+      "category": "hotel",
+      "context": "AC = ar-condicionado nos EUA"
+    },
+    {
+      "en": "Could I get a couple of extra towels?",
+      "pt": "Você poderia me dar algumas toalhas extras?",
+      "category": "hotel",
+      "context": "Recepção ou housekeeping resolvem"
+    },
+    {
+      "en": "Could you charge my phone behind the desk?",
+      "pt": "Você poderia carregar meu celular atrás do balcão?",
+      "category": "hotel",
+      "context": "Recepções costumam ajudar em emergência"
+    },
+    {
+      "en": "I forgot to pack my charger — do you have a spare?",
+      "pt": "Esqueci de trazer meu carregador — vocês têm um sobrando?",
+      "category": "hotel",
+      "context": "Hotéis costumam ter carregadores esquecidos por hóspedes"
+    },
+    {
+      "en": "Could I have a late check-out, please?",
+      "pt": "Posso fazer um check-out mais tarde, por favor?",
+      "category": "hotel",
+      "context": "Depende da disponibilidade — pergunte cedo"
+    },
+    {
+      "en": "What time is check-out tomorrow?",
+      "pt": "Que horas é o check-out amanhã?",
+      "category": "hotel",
+      "context": "Geralmente 11h ou meio-dia"
+    },
+    {
+      "en": "Could you call me a cab to the airport?",
+      "pt": "Você poderia chamar um táxi para o aeroporto?",
+      "category": "hotel",
+      "context": "Recepção sempre ajuda com isso"
+    },
+    {
+      "en": "Is breakfast included in the rate?",
+      "pt": "O café da manhã está incluído na diária?",
+      "category": "hotel",
+      "context": "Cheque antes de pedir no restaurante"
+    },
+    {
+      "en": "Could I leave my bags here after check-out?",
+      "pt": "Posso deixar minhas malas aqui depois do check-out?",
+      "category": "hotel",
+      "context": "Hotéis têm 'bell desk' para isso"
+    },
+    {
+      "en": "Do you have this in a smaller size?",
+      "pt": "Vocês têm isso em um tamanho menor?",
+      "category": "shopping",
+      "context": "Tamanhos americanos são diferentes — pergunte sempre"
+    },
+    {
+      "en": "Where are the fitting rooms?",
+      "pt": "Onde ficam os provadores?",
+      "category": "shopping",
+      "context": "Fitting room ou dressing room"
+    },
+    {
+      "en": "Is this on sale?",
+      "pt": "Isso está em promoção?",
+      "category": "shopping",
+      "context": "Procure pelas placas 'Sale' ou 'Clearance'"
+    },
+    {
+      "en": "What's your return policy?",
+      "pt": "Qual é a política de troca de vocês?",
+      "category": "shopping",
+      "context": "Guarde a nota fiscal sempre"
+    },
+    {
+      "en": "Could you remove the tax for an international visitor?",
+      "pt": "Você poderia tirar o imposto por eu ser turista internacional?",
+      "category": "shopping",
+      "context": "Em alguns estados, turistas têm tax refund"
+    },
+    {
+      "en": "Is this the right platform for the train to Boston?",
+      "pt": "Essa é a plataforma certa para o trem para Boston?",
+      "category": "transport",
+      "context": "Confirme antes de embarcar — Amtrak tem várias linhas"
+    },
+    {
+      "en": "Does this bus stop at the airport?",
+      "pt": "Esse ônibus para no aeroporto?",
+      "category": "transport",
+      "context": "Confirme com o motorista antes de subir"
+    },
+    {
+      "en": "Where's the Uber pickup zone?",
+      "pt": "Onde fica a área de embarque do Uber?",
+      "category": "transport",
+      "context": "Aeroportos americanos têm zonas específicas"
+    },
+    {
+      "en": "How do I add money to my MetroCard?",
+      "pt": "Como faço para colocar dinheiro no meu MetroCard?",
+      "category": "transport",
+      "context": "Em NYC — agora também aceita contactless"
+    },
+    {
+      "en": "Is the next stop the one I want?",
+      "pt": "A próxima parada é a que eu quero?",
+      "category": "transport",
+      "context": "Mostre o nome da estação para confirmar"
+    },
+    {
+      "en": "Could we get the check, please?",
+      "pt": "Você poderia trazer a conta, por favor?",
+      "category": "restaurant",
+      "context": "'Check' é como chamam a conta nos EUA"
+    },
+    {
+      "en": "Is the tip included?",
+      "pt": "A gorjeta está incluída?",
+      "category": "restaurant",
+      "context": "Quase nunca está — adicione 18-20%"
+    },
+    {
+      "en": "Could I get this to go?",
+      "pt": "Você poderia embalar para viagem?",
+      "category": "restaurant",
+      "context": "'To go' ou 'a to-go box' são padrão"
+    },
+    {
+      "en": "Could we split the check evenly?",
+      "pt": "Vocês conseguem dividir a conta igualmente?",
+      "category": "restaurant",
+      "context": "Comum em grupos — eles aceitam tranquilo"
+    },
+    {
+      "en": "Is there anything on the menu without dairy?",
+      "pt": "Tem algum prato no cardápio sem laticínios?",
+      "category": "restaurant",
+      "context": "Útil para intolerantes à lactose"
+    }
+  ]
+}

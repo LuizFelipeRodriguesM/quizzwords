@@ -1,0 +1,515 @@
+{
+  "phrases": [
+    {
+      "en": "Hi, I'd like to make a reservation for next week.",
+      "pt": "Oi, gostaria de fazer uma reserva para a próxima semana.",
+      "category": "hotel",
+      "context": "Iniciando reserva por telefone"
+    },
+    {
+      "en": "Do you have any rooms available from June 10th to June 14th?",
+      "pt": "Vocês têm quartos disponíveis de 10 a 14 de junho?",
+      "category": "hotel",
+      "context": "Checando disponibilidade"
+    },
+    {
+      "en": "How much is a standard room per night?",
+      "pt": "Quanto custa um quarto padrão por noite?",
+      "category": "hotel"
+    },
+    {
+      "en": "Does the rate include taxes and fees?",
+      "pt": "A diária inclui impostos e taxas?",
+      "category": "hotel",
+      "context": "Importante nos EUA, onde taxas são adicionadas"
+    },
+    {
+      "en": "Is breakfast included in the price?",
+      "pt": "O café da manhã está incluso no preço?",
+      "category": "hotel"
+    },
+    {
+      "en": "I'd like a room with a king-sized bed, please.",
+      "pt": "Gostaria de um quarto com cama king-size, por favor.",
+      "category": "hotel"
+    },
+    {
+      "en": "Do you have a room with two queen beds?",
+      "pt": "Vocês têm quarto com duas camas queen?",
+      "category": "hotel"
+    },
+    {
+      "en": "Is it a smoking or non-smoking room?",
+      "pt": "É um quarto para fumantes ou não fumantes?",
+      "category": "hotel"
+    },
+    {
+      "en": "I'd prefer a non-smoking room, please.",
+      "pt": "Prefiro um quarto para não fumantes, por favor.",
+      "category": "hotel"
+    },
+    {
+      "en": "Could I get a room on a higher floor?",
+      "pt": "Posso ficar num quarto em um andar mais alto?",
+      "category": "hotel"
+    },
+    {
+      "en": "Do you have a room with a view?",
+      "pt": "Vocês têm quarto com vista?",
+      "category": "hotel"
+    },
+    {
+      "en": "How many guests will be staying?",
+      "pt": "Quantos hóspedes vão ficar?",
+      "category": "hotel",
+      "context": "Pergunta comum da recepção"
+    },
+    {
+      "en": "It's just me, traveling alone.",
+      "pt": "Só eu, viajando sozinho(a).",
+      "category": "hotel"
+    },
+    {
+      "en": "Two adults and one child.",
+      "pt": "Dois adultos e uma criança.",
+      "category": "hotel"
+    },
+    {
+      "en": "Do you charge extra for a child?",
+      "pt": "Vocês cobram a mais por criança?",
+      "category": "hotel"
+    },
+    {
+      "en": "Could you add a crib to the room?",
+      "pt": "Poderia colocar um berço no quarto?",
+      "category": "hotel"
+    },
+    {
+      "en": "Is there a cancellation fee?",
+      "pt": "Tem taxa de cancelamento?",
+      "category": "hotel"
+    },
+    {
+      "en": "Until when can I cancel for free?",
+      "pt": "Até quando posso cancelar sem custo?",
+      "category": "hotel"
+    },
+    {
+      "en": "Could you email me the confirmation?",
+      "pt": "Pode me enviar a confirmação por email?",
+      "category": "hotel"
+    },
+    {
+      "en": "I have a reservation under the name Silva.",
+      "pt": "Tenho uma reserva no nome Silva.",
+      "category": "hotel",
+      "context": "Frase padrão de check-in"
+    },
+    {
+      "en": "Here's my passport and credit card.",
+      "pt": "Aqui estão meu passaporte e cartão de crédito.",
+      "category": "hotel"
+    },
+    {
+      "en": "Could I see your ID, please?",
+      "pt": "Posso ver seu documento, por favor?",
+      "category": "hotel",
+      "context": "Pergunta padrão da recepção"
+    },
+    {
+      "en": "We'll need to put a hold on your card for incidentals.",
+      "pt": "Vamos precisar fazer um pré-autorização no cartão para despesas extras.",
+      "category": "hotel",
+      "context": "Recepção avisando sobre depósito de garantia"
+    },
+    {
+      "en": "How much is the deposit?",
+      "pt": "Quanto é o depósito?",
+      "category": "hotel"
+    },
+    {
+      "en": "When will the hold be released?",
+      "pt": "Quando o valor bloqueado será liberado?",
+      "category": "hotel"
+    },
+    {
+      "en": "What time is check-in?",
+      "pt": "Que horas é o check-in?",
+      "category": "hotel"
+    },
+    {
+      "en": "What time is check-out?",
+      "pt": "Que horas é o check-out?",
+      "category": "hotel"
+    },
+    {
+      "en": "Is early check-in possible?",
+      "pt": "É possível fazer check-in antecipado?",
+      "category": "hotel"
+    },
+    {
+      "en": "My room won't be ready until 3 PM, right?",
+      "pt": "Meu quarto só fica pronto às 15h, certo?",
+      "category": "hotel"
+    },
+    {
+      "en": "Could I leave my luggage here until check-in?",
+      "pt": "Posso deixar minha bagagem aqui até o check-in?",
+      "category": "hotel"
+    },
+    {
+      "en": "Here's your key card. You're in room 412.",
+      "pt": "Aqui está o cartão. Seu quarto é o 412.",
+      "category": "hotel",
+      "context": "Resposta típica da recepção"
+    },
+    {
+      "en": "Could I have a second key card, please?",
+      "pt": "Pode me dar um segundo cartão de acesso, por favor?",
+      "category": "hotel"
+    },
+    {
+      "en": "How do I get to my room from here?",
+      "pt": "Como faço para chegar ao meu quarto daqui?",
+      "category": "hotel"
+    },
+    {
+      "en": "Where are the elevators?",
+      "pt": "Onde ficam os elevadores?",
+      "category": "hotel"
+    },
+    {
+      "en": "What's the Wi-Fi password?",
+      "pt": "Qual é a senha do Wi-Fi?",
+      "category": "hotel"
+    },
+    {
+      "en": "Is the Wi-Fi free?",
+      "pt": "O Wi-Fi é gratuito?",
+      "category": "hotel"
+    },
+    {
+      "en": "What time is breakfast served?",
+      "pt": "A que horas servem o café da manhã?",
+      "category": "hotel"
+    },
+    {
+      "en": "Where is the breakfast room?",
+      "pt": "Onde fica a sala do café da manhã?",
+      "category": "hotel"
+    },
+    {
+      "en": "Could I have an extra towel, please?",
+      "pt": "Pode me dar uma toalha extra, por favor?",
+      "category": "hotel"
+    },
+    {
+      "en": "Could I get an extra pillow and blanket?",
+      "pt": "Pode me trazer um travesseiro e cobertor extras?",
+      "category": "hotel"
+    },
+    {
+      "en": "Do you have a bathrobe in the room?",
+      "pt": "Tem roupão no quarto?",
+      "category": "hotel"
+    },
+    {
+      "en": "Could I borrow an iron and ironing board?",
+      "pt": "Posso pegar um ferro e tábua de passar emprestados?",
+      "category": "hotel"
+    },
+    {
+      "en": "Could I get a wake-up call at 7 AM?",
+      "pt": "Pode me ligar para acordar às 7 da manhã?",
+      "category": "hotel"
+    },
+    {
+      "en": "Is there a hair dryer in the room?",
+      "pt": "Tem secador de cabelo no quarto?",
+      "category": "hotel"
+    },
+    {
+      "en": "Do you have an adapter I could borrow?",
+      "pt": "Vocês têm um adaptador que eu possa pegar emprestado?",
+      "category": "hotel"
+    },
+    {
+      "en": "The air conditioning isn't working.",
+      "pt": "O ar-condicionado não está funcionando.",
+      "category": "hotel"
+    },
+    {
+      "en": "The shower only has cold water.",
+      "pt": "O chuveiro só sai água fria.",
+      "category": "hotel"
+    },
+    {
+      "en": "There's no hot water in my room.",
+      "pt": "Não tem água quente no meu quarto.",
+      "category": "hotel"
+    },
+    {
+      "en": "The Wi-Fi keeps disconnecting.",
+      "pt": "O Wi-Fi fica caindo toda hora.",
+      "category": "hotel"
+    },
+    {
+      "en": "I can't connect to the Wi-Fi.",
+      "pt": "Não consigo conectar no Wi-Fi.",
+      "category": "hotel"
+    },
+    {
+      "en": "The TV remote isn't working.",
+      "pt": "O controle da TV não está funcionando.",
+      "category": "hotel"
+    },
+    {
+      "en": "The toilet is clogged.",
+      "pt": "A privada está entupida.",
+      "category": "hotel"
+    },
+    {
+      "en": "The sink is leaking.",
+      "pt": "A pia está vazando.",
+      "category": "hotel"
+    },
+    {
+      "en": "My key card stopped working.",
+      "pt": "Meu cartão parou de funcionar.",
+      "category": "hotel"
+    },
+    {
+      "en": "I'm locked out of my room.",
+      "pt": "Fiquei trancado(a) do lado de fora do quarto.",
+      "category": "hotel"
+    },
+    {
+      "en": "Could someone come fix it as soon as possible?",
+      "pt": "Alguém pode vir consertar o quanto antes?",
+      "category": "hotel"
+    },
+    {
+      "en": "The room next door is really noisy.",
+      "pt": "O quarto ao lado está muito barulhento.",
+      "category": "hotel"
+    },
+    {
+      "en": "Could you ask them to keep it down?",
+      "pt": "Vocês podem pedir para eles fazerem menos barulho?",
+      "category": "hotel"
+    },
+    {
+      "en": "Is it possible to move to a quieter room?",
+      "pt": "É possível mudar para um quarto mais silencioso?",
+      "category": "hotel"
+    },
+    {
+      "en": "Is it possible to upgrade to a better room?",
+      "pt": "É possível fazer upgrade para um quarto melhor?",
+      "category": "hotel"
+    },
+    {
+      "en": "How much would the upgrade cost?",
+      "pt": "Quanto custaria o upgrade?",
+      "category": "hotel"
+    },
+    {
+      "en": "I'd like to order room service.",
+      "pt": "Gostaria de pedir room service.",
+      "category": "hotel"
+    },
+    {
+      "en": "Could I see the room service menu?",
+      "pt": "Posso ver o cardápio do room service?",
+      "category": "hotel"
+    },
+    {
+      "en": "What time does room service close?",
+      "pt": "A que horas o room service encerra?",
+      "category": "hotel"
+    },
+    {
+      "en": "How long will it take to arrive?",
+      "pt": "Quanto tempo demora para chegar?",
+      "category": "hotel"
+    },
+    {
+      "en": "Is the service charge included?",
+      "pt": "A taxa de serviço já está incluída?",
+      "category": "hotel"
+    },
+    {
+      "en": "Could you charge it to the room?",
+      "pt": "Pode lançar na conta do quarto?",
+      "category": "hotel"
+    },
+    {
+      "en": "Do you have a laundry service?",
+      "pt": "Vocês têm serviço de lavanderia?",
+      "category": "hotel"
+    },
+    {
+      "en": "How much do you charge per item?",
+      "pt": "Quanto vocês cobram por peça?",
+      "category": "hotel"
+    },
+    {
+      "en": "When will my laundry be ready?",
+      "pt": "Quando minha roupa fica pronta?",
+      "category": "hotel"
+    },
+    {
+      "en": "I need this shirt by tomorrow morning.",
+      "pt": "Preciso desta camisa até amanhã de manhã.",
+      "category": "hotel"
+    },
+    {
+      "en": "Could you store my luggage for a few hours?",
+      "pt": "Vocês podem guardar minha bagagem por algumas horas?",
+      "category": "hotel"
+    },
+    {
+      "en": "Could you recommend a good restaurant nearby?",
+      "pt": "Pode recomendar um bom restaurante por perto?",
+      "category": "hotel"
+    },
+    {
+      "en": "Is there a good place to grab dinner around here?",
+      "pt": "Tem um lugar bom para jantar aqui por perto?",
+      "category": "hotel"
+    },
+    {
+      "en": "How long does it take to get to the airport?",
+      "pt": "Quanto tempo leva para chegar no aeroporto?",
+      "category": "hotel"
+    },
+    {
+      "en": "Do you have a shuttle to the airport?",
+      "pt": "Vocês têm transfer para o aeroporto?",
+      "category": "hotel"
+    },
+    {
+      "en": "Could I get a map of the area?",
+      "pt": "Posso pegar um mapa da região?",
+      "category": "hotel"
+    },
+    {
+      "en": "What are the main attractions nearby?",
+      "pt": "Quais são as principais atrações por perto?",
+      "category": "hotel"
+    },
+    {
+      "en": "Is it safe to walk around at night?",
+      "pt": "É seguro caminhar por aqui à noite?",
+      "category": "hotel"
+    },
+    {
+      "en": "How do I use the safe in the room?",
+      "pt": "Como uso o cofre do quarto?",
+      "category": "hotel"
+    },
+    {
+      "en": "Are the items in the minibar free?",
+      "pt": "Os itens do frigobar são gratuitos?",
+      "category": "hotel"
+    },
+    {
+      "en": "I didn't use anything from the minibar.",
+      "pt": "Eu não usei nada do frigobar.",
+      "category": "hotel",
+      "context": "Contestando cobrança no check-out"
+    },
+    {
+      "en": "Where is the gym?",
+      "pt": "Onde fica a academia?",
+      "category": "hotel"
+    },
+    {
+      "en": "What are the gym hours?",
+      "pt": "Qual o horário da academia?",
+      "category": "hotel"
+    },
+    {
+      "en": "Is the pool open today?",
+      "pt": "A piscina está aberta hoje?",
+      "category": "hotel"
+    },
+    {
+      "en": "Do I need a wristband for the pool?",
+      "pt": "Preciso de uma pulseira para usar a piscina?",
+      "category": "hotel"
+    },
+    {
+      "en": "Is there a business center I can use?",
+      "pt": "Tem um business center que eu possa usar?",
+      "category": "hotel"
+    },
+    {
+      "en": "Could you print this for me, please?",
+      "pt": "Pode imprimir isso para mim, por favor?",
+      "category": "hotel"
+    },
+    {
+      "en": "I'd like to extend my stay by two more nights.",
+      "pt": "Gostaria de estender minha estadia por mais duas noites.",
+      "category": "hotel"
+    },
+    {
+      "en": "Is it possible to get a late check-out?",
+      "pt": "É possível fazer um check-out mais tarde?",
+      "category": "hotel"
+    },
+    {
+      "en": "Could I keep the room until 2 PM?",
+      "pt": "Posso ficar com o quarto até as 14h?",
+      "category": "hotel"
+    },
+    {
+      "en": "I'd like to check out, please.",
+      "pt": "Gostaria de fazer o check-out, por favor.",
+      "category": "hotel"
+    },
+    {
+      "en": "Could I get an itemized bill?",
+      "pt": "Pode me dar uma conta detalhada?",
+      "category": "hotel"
+    },
+    {
+      "en": "Could you email me the receipt?",
+      "pt": "Pode me enviar o recibo por email?",
+      "category": "hotel"
+    },
+    {
+      "en": "What's this charge for?",
+      "pt": "Esta cobrança é referente a quê?",
+      "category": "hotel",
+      "context": "Contestando item na conta"
+    },
+    {
+      "en": "I think there's a mistake on my bill.",
+      "pt": "Acho que tem um erro na minha conta.",
+      "category": "hotel"
+    },
+    {
+      "en": "I was charged twice for the same thing.",
+      "pt": "Fui cobrado duas vezes pela mesma coisa.",
+      "category": "hotel"
+    },
+    {
+      "en": "Could you take this charge off?",
+      "pt": "Pode tirar essa cobrança?",
+      "category": "hotel"
+    },
+    {
+      "en": "I'd like to pay with a different card.",
+      "pt": "Gostaria de pagar com outro cartão.",
+      "category": "hotel"
+    },
+    {
+      "en": "Everything was great, thank you for the stay.",
+      "pt": "Foi tudo ótimo, obrigado pela estadia.",
+      "category": "hotel",
+      "context": "Despedida no check-out"
+    }
+  ]
+}

@@ -1,0 +1,604 @@
+{
+  "phrases": [
+    {
+      "en": "Excuse me, where's the nearest subway station?",
+      "pt": "Com licença, onde fica a estação de metrô mais próxima?",
+      "category": "directions",
+      "context": "Frase essencial — 'subway' = metrô nos EUA"
+    },
+    {
+      "en": "Sorry to bother you, could you help me with directions?",
+      "pt": "Desculpe incomodar, você poderia me ajudar com direções?",
+      "category": "directions",
+      "context": "Forma educada de abordar um estranho"
+    },
+    {
+      "en": "Excuse me, I think I'm lost.",
+      "pt": "Com licença, acho que estou perdido.",
+      "category": "directions",
+      "context": "Admitir que está perdido é o primeiro passo"
+    },
+    {
+      "en": "Could you tell me how to get to Times Square?",
+      "pt": "Você poderia me dizer como chegar à Times Square?",
+      "category": "directions",
+      "context": "'How to get to' é a forma padrão de perguntar como chegar"
+    },
+    {
+      "en": "Is it far from here?",
+      "pt": "É longe daqui?",
+      "category": "directions",
+      "context": "Pergunta básica sobre distância"
+    },
+    {
+      "en": "Is it walking distance?",
+      "pt": "Dá para ir andando?",
+      "category": "directions",
+      "context": "'Walking distance' = distância caminhável"
+    },
+    {
+      "en": "Could you show me on the map?",
+      "pt": "Você poderia me mostrar no mapa?",
+      "category": "directions",
+      "context": "Útil quando você não entende as direções faladas"
+    },
+    {
+      "en": "I'm sorry, my English isn't great. Could you speak slowly?",
+      "pt": "Desculpe, meu inglês não é muito bom. Você poderia falar devagar?",
+      "category": "directions",
+      "context": "Pedido educado para falar mais devagar"
+    },
+    {
+      "en": "Where's the closest restroom?",
+      "pt": "Onde fica o banheiro mais próximo?",
+      "category": "directions",
+      "context": "'Restroom' é o termo padrão para banheiro público nos EUA"
+    },
+    {
+      "en": "Excuse me, is there a public restroom around here?",
+      "pt": "Com licença, tem um banheiro público por aqui?",
+      "category": "directions",
+      "context": "'Around here' = por aqui"
+    },
+    {
+      "en": "Where can I find an ATM?",
+      "pt": "Onde eu posso encontrar um caixa eletrônico?",
+      "category": "directions",
+      "context": "ATM = Automated Teller Machine, caixa eletrônico"
+    },
+    {
+      "en": "Is there a pharmacy nearby?",
+      "pt": "Tem uma farmácia perto daqui?",
+      "category": "directions",
+      "context": "'Pharmacy' ou 'drugstore' são usados para farmácia"
+    },
+    {
+      "en": "Could you point me to the nearest drugstore?",
+      "pt": "Você poderia me indicar a farmácia mais próxima?",
+      "category": "directions",
+      "context": "'Drugstore' é muito comum nos EUA"
+    },
+    {
+      "en": "Where's the closest supermarket?",
+      "pt": "Onde fica o supermercado mais próximo?",
+      "category": "directions",
+      "context": "Útil para comprar comida básica"
+    },
+    {
+      "en": "Excuse me, is there a grocery store around here?",
+      "pt": "Com licença, tem um mercado por aqui?",
+      "category": "directions",
+      "context": "'Grocery store' é o termo mais comum para mercado"
+    },
+    {
+      "en": "How do I get to the nearest hospital?",
+      "pt": "Como eu chego ao hospital mais próximo?",
+      "category": "directions",
+      "context": "Importante saber em caso de emergência"
+    },
+    {
+      "en": "Where's the nearest police station?",
+      "pt": "Onde fica a delegacia mais próxima?",
+      "category": "directions",
+      "context": "'Police station' = delegacia"
+    },
+    {
+      "en": "Could you tell me how to get to the Brazilian embassy?",
+      "pt": "Você poderia me dizer como chegar à embaixada brasileira?",
+      "category": "directions",
+      "context": "Útil em caso de problemas com documentos"
+    },
+    {
+      "en": "How do I get to the Statue of Liberty?",
+      "pt": "Como eu chego à Estátua da Liberdade?",
+      "category": "directions",
+      "context": "Ponto turístico clássico de Nova York"
+    },
+    {
+      "en": "Is there a Starbucks around here?",
+      "pt": "Tem um Starbucks por aqui?",
+      "category": "directions",
+      "context": "Cafeteria popular, fácil ponto de referência"
+    },
+    {
+      "en": "Where's the nearest mall?",
+      "pt": "Onde fica o shopping mais próximo?",
+      "category": "directions",
+      "context": "'Mall' = shopping center"
+    },
+    {
+      "en": "How do I get to Central Park from here?",
+      "pt": "Como eu chego ao Central Park daqui?",
+      "category": "directions",
+      "context": "Adicione 'from here' para precisar a origem"
+    },
+    {
+      "en": "I'm lost. Could you help me find my hotel?",
+      "pt": "Estou perdido. Você poderia me ajudar a encontrar meu hotel?",
+      "category": "directions",
+      "context": "Sempre tenha o endereço do hotel anotado"
+    },
+    {
+      "en": "I don't know where I am.",
+      "pt": "Eu não sei onde estou.",
+      "category": "directions",
+      "context": "Frase simples para admitir que está totalmente perdido"
+    },
+    {
+      "en": "Is this the right way to the museum?",
+      "pt": "É por aqui mesmo para o museu?",
+      "category": "directions",
+      "context": "Para confirmar se está indo na direção certa"
+    },
+    {
+      "en": "Am I going the right direction?",
+      "pt": "Estou indo na direção certa?",
+      "category": "directions",
+      "context": "Confirmação geral de direção"
+    },
+    {
+      "en": "Sorry, could you say that again?",
+      "pt": "Desculpe, você poderia repetir?",
+      "category": "directions",
+      "context": "Quando não entendeu as direções"
+    },
+    {
+      "en": "Could you write it down for me, please?",
+      "pt": "Você poderia escrever pra mim, por favor?",
+      "category": "directions",
+      "context": "Útil para nomes de ruas e lugares difíceis"
+    },
+    {
+      "en": "How long does it take to walk there?",
+      "pt": "Quanto tempo leva para chegar lá andando?",
+      "category": "directions",
+      "context": "'How long does it take' é a estrutura padrão"
+    },
+    {
+      "en": "Is it about ten minutes by foot?",
+      "pt": "Dá uns dez minutos a pé?",
+      "category": "directions",
+      "context": "'By foot' ou 'on foot' = a pé"
+    },
+    {
+      "en": "Should I take a cab or the subway?",
+      "pt": "Devo pegar um táxi ou o metrô?",
+      "category": "directions",
+      "context": "'Cab' = táxi, comum em Nova York"
+    },
+    {
+      "en": "What's the fastest way to get there?",
+      "pt": "Qual é a maneira mais rápida de chegar lá?",
+      "category": "directions",
+      "context": "Para escolher o melhor meio de transporte"
+    },
+    {
+      "en": "Could I take a look at your map?",
+      "pt": "Posso dar uma olhada no seu mapa?",
+      "category": "directions",
+      "context": "Pedido educado para ver o mapa"
+    },
+    {
+      "en": "Do you know if there's free Wi-Fi around here?",
+      "pt": "Você sabe se tem Wi-Fi gratuito por aqui?",
+      "category": "directions",
+      "context": "Para usar o GPS do celular"
+    },
+    {
+      "en": "How do I get to this address?",
+      "pt": "Como eu chego a este endereço?",
+      "category": "directions",
+      "context": "Mostre o endereço escrito junto"
+    },
+    {
+      "en": "Excuse me, do you know where this place is?",
+      "pt": "Com licença, você sabe onde fica este lugar?",
+      "category": "directions",
+      "context": "Mostre o endereço ou nome do lugar"
+    },
+    {
+      "en": "What time does the museum open?",
+      "pt": "Que horas o museu abre?",
+      "category": "directions",
+      "context": "Pergunta básica antes de visitar"
+    },
+    {
+      "en": "What time does it close?",
+      "pt": "Que horas fecha?",
+      "category": "directions",
+      "context": "Importante para planejar a visita"
+    },
+    {
+      "en": "How much is the ticket?",
+      "pt": "Quanto custa o ingresso?",
+      "category": "directions",
+      "context": "'Ticket' é usado para ingressos em geral"
+    },
+    {
+      "en": "Do you offer a student discount?",
+      "pt": "Vocês oferecem desconto de estudante?",
+      "category": "directions",
+      "context": "Tenha sua carteira de estudante internacional"
+    },
+    {
+      "en": "Where do I buy tickets?",
+      "pt": "Onde eu compro os ingressos?",
+      "category": "directions",
+      "context": "Bilheterias podem estar em locais separados"
+    },
+    {
+      "en": "Is there a long line right now?",
+      "pt": "A fila está grande agora?",
+      "category": "directions",
+      "context": "'Line' = fila nos EUA (não 'queue' como no Reino Unido)"
+    },
+    {
+      "en": "Could you take a picture of us, please?",
+      "pt": "Você poderia tirar uma foto da gente, por favor?",
+      "category": "directions",
+      "context": "Pedido comum em pontos turísticos"
+    },
+    {
+      "en": "Is photography allowed inside?",
+      "pt": "Pode tirar foto lá dentro?",
+      "category": "directions",
+      "context": "Importante em museus e galerias"
+    },
+    {
+      "en": "Do you have an audio guide in Portuguese?",
+      "pt": "Vocês têm áudio guia em português?",
+      "category": "directions",
+      "context": "Muitos museus oferecem em vários idiomas"
+    },
+    {
+      "en": "What's the best way to see the city?",
+      "pt": "Qual é a melhor maneira de conhecer a cidade?",
+      "category": "directions",
+      "context": "Pedido de recomendação geral"
+    },
+    {
+      "en": "Do you have any tips for tourists?",
+      "pt": "Você tem alguma dica para turistas?",
+      "category": "directions",
+      "context": "Locais costumam dar boas dicas"
+    },
+    {
+      "en": "What's worth visiting around here?",
+      "pt": "O que vale a pena visitar por aqui?",
+      "category": "directions",
+      "context": "'Worth visiting' = vale a pena visitar"
+    },
+    {
+      "en": "Could you recommend a good restaurant nearby?",
+      "pt": "Você poderia recomendar um bom restaurante por perto?",
+      "category": "directions",
+      "context": "Locais sabem dos melhores restaurantes"
+    },
+    {
+      "en": "Thank you so much for your help.",
+      "pt": "Muito obrigado pela sua ajuda.",
+      "category": "directions",
+      "context": "Sempre agradeça depois de receber ajuda"
+    },
+    {
+      "en": "I really appreciate it.",
+      "pt": "Eu realmente agradeço.",
+      "category": "directions",
+      "context": "Forma sincera de agradecer"
+    },
+    {
+      "en": "You've been so helpful, thank you.",
+      "pt": "Você foi muito prestativo, obrigado.",
+      "category": "directions",
+      "context": "Elogio educado ao agradecer"
+    },
+    {
+      "en": "Excuse me, could you help me for a second?",
+      "pt": "Com licença, você poderia me ajudar um segundo?",
+      "category": "directions",
+      "context": "Forma educada e rápida de pedir ajuda"
+    },
+    {
+      "en": "Sorry, I'm a tourist and I'm a bit lost.",
+      "pt": "Desculpe, sou turista e estou meio perdido.",
+      "category": "directions",
+      "context": "Identificar-se como turista ajuda muito"
+    },
+    {
+      "en": "Could you repeat that more slowly, please?",
+      "pt": "Você poderia repetir mais devagar, por favor?",
+      "category": "directions",
+      "context": "Pedido educado quando não entendeu"
+    },
+    {
+      "en": "Sorry, I didn't catch that.",
+      "pt": "Desculpe, não entendi.",
+      "category": "directions",
+      "context": "'Didn't catch that' é muito natural em inglês"
+    },
+    {
+      "en": "Is the Empire State Building far from here?",
+      "pt": "O Empire State Building é longe daqui?",
+      "category": "directions",
+      "context": "Outro ponto turístico clássico de NY"
+    },
+    {
+      "en": "Which way is downtown?",
+      "pt": "Para que lado fica o centro?",
+      "category": "directions",
+      "context": "'Downtown' = centro da cidade"
+    },
+    {
+      "en": "How do I get downtown from here?",
+      "pt": "Como eu chego ao centro daqui?",
+      "category": "directions",
+      "context": "Termo essencial para navegar nas cidades americanas"
+    },
+    {
+      "en": "Is there a bus stop nearby?",
+      "pt": "Tem um ponto de ônibus por perto?",
+      "category": "directions",
+      "context": "'Bus stop' = ponto de ônibus"
+    },
+    {
+      "en": "Where can I catch a taxi?",
+      "pt": "Onde eu pego um táxi?",
+      "category": "directions",
+      "context": "'Catch a táxi' = pegar um táxi"
+    },
+    {
+      "en": "Is there an Uber pickup spot around here?",
+      "pt": "Tem um ponto de Uber por aqui?",
+      "category": "directions",
+      "context": "Útil em aeroportos e grandes pontos turísticos"
+    },
+    {
+      "en": "Do I need to take the train or the subway?",
+      "pt": "Eu preciso pegar o trem ou o metrô?",
+      "category": "directions",
+      "context": "Trem e metrô são serviços diferentes"
+    },
+    {
+      "en": "Which subway line should I take?",
+      "pt": "Qual linha de metrô eu devo pegar?",
+      "category": "directions",
+      "context": "Em NY tem várias linhas (1, 2, A, B, etc.)"
+    },
+    {
+      "en": "How many stops is it from here?",
+      "pt": "Quantas estações daqui?",
+      "category": "directions",
+      "context": "'Stops' = paradas/estações no transporte público"
+    },
+    {
+      "en": "Where do I transfer trains?",
+      "pt": "Onde eu faço a baldeação?",
+      "category": "directions",
+      "context": "'Transfer' = trocar de linha/transporte"
+    },
+    {
+      "en": "Is this the right platform for the Bronx?",
+      "pt": "Esta é a plataforma certa para o Bronx?",
+      "category": "directions",
+      "context": "Importante confirmar antes de embarcar"
+    },
+    {
+      "en": "Could you tell me which exit to take?",
+      "pt": "Você poderia me dizer qual saída pegar?",
+      "category": "directions",
+      "context": "Estações grandes têm várias saídas"
+    },
+    {
+      "en": "I want to go to this place. How do I get there?",
+      "pt": "Eu quero ir a este lugar. Como eu chego lá?",
+      "category": "directions",
+      "context": "Mostre o endereço escrito ou no celular"
+    },
+    {
+      "en": "Go straight ahead, right?",
+      "pt": "É reto, certo?",
+      "category": "directions",
+      "context": "Confirmando direções recebidas"
+    },
+    {
+      "en": "So I turn left at the next corner?",
+      "pt": "Então eu viro à esquerda na próxima esquina?",
+      "category": "directions",
+      "context": "Confirmando passo a passo"
+    },
+    {
+      "en": "Two blocks down and then turn right?",
+      "pt": "Duas quadras adiante e depois vira à direita?",
+      "category": "directions",
+      "context": "'Block' = quadra, unidade comum nos EUA"
+    },
+    {
+      "en": "Is it on the corner of 5th Avenue and 42nd Street?",
+      "pt": "Fica na esquina da 5th Avenue com a 42nd Street?",
+      "category": "directions",
+      "context": "Endereços americanos usam interseções de ruas"
+    },
+    {
+      "en": "Is it across from the park?",
+      "pt": "Fica em frente ao parque?",
+      "category": "directions",
+      "context": "'Across from' = do outro lado, em frente"
+    },
+    {
+      "en": "Is it next to the bank?",
+      "pt": "Fica do lado do banco?",
+      "category": "directions",
+      "context": "'Next to' = ao lado de"
+    },
+    {
+      "en": "Is it behind the building?",
+      "pt": "Fica atrás do prédio?",
+      "category": "directions",
+      "context": "'Behind' = atrás"
+    },
+    {
+      "en": "Is it between the two restaurants?",
+      "pt": "Fica entre os dois restaurantes?",
+      "category": "directions",
+      "context": "'Between' = entre"
+    },
+    {
+      "en": "Could you give me a landmark?",
+      "pt": "Você poderia me dar um ponto de referência?",
+      "category": "directions",
+      "context": "'Landmark' = ponto de referência"
+    },
+    {
+      "en": "Is there anything I can use as a reference?",
+      "pt": "Tem algo que eu possa usar como referência?",
+      "category": "directions",
+      "context": "Útil para se localizar"
+    },
+    {
+      "en": "I'm staying at the Hilton. Do you know where it is?",
+      "pt": "Estou hospedado no Hilton. Você sabe onde fica?",
+      "category": "directions",
+      "context": "Mencione o nome do hotel para ajudar"
+    },
+    {
+      "en": "Could you help me find my way back to the hotel?",
+      "pt": "Você poderia me ajudar a voltar para o hotel?",
+      "category": "directions",
+      "context": "Quando se perdeu longe da hospedagem"
+    },
+    {
+      "en": "How do I get back to the main street?",
+      "pt": "Como eu volto para a rua principal?",
+      "category": "directions",
+      "context": "Quando entrou em ruas pequenas e se perdeu"
+    },
+    {
+      "en": "Excuse me, what's this street called?",
+      "pt": "Com licença, como se chama esta rua?",
+      "category": "directions",
+      "context": "Útil quando perdeu a referência"
+    },
+    {
+      "en": "What neighborhood is this?",
+      "pt": "Que bairro é este?",
+      "category": "directions",
+      "context": "'Neighborhood' = bairro"
+    },
+    {
+      "en": "Am I in Manhattan or Brooklyn?",
+      "pt": "Estou em Manhattan ou no Brooklyn?",
+      "category": "directions",
+      "context": "Útil em cidades grandes com vários distritos"
+    },
+    {
+      "en": "Is this area safe to walk at night?",
+      "pt": "Esta área é segura para caminhar à noite?",
+      "category": "directions",
+      "context": "Pergunta importante sobre segurança"
+    },
+    {
+      "en": "What's the best route to avoid traffic?",
+      "pt": "Qual é o melhor caminho para evitar trânsito?",
+      "category": "directions",
+      "context": "Útil em cidades como Los Angeles"
+    },
+    {
+      "en": "Do I need to pay for the bus in cash?",
+      "pt": "Eu preciso pagar o ônibus em dinheiro?",
+      "category": "directions",
+      "context": "Algumas cidades só aceitam dinheiro contado"
+    },
+    {
+      "en": "Where can I buy a metro card?",
+      "pt": "Onde eu compro um cartão do metrô?",
+      "category": "directions",
+      "context": "MetroCard em NY, similar em outras cidades"
+    },
+    {
+      "en": "How much is a single ride?",
+      "pt": "Quanto custa uma passagem?",
+      "category": "directions",
+      "context": "'Single ride' = passagem única"
+    },
+    {
+      "en": "Is there a day pass available?",
+      "pt": "Tem passe diário disponível?",
+      "category": "directions",
+      "context": "Mais econômico para turistas"
+    },
+    {
+      "en": "Could you tell me when to get off?",
+      "pt": "Você poderia me avisar quando descer?",
+      "category": "directions",
+      "context": "Pedido para outro passageiro ou motorista"
+    },
+    {
+      "en": "Which stop should I get off at?",
+      "pt": "Em qual parada eu devo descer?",
+      "category": "directions",
+      "context": "'Get off' = descer do transporte"
+    },
+    {
+      "en": "Is the next stop Times Square?",
+      "pt": "A próxima parada é Times Square?",
+      "category": "directions",
+      "context": "Confirmando antes de descer"
+    },
+    {
+      "en": "Excuse me, where am I on this map?",
+      "pt": "Com licença, onde estou neste mapa?",
+      "category": "directions",
+      "context": "Mostre o mapa e peça para apontarem"
+    },
+    {
+      "en": "Could you mark it on the map for me?",
+      "pt": "Você poderia marcar no mapa pra mim?",
+      "category": "directions",
+      "context": "Útil para lembrar depois"
+    },
+    {
+      "en": "Is there a tourist information center nearby?",
+      "pt": "Tem um centro de informações turísticas por perto?",
+      "category": "directions",
+      "context": "Lugar oficial para tirar dúvidas"
+    },
+    {
+      "en": "Sorry, I'm just visiting. Could you help me out?",
+      "pt": "Desculpe, eu só estou visitando. Você poderia me ajudar?",
+      "category": "directions",
+      "context": "Identifique-se como visitante"
+    },
+    {
+      "en": "Thanks, that's exactly what I needed to know.",
+      "pt": "Obrigado, era exatamente o que eu precisava saber.",
+      "category": "directions",
+      "context": "Agradecimento específico depois de receber ajuda útil"
+    },
+    {
+      "en": "Have a great day, and thanks again!",
+      "pt": "Tenha um ótimo dia, e obrigado de novo!",
+      "category": "directions",
+      "context": "Despedida cordial após receber ajuda"
+    }
+  ]
+}

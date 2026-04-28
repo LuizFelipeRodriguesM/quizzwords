@@ -1,0 +1,604 @@
+{
+  "phrases": [
+    {
+      "en": "Hi, I'd like to buy the latest iPhone, please.",
+      "pt": "Oi, queria comprar o iPhone mais recente, por favor.",
+      "category": "shopping",
+      "context": "Pedido inicial na Apple Store"
+    },
+    {
+      "en": "Could you show me the iPhone 15 Pro Max?",
+      "pt": "Pode me mostrar o iPhone 15 Pro Max?",
+      "category": "shopping",
+      "context": "Pedindo um modelo específico"
+    },
+    {
+      "en": "What's the difference between the Pro and the Pro Max?",
+      "pt": "Qual a diferença entre o Pro e o Pro Max?",
+      "category": "shopping",
+      "context": "Comparando modelos de iPhone"
+    },
+    {
+      "en": "Which storage options do you have available?",
+      "pt": "Quais opções de armazenamento vocês têm disponíveis?",
+      "category": "shopping",
+      "context": "Perguntando capacidades (128GB, 256GB, 512GB, 1TB)"
+    },
+    {
+      "en": "I'd like the 256GB version in natural titanium.",
+      "pt": "Queria a versão de 256GB na cor titânio natural.",
+      "category": "shopping",
+      "context": "Especificando capacidade e cor"
+    },
+    {
+      "en": "Is this iPhone unlocked?",
+      "pt": "Esse iPhone é desbloqueado?",
+      "category": "shopping",
+      "context": "Pergunta CRÍTICA: significa que aceita chip de qualquer operadora"
+    },
+    {
+      "en": "I need it unlocked so I can use it with a Brazilian carrier.",
+      "pt": "Preciso dele desbloqueado pra usar com uma operadora brasileira.",
+      "category": "shopping",
+      "context": "Explicando que vai usar no Brasil"
+    },
+    {
+      "en": "Will this phone work with carriers in Brazil?",
+      "pt": "Esse celular vai funcionar com operadoras no Brasil?",
+      "category": "shopping",
+      "context": "Confirmando compatibilidade"
+    },
+    {
+      "en": "Does it support physical SIM or only eSIM?",
+      "pt": "Ele aceita chip físico ou só eSIM?",
+      "category": "shopping",
+      "context": "Importante: iPhones americanos são só eSIM!"
+    },
+    {
+      "en": "Wait, the US version is eSIM only? That's a problem for Brazil.",
+      "pt": "Espera, a versão americana é só eSIM? Isso é um problema pro Brasil.",
+      "category": "shopping",
+      "context": "Reagindo à informação do eSIM only"
+    },
+    {
+      "en": "What's the price after tax?",
+      "pt": "Qual o preço com imposto incluído?",
+      "category": "shopping",
+      "context": "ESSENCIAL: imposto americano não vem na etiqueta"
+    },
+    {
+      "en": "Is the sales tax included in the price tag?",
+      "pt": "O imposto sobre vendas tá incluído na etiqueta?",
+      "category": "shopping",
+      "context": "Quase sempre a resposta é NÃO nos EUA"
+    },
+    {
+      "en": "How much would that be in total with tax?",
+      "pt": "Quanto fica no total com imposto?",
+      "category": "shopping",
+      "context": "Calculando o preço final real"
+    },
+    {
+      "en": "Do you offer AppleCare for this model?",
+      "pt": "Vocês oferecem AppleCare pra esse modelo?",
+      "category": "shopping",
+      "context": "Garantia estendida da Apple"
+    },
+    {
+      "en": "Does AppleCare cover damage in Brazil?",
+      "pt": "O AppleCare cobre dano no Brasil?",
+      "category": "shopping",
+      "context": "Perguntando cobertura internacional"
+    },
+    {
+      "en": "How long is the standard warranty?",
+      "pt": "Quanto tempo dura a garantia padrão?",
+      "category": "shopping",
+      "context": "Garantia básica do produto"
+    },
+    {
+      "en": "Could I get a printed receipt for customs?",
+      "pt": "Posso pegar uma nota impressa pra alfândega?",
+      "category": "shopping",
+      "context": "Importante pra declarar na volta ao Brasil"
+    },
+    {
+      "en": "I'll need a detailed invoice with the product description.",
+      "pt": "Vou precisar de uma nota detalhada com a descrição do produto.",
+      "category": "shopping",
+      "context": "Nota fiscal completa"
+    },
+    {
+      "en": "Could you also include a charging cable in the box?",
+      "pt": "Pode incluir um cabo de carregamento na caixa também?",
+      "category": "shopping",
+      "context": "Cabos não vêm mais inclusos por padrão"
+    },
+    {
+      "en": "Do I need to buy the charger separately?",
+      "pt": "Preciso comprar o carregador separado?",
+      "category": "shopping",
+      "context": "Apple removeu carregador da caixa"
+    },
+    {
+      "en": "Which power adapter would you recommend?",
+      "pt": "Qual carregador você recomendaria?",
+      "category": "shopping",
+      "context": "Pedindo recomendação de acessório"
+    },
+    {
+      "en": "I'd also like to take a look at the AirPods Pro.",
+      "pt": "Também queria dar uma olhada nos AirPods Pro.",
+      "category": "shopping",
+      "context": "Adicionando outro produto Apple"
+    },
+    {
+      "en": "Are these the latest generation?",
+      "pt": "Esses são da última geração?",
+      "category": "shopping",
+      "context": "Confirmando se é o modelo mais novo"
+    },
+    {
+      "en": "What MacBook would you recommend for everyday use?",
+      "pt": "Qual MacBook você recomendaria pra uso diário?",
+      "category": "shopping",
+      "context": "Pedindo orientação sobre laptops"
+    },
+    {
+      "en": "Does the MacBook Air have enough power for video editing?",
+      "pt": "O MacBook Air tem potência suficiente pra edição de vídeo?",
+      "category": "shopping",
+      "context": "Comparando capacidade dos modelos"
+    },
+    {
+      "en": "How much is the iPad Pro with the keyboard?",
+      "pt": "Quanto custa o iPad Pro com o teclado?",
+      "category": "shopping",
+      "context": "Combo iPad + Magic Keyboard"
+    },
+    {
+      "en": "Can I trade in my old phone for a discount?",
+      "pt": "Posso dar meu celular antigo na troca pra ganhar desconto?",
+      "category": "shopping",
+      "context": "Programa Apple Trade In"
+    },
+    {
+      "en": "Do you have any open box or refurbished iPhones?",
+      "pt": "Vocês têm algum iPhone de mostruário ou recondicionado?",
+      "category": "shopping",
+      "context": "Procurando opções mais baratas"
+    },
+    {
+      "en": "How does the dollar to real exchange work today?",
+      "pt": "Como tá funcionando o câmbio do dólar pro real hoje?",
+      "category": "shopping",
+      "context": "Conversão de moeda"
+    },
+    {
+      "en": "Would you mind if I check the price in reais real quick?",
+      "pt": "Se importa se eu conferir o preço em reais rapidinho?",
+      "category": "shopping",
+      "context": "Pedindo um momento pra calcular"
+    },
+    {
+      "en": "Can I pay with a Brazilian credit card?",
+      "pt": "Posso pagar com cartão de crédito brasileiro?",
+      "category": "shopping",
+      "context": "Confirmando aceitação do cartão internacional"
+    },
+    {
+      "en": "Is there a foreign transaction fee on your end?",
+      "pt": "Tem alguma taxa pra transação internacional do lado de vocês?",
+      "category": "shopping",
+      "context": "Verificando taxas extras"
+    },
+    {
+      "en": "Could I split this between two cards?",
+      "pt": "Posso dividir isso entre dois cartões?",
+      "category": "shopping",
+      "context": "Pagamento em mais de um cartão"
+    },
+    {
+      "en": "Do you offer installments?",
+      "pt": "Vocês oferecem parcelamento?",
+      "category": "shopping",
+      "context": "Parcelar quase não existe nos EUA — geralmente só via Apple Card"
+    },
+    {
+      "en": "Actually, I'll just pay it in full.",
+      "pt": "Na verdade, vou pagar à vista mesmo.",
+      "category": "shopping",
+      "context": "Decidindo pagar tudo de uma vez"
+    },
+    {
+      "en": "I'll be paying with Apple Pay.",
+      "pt": "Vou pagar com Apple Pay.",
+      "category": "shopping",
+      "context": "Pagamento por aproximação"
+    },
+    {
+      "en": "Should I tap or insert the card?",
+      "pt": "Devo aproximar ou inserir o cartão?",
+      "category": "shopping",
+      "context": "Tap = aproximação, insert = chip"
+    },
+    {
+      "en": "Do you need a signature or a PIN?",
+      "pt": "Precisa de assinatura ou senha?",
+      "category": "shopping",
+      "context": "Nos EUA muitas compras pedem só assinatura"
+    },
+    {
+      "en": "Can I get the receipt emailed to me?",
+      "pt": "Pode mandar o recibo pro meu email?",
+      "category": "shopping",
+      "context": "Recibo digital comum nos EUA"
+    },
+    {
+      "en": "Excuse me, where can I find the Levi's section?",
+      "pt": "Com licença, onde fica a seção da Levi's?",
+      "category": "shopping",
+      "context": "Procurando uma marca específica"
+    },
+    {
+      "en": "Do you have this shirt in size medium?",
+      "pt": "Vocês têm essa camisa no tamanho médio?",
+      "category": "shopping",
+      "context": "Pedindo tamanho específico"
+    },
+    {
+      "en": "What's a US medium in Brazilian sizing?",
+      "pt": "O médio americano equivale a qual tamanho brasileiro?",
+      "category": "shopping",
+      "context": "Conversão de tamanhos US vs BR"
+    },
+    {
+      "en": "I usually wear a size 40 in Brazil. What would that be here?",
+      "pt": "Eu normalmente uso 40 no Brasil. Aqui seria qual?",
+      "category": "shopping",
+      "context": "Pedindo equivalência de tamanho"
+    },
+    {
+      "en": "Could I try this on?",
+      "pt": "Posso experimentar isso?",
+      "category": "shopping",
+      "context": "Pedindo pra usar o provador"
+    },
+    {
+      "en": "Where are the fitting rooms?",
+      "pt": "Onde fica o provador?",
+      "category": "shopping",
+      "context": "Localizando os provadores"
+    },
+    {
+      "en": "Do you have this in any other colors?",
+      "pt": "Vocês têm isso em outras cores?",
+      "category": "shopping",
+      "context": "Pedindo opções de cor"
+    },
+    {
+      "en": "Is this on sale?",
+      "pt": "Isso tá em promoção?",
+      "category": "shopping",
+      "context": "Verificando desconto"
+    },
+    {
+      "en": "How much off is this?",
+      "pt": "Quanto de desconto tá nisso?",
+      "category": "shopping",
+      "context": "Perguntando o percentual de desconto"
+    },
+    {
+      "en": "Is the discount already applied at the register?",
+      "pt": "O desconto já é aplicado no caixa?",
+      "category": "shopping",
+      "context": "Confirmando se o preço com desconto é automático"
+    },
+    {
+      "en": "Is this the final price or does tax get added?",
+      "pt": "Esse é o preço final ou o imposto é adicionado?",
+      "category": "shopping",
+      "context": "Pergunta CRÍTICA — imposto sempre adicional nos EUA"
+    },
+    {
+      "en": "What's the sales tax in this state?",
+      "pt": "Qual a alíquota de imposto sobre vendas nesse estado?",
+      "category": "shopping",
+      "context": "Cada estado tem uma taxa diferente"
+    },
+    {
+      "en": "Are there any tax-free states nearby?",
+      "pt": "Tem algum estado sem imposto por perto?",
+      "category": "shopping",
+      "context": "Estados como Delaware, Oregon, New Hampshire não têm sales tax"
+    },
+    {
+      "en": "Do you offer tax-free shopping for tourists?",
+      "pt": "Vocês oferecem compra com isenção de imposto pra turistas?",
+      "category": "shopping",
+      "context": "Programa raro nos EUA, existe em alguns estados como Texas e Louisiana"
+    },
+    {
+      "en": "How do I claim the tax refund as a tourist?",
+      "pt": "Como faço pra solicitar a restituição do imposto como turista?",
+      "category": "shopping",
+      "context": "Reembolso pra estrangeiros"
+    },
+    {
+      "en": "Where do I fill out the tax-free form?",
+      "pt": "Onde preencho o formulário de isenção de imposto?",
+      "category": "shopping",
+      "context": "Documentação tax-free"
+    },
+    {
+      "en": "Excuse me, where's the produce section?",
+      "pt": "Com licença, onde fica a seção de hortifruti?",
+      "category": "shopping",
+      "context": "Frutas e verduras no supermercado"
+    },
+    {
+      "en": "Do you sell guava or passion fruit?",
+      "pt": "Vocês vendem goiaba ou maracujá?",
+      "category": "shopping",
+      "context": "Procurando frutas brasileiras"
+    },
+    {
+      "en": "Where can I find the bakery?",
+      "pt": "Onde fica a padaria?",
+      "category": "shopping",
+      "context": "Seção de pães"
+    },
+    {
+      "en": "Is this organic or regular?",
+      "pt": "Isso é orgânico ou comum?",
+      "category": "shopping",
+      "context": "Diferença comum nos supermercados americanos"
+    },
+    {
+      "en": "What's the difference in price between organic and regular?",
+      "pt": "Qual a diferença de preço entre orgânico e comum?",
+      "category": "shopping",
+      "context": "Orgânico costuma ser bem mais caro"
+    },
+    {
+      "en": "Could I get half a pound of turkey, please?",
+      "pt": "Pode me dar meia libra de peru, por favor?",
+      "category": "shopping",
+      "context": "Pedindo no balcão da delicatessen"
+    },
+    {
+      "en": "Sliced thin, please.",
+      "pt": "Fatiado fino, por favor.",
+      "category": "shopping",
+      "context": "Especificando o corte do frio"
+    },
+    {
+      "en": "Where's the checkout?",
+      "pt": "Onde fica o caixa?",
+      "category": "shopping",
+      "context": "Procurando o caixa"
+    },
+    {
+      "en": "Is this lane open?",
+      "pt": "Esse caixa tá aberto?",
+      "category": "shopping",
+      "context": "Confirmando se o caixa atende"
+    },
+    {
+      "en": "Could I get a bag, please?",
+      "pt": "Pode me dar uma sacola, por favor?",
+      "category": "shopping",
+      "context": "Sacolas costumam ser cobradas em vários estados"
+    },
+    {
+      "en": "Do you charge for plastic bags here?",
+      "pt": "Vocês cobram pelas sacolas plásticas aqui?",
+      "category": "shopping",
+      "context": "Em vários estados há taxa por sacola"
+    },
+    {
+      "en": "Paper or plastic?",
+      "pt": "Papel ou plástico?",
+      "category": "shopping",
+      "context": "Pergunta clássica do empacotador"
+    },
+    {
+      "en": "Do you have change for a hundred?",
+      "pt": "Você tem troco pra cem?",
+      "category": "shopping",
+      "context": "Pagando em dinheiro"
+    },
+    {
+      "en": "I'll pay in cash.",
+      "pt": "Vou pagar em dinheiro.",
+      "category": "shopping",
+      "context": "Forma de pagamento"
+    },
+    {
+      "en": "Keep the change.",
+      "pt": "Pode ficar com o troco.",
+      "category": "shopping",
+      "context": "Dispensando o troco"
+    },
+    {
+      "en": "I think you gave me the wrong change.",
+      "pt": "Acho que você me deu o troco errado.",
+      "category": "shopping",
+      "context": "Reclamando educadamente"
+    },
+    {
+      "en": "Hi, I'd like to return this item.",
+      "pt": "Oi, queria devolver esse item.",
+      "category": "shopping",
+      "context": "Iniciando uma devolução"
+    },
+    {
+      "en": "Yes, I have the receipt right here.",
+      "pt": "Sim, tô com o recibo aqui mesmo.",
+      "category": "shopping",
+      "context": "Apresentando o comprovante"
+    },
+    {
+      "en": "I bought this two days ago and never opened it.",
+      "pt": "Comprei isso há dois dias e nunca abri.",
+      "category": "shopping",
+      "context": "Justificando a devolução"
+    },
+    {
+      "en": "What's your return policy?",
+      "pt": "Qual a política de devolução de vocês?",
+      "category": "shopping",
+      "context": "Perguntando regras da loja"
+    },
+    {
+      "en": "Do I have 30 days to return it?",
+      "pt": "Eu tenho 30 dias pra devolver?",
+      "category": "shopping",
+      "context": "Prazo padrão em muitas lojas americanas"
+    },
+    {
+      "en": "Can I get a full refund or just store credit?",
+      "pt": "Consigo o reembolso total ou só crédito na loja?",
+      "category": "shopping",
+      "context": "Diferença importante: crédito da loja não vira dinheiro"
+    },
+    {
+      "en": "I'd rather have a refund to my card if possible.",
+      "pt": "Prefiro o reembolso no cartão, se possível.",
+      "category": "shopping",
+      "context": "Pedindo reembolso direto"
+    },
+    {
+      "en": "I'd like to exchange it for a different size.",
+      "pt": "Queria trocar por um tamanho diferente.",
+      "category": "shopping",
+      "context": "Troca em vez de devolução"
+    },
+    {
+      "en": "This product is defective. It stopped working after one day.",
+      "pt": "Esse produto tá com defeito. Parou de funcionar depois de um dia.",
+      "category": "shopping",
+      "context": "Reclamando defeito"
+    },
+    {
+      "en": "Could I speak with a manager, please?",
+      "pt": "Posso falar com um gerente, por favor?",
+      "category": "shopping",
+      "context": "Escalando uma situação educadamente"
+    },
+    {
+      "en": "I think you charged me for the wrong item.",
+      "pt": "Acho que vocês me cobraram pelo item errado.",
+      "category": "shopping",
+      "context": "Apontando erro na conta"
+    },
+    {
+      "en": "I'm looking for some souvenirs to take back to Brazil.",
+      "pt": "Tô procurando algumas lembrancinhas pra levar pro Brasil.",
+      "category": "shopping",
+      "context": "Comprando presentes"
+    },
+    {
+      "en": "Do you have any New York fridge magnets?",
+      "pt": "Vocês têm ímãs de geladeira de Nova York?",
+      "category": "shopping",
+      "context": "Souvenir clássico"
+    },
+    {
+      "en": "Do you ship internationally to Brazil?",
+      "pt": "Vocês fazem envio internacional pro Brasil?",
+      "category": "shopping",
+      "context": "Verificando entrega ao exterior"
+    },
+    {
+      "en": "Could I get a sturdy box for the flight back?",
+      "pt": "Pode me dar uma caixa resistente pra viagem de volta?",
+      "category": "shopping",
+      "context": "Pedindo embalagem segura"
+    },
+    {
+      "en": "Will this fit in checked luggage?",
+      "pt": "Isso cabe na bagagem despachada?",
+      "category": "shopping",
+      "context": "Pensando no transporte"
+    },
+    {
+      "en": "Are there any Black Friday deals on this?",
+      "pt": "Tem alguma promoção de Black Friday nisso?",
+      "category": "shopping",
+      "context": "Aproveitando descontos sazonais"
+    },
+    {
+      "en": "When does the Cyber Monday sale start?",
+      "pt": "Quando começa a promoção de Cyber Monday?",
+      "category": "shopping",
+      "context": "Liquidação online famosa"
+    },
+    {
+      "en": "Is the doorbuster price still available?",
+      "pt": "O preço promocional de abertura ainda tá disponível?",
+      "category": "shopping",
+      "context": "Doorbusters são ofertas-relâmpago de Black Friday"
+    },
+    {
+      "en": "How much is the additional discount at checkout?",
+      "pt": "Quanto de desconto adicional rola no caixa?",
+      "category": "shopping",
+      "context": "Outlets costumam dar desconto extra"
+    },
+    {
+      "en": "Do you have a coupon book for the outlet?",
+      "pt": "Vocês têm uma cartela de cupons do outlet?",
+      "category": "shopping",
+      "context": "Outlets dão livreto de cupons pra turistas"
+    },
+    {
+      "en": "Where can I pick up the tourist coupon book?",
+      "pt": "Onde posso pegar a cartela de cupons pra turista?",
+      "category": "shopping",
+      "context": "Geralmente no centro de informações do outlet"
+    },
+    {
+      "en": "Is there a passport-required discount?",
+      "pt": "Tem desconto que exige passaporte?",
+      "category": "shopping",
+      "context": "Outlets dão desconto extra pra turistas com passaporte"
+    },
+    {
+      "en": "I ordered this on Amazon. Can I return it in store?",
+      "pt": "Pedi isso na Amazon. Posso devolver na loja?",
+      "category": "shopping",
+      "context": "Devolução de Amazon na Whole Foods ou Kohl's"
+    },
+    {
+      "en": "How can I track my Amazon order?",
+      "pt": "Como faço pra rastrear meu pedido da Amazon?",
+      "category": "shopping",
+      "context": "Acompanhar entrega"
+    },
+    {
+      "en": "When is the package supposed to arrive?",
+      "pt": "Quando o pacote deve chegar?",
+      "category": "shopping",
+      "context": "Prazo de entrega"
+    },
+    {
+      "en": "Could it be delivered to my hotel?",
+      "pt": "Pode ser entregue no meu hotel?",
+      "category": "shopping",
+      "context": "Recebendo pedido como turista"
+    },
+    {
+      "en": "Is there a way to get same-day delivery?",
+      "pt": "Tem como pegar entrega no mesmo dia?",
+      "category": "shopping",
+      "context": "Amazon Prime Same-Day"
+    },
+    {
+      "en": "Thanks for all your help, I really appreciate it.",
+      "pt": "Valeu pela ajuda, agradeço de verdade.",
+      "category": "shopping",
+      "context": "Encerrando o atendimento educadamente"
+    }
+  ]
+}

@@ -1,142 +1,359 @@
 {
   "duplicates_to_remove": [
     {
-      "id": 76,
-      "en": "I'm gonna take off.",
-      "duplicate_of": 19,
-      "reason": "variação trivial de 'I'm gonna head out' — 'take off' e 'head out' são sinônimos diretos para sair"
+      "id": 546,
+      "duplicate_of": 16,
+      "reason": "variação trivial — 'Could you say that again?' é igual a 'Could you repeat that, please?'"
     },
     {
-      "id": 51,
-      "en": "Right back at ya!",
-      "duplicate_of": 50,
-      "reason": "variação trivial de 'Same to you!' — mesma resposta de retribuição"
+      "id": 623,
+      "duplicate_of": 16,
+      "reason": "variação trivial — 'Sorry, could you say that again?' é igual a 'Could you repeat that, please?'"
     },
     {
-      "id": 53,
-      "en": "Have a great day!",
-      "duplicate_of": 52,
-      "reason": "variação trivial de 'Have a good one!' — mesma despedida educada genérica"
+      "id": 841,
+      "duplicate_of": 16,
+      "reason": "variação trivial — 'Could you repeat that?' é igual a 'Could you repeat that, please?'"
     },
     {
-      "id": 56,
-      "en": "Stop by whenever!",
-      "duplicate_of": 55,
-      "reason": "variação trivial de 'Drop by anytime!' — mesmo convite para visitar a qualquer hora"
-    },
-    {
-      "id": 67,
-      "en": "Got a minute?",
-      "duplicate_of": 65,
-      "reason": "variação trivial de 'Hey, you got a sec?' — mesmo pedido de tempo rápido"
-    },
-    {
-      "id": 124,
-      "en": "Gimme a sec, I'm coming.",
-      "duplicate_of": 59,
-      "reason": "variação trivial de 'Gimme a sec' — apenas adiciona 'I'm coming' a uma expressão já presente"
-    },
-    {
-      "id": 169,
-      "en": "Just shoot me a text.",
-      "duplicate_of": 80,
-      "reason": "variação trivial de 'Shoot me a text' — apenas adiciona 'just'"
-    },
-    {
-      "id": 372,
-      "en": "I'll have the same, please.",
-      "duplicate_of": 353,
-      "reason": "variação trivial de 'I'll have what she's having' — mesmo pedido de repetir a escolha de outra pessoa"
-    },
-    {
-      "id": 390,
-      "en": "I'll take a doggy bag.",
-      "duplicate_of": 389,
-      "reason": "variação trivial de 'Can I get this boxed up?' — mesma ação de levar restos pra casa"
-    },
-    {
-      "id": 569,
-      "en": "Where are the dressing rooms?",
-      "duplicate_of": 505,
-      "reason": "variação trivial de 'Where's the fitting room?' — 'fitting room' e 'dressing room' são sinônimos diretos"
-    },
-    {
-      "id": 606,
-      "en": "I'm pumped about this.",
-      "duplicate_of": 601,
-      "reason": "variação trivial de 'I'm so stoked for the trip' — 'pumped' e 'stoked' são sinônimos diretos para animação"
-    },
-    {
-      "id": 624,
-      "en": "I'm psyched about the show.",
-      "duplicate_of": 623,
-      "reason": "variação trivial de 'I'm hyped, can't wait!' — 'hyped' e 'psyched' são sinônimos diretos"
-    },
-    {
-      "id": 652,
-      "en": "I'm vibing with this song.",
-      "duplicate_of": 174,
-      "reason": "variação trivial de 'I'm vibin' with this song' — apenas diferença de spelling/contração"
-    },
-    {
-      "id": 666,
-      "en": "I'm losing my mind.",
-      "duplicate_of": 626,
-      "reason": "variação trivial de 'I'm gonna lose it' — 'losing my mind' e 'lose it' são sinônimos diretos"
-    },
-    {
-      "id": 697,
-      "en": "I'm dying, that's so funny!",
-      "duplicate_of": 144,
-      "reason": "variação trivial de 'I'm dead, that's hilarious' — 'dying'/'dead' e 'funny'/'hilarious' são sinônimos diretos"
-    },
-    {
-      "id": 718,
-      "en": "Want me to help you out?",
-      "duplicate_of": 717,
-      "reason": "variação trivial de 'Need a hand?' — mesma oferta de ajuda casual"
+      "id": 547,
+      "duplicate_of": 17,
+      "reason": "variação trivial — 'Could you speak a bit slower' é igual a 'Could you speak a little slower'"
     },
     {
       "id": 719,
-      "en": "Let me give you a hand with that.",
-      "duplicate_of": 717,
-      "reason": "variação trivial de 'Need a hand?' — mesma oferta de ajuda usando 'a hand'"
+      "duplicate_of": 17,
+      "reason": "variação trivial — 'Could you speak more slowly' é igual a 'Could you speak a little slower'"
     },
     {
-      "id": 759,
-      "en": "Sorry, could you repeat that?",
-      "duplicate_of": 249,
-      "reason": "variação trivial de 'Sorry, can you repeat that?' — apenas troca 'can' por 'could'"
+      "id": 649,
+      "duplicate_of": 17,
+      "reason": "variação trivial — 'Could you repeat that more slowly' já coberto por 17 e 16"
     },
     {
-      "id": 786,
-      "en": "Is there an ATM around here?",
-      "duplicate_of": 493,
-      "reason": "variação trivial de 'Where's the nearest ATM?' — mesma pergunta sobre localizar caixa eletrônico"
+      "id": 549,
+      "duplicate_of": 15,
+      "reason": "variação trivial — 'My English isn't great, sorry' é igual a 'I don't speak English very well, sorry'"
+    },
+    {
+      "id": 718,
+      "duplicate_of": 15,
+      "reason": "variação trivial — 'I don't speak English very well' é igual a 'I don't speak English very well, sorry'"
+    },
+    {
+      "id": 604,
+      "duplicate_of": 15,
+      "reason": "variação trivial — 'my English isn't great. Could you speak slowly' combina frases já cobertas"
+    },
+    {
+      "id": 650,
+      "duplicate_of": 551,
+      "reason": "variação trivial — 'Sorry, I didn't catch that' é igual a 'I didn't catch that'"
+    },
+    {
+      "id": 605,
+      "duplicate_of": 85,
+      "reason": "variação trivial — 'Where's the closest restroom?' duplica 'Where's the bathroom?'"
+    },
+    {
+      "id": 796,
+      "duplicate_of": 85,
+      "reason": "variação trivial — 'Where's the restroom?' é igual a 'Where's the bathroom?'"
+    },
+    {
+      "id": 797,
+      "duplicate_of": 606,
+      "reason": "variação trivial — 'Is there a public restroom around here?' é igual a 'Excuse me, is there a public restroom around here?'"
+    },
+    {
+      "id": 800,
+      "duplicate_of": 91,
+      "reason": "variação trivial — 'Where's the closest ATM?' é igual a 'Where's the nearest ATM?'"
+    },
+    {
+      "id": 607,
+      "duplicate_of": 91,
+      "reason": "variação trivial — 'Where can I find an ATM?' é igual a 'Where's the nearest ATM?'"
+    },
+    {
+      "id": 769,
+      "duplicate_of": 91,
+      "reason": "variação trivial — 'Is there an ATM nearby?' é igual a 'Where's the nearest ATM?'"
+    },
+    {
+      "id": 754,
+      "duplicate_of": 608,
+      "reason": "variação trivial — 'Where's the nearest pharmacy?' é igual a 'Is there a pharmacy nearby?'"
+    },
+    {
+      "id": 609,
+      "duplicate_of": 608,
+      "reason": "variação trivial — 'Could you point me to the nearest drugstore?' é igual a 'Is there a pharmacy nearby?'"
+    },
+    {
+      "id": 724,
+      "duplicate_of": 612,
+      "reason": "variação trivial — 'Where's the nearest hospital?' é igual a 'How do I get to the nearest hospital?'"
+    },
+    {
+      "id": 683,
+      "duplicate_of": 320,
+      "reason": "duplicata quase exata — 'Where can I buy a metro card?' é igual a 'Where can I buy a MetroCard?'"
+    },
+    {
+      "id": 660,
+      "duplicate_of": 324,
+      "reason": "variação trivial — 'Where do I transfer trains?' é igual a 'Where do I transfer to the blue line?'"
+    },
+    {
+      "id": 654,
+      "duplicate_of": 332,
+      "reason": "variação trivial — 'Is there a bus stop nearby?' é igual a 'Where's the nearest bus stop?'"
+    },
+    {
+      "id": 655,
+      "duplicate_of": 95,
+      "reason": "variação trivial — 'Where can I catch a taxi?' é igual a 'Where can I get a taxi or Uber?'"
+    },
+    {
+      "id": 867,
+      "duplicate_of": 463,
+      "reason": "variação trivial — 'Could I have a bag, please?' é igual a 'Could I get a bag, please?'"
+    },
+    {
+      "id": 870,
+      "duplicate_of": 318,
+      "reason": "variação trivial — 'Could I have a receipt, please?' é igual a 'Could I get a receipt, please?'"
+    },
+    {
+      "id": 639,
+      "duplicate_of": 574,
+      "reason": "variação trivial — 'Could you take a picture of us, please?' é igual a 'Could you take a picture of us?'"
+    },
+    {
+      "id": 575,
+      "duplicate_of": 574,
+      "reason": "variação trivial — 'Would you mind taking a photo?' é igual a 'Could you take a picture of us?'"
+    },
+    {
+      "id": 645,
+      "duplicate_of": 100,
+      "reason": "variação trivial — 'Thank you so much for your help' é igual a 'Thank you for your help'"
+    },
+    {
+      "id": 877,
+      "duplicate_of": 497,
+      "reason": "variação trivial — 'Thanks for your help, I really appreciate it' é igual a 'Thanks for all your help, I really appreciate it'"
+    },
+    {
+      "id": 599,
+      "duplicate_of": 620,
+      "reason": "variação trivial — 'Excuse me, I think I'm lost' é igual a 'I don't know where I am'"
+    },
+    {
+      "id": 648,
+      "duplicate_of": 620,
+      "reason": "variação trivial — 'Sorry, I'm a tourist and I'm a bit lost' já coberto por 620"
+    },
+    {
+      "id": 149,
+      "duplicate_of": 148,
+      "reason": "variação trivial — 'I can't connect to the Wi-Fi' é igual a 'The Wi-Fi keeps disconnecting'"
+    },
+    {
+      "id": 794,
+      "duplicate_of": 793,
+      "reason": "variação trivial — 'I can't connect to the network' é igual a 'The Wi-Fi isn't working'"
     },
     {
       "id": 795,
-      "en": "I'm here if you need a hand.",
-      "duplicate_of": 794,
-      "reason": "variação trivial de 'Just let me know if you need anything' — mesma oferta passiva de ajuda"
+      "duplicate_of": 89,
+      "reason": "variação trivial — 'Is the Wi-Fi free or do I need to pay?' é igual a 'Is the airport Wi-Fi free?'"
     },
     {
-      "id": 799,
-      "en": "Shoot me a text when you get there.",
-      "duplicate_of": 80,
-      "reason": "variação trivial de 'Shoot me a text' — apenas adiciona 'when you get there'"
+      "id": 135,
+      "duplicate_of": 89,
+      "reason": "variação trivial — 'Is the Wi-Fi free?' é igual a 'Is the airport Wi-Fi free?'"
     },
     {
-      "id": 872,
-      "en": "I'll CC you on it.",
-      "duplicate_of": 235,
-      "reason": "variação trivial de 'I'll cc you on the email' — mesma frase com pequena diferença de pronome"
+      "id": 775,
+      "duplicate_of": 89,
+      "reason": "variação trivial — 'Is there free Wi-Fi here?' é igual a 'Is the airport Wi-Fi free?'"
     },
     {
-      "id": 349,
-      "en": "I'm famished — feed me!",
-      "duplicate_of": 301,
-      "reason": "variação trivial de 'I'm starving — let's grab a bite' — 'famished' e 'starving' são sinônimos diretos"
+      "id": 630,
+      "duplicate_of": 89,
+      "reason": "variação trivial — 'Do you know if there's free Wi-Fi around here?' é igual a 'Is the airport Wi-Fi free?'"
+    },
+    {
+      "id": 807,
+      "duplicate_of": 90,
+      "reason": "variação trivial — 'Could I charge my phone here?' é igual a 'Where can I charge my phone?'"
+    },
+    {
+      "id": 540,
+      "duplicate_of": 539,
+      "reason": "variação trivial — 'Where are you headed?' é igual a 'Where are you flying from?' (small talk em viagem)"
+    },
+    {
+      "id": 907,
+      "duplicate_of": 836,
+      "reason": "variação trivial — 'What time does the museum close?' é igual a 'What time do you close?'"
+    },
+    {
+      "id": 634,
+      "duplicate_of": 836,
+      "reason": "variação trivial — 'What time does it close?' é igual a 'What time do you close?'"
+    },
+    {
+      "id": 622,
+      "duplicate_of": 875,
+      "reason": "variação trivial — 'Am I going the right direction?' é igual a 'Am I going the right way?'"
+    },
+    {
+      "id": 621,
+      "duplicate_of": 875,
+      "reason": "variação trivial — 'Is this the right way to the museum?' é igual a 'Am I going the right way?'"
+    },
+    {
+      "id": 322,
+      "duplicate_of": 658,
+      "reason": "variação trivial — 'Which line goes to Central Park?' é igual a 'Which subway line should I take?'"
+    },
+    {
+      "id": 659,
+      "duplicate_of": 323,
+      "reason": "variação trivial — 'How many stops is it from here?' é igual a 'How many stops until Wall Street?'"
+    },
+    {
+      "id": 911,
+      "duplicate_of": 641,
+      "reason": "variação trivial — 'Is there an audio guide available?' é igual a 'Do you have an audio guide in Portuguese?'"
+    },
+    {
+      "id": 912,
+      "duplicate_of": 641,
+      "reason": "variação trivial — 'Do you have the audio guide in Portuguese?' é exatamente igual a 'Do you have an audio guide in Portuguese?'"
+    },
+    {
+      "id": 909,
+      "duplicate_of": 640,
+      "reason": "variação trivial — 'Could I take pictures inside?' é igual a 'Is photography allowed inside?'"
+    },
+    {
+      "id": 935,
+      "duplicate_of": 295,
+      "reason": "variação trivial — 'Is there happy hour?' é igual a 'Is happy hour still going?'"
+    },
+    {
+      "id": 880,
+      "duplicate_of": 636,
+      "reason": "variação trivial — 'Is there a discount for students?' é igual a 'Do you offer a student discount?'"
+    },
+    {
+      "id": 893,
+      "duplicate_of": 638,
+      "reason": "variação trivial — 'How long is the wait?' é igual a 'Is there a long line right now?'"
+    },
+    {
+      "id": 595,
+      "duplicate_of": 564,
+      "reason": "variação trivial — 'It was great talking to you' é igual a 'Nice meeting you' (despedida pós-conversa)"
+    },
+    {
+      "id": 832,
+      "duplicate_of": 95,
+      "reason": "variação trivial — 'Could you call me a taxi?' duplica intenção de 'Where can I get a taxi or Uber?'"
+    },
+    {
+      "id": 692,
+      "duplicate_of": 598,
+      "reason": "variação trivial — 'Sorry, I'm just visiting. Could you help me out?' é igual a 'Sorry to bother you, could you help me with directions?'"
+    },
+    {
+      "id": 593,
+      "duplicate_of": 592,
+      "reason": "variação trivial — 'Do you have a minute?' é igual a 'Sorry to bother you, but could I ask a quick question?'"
+    },
+    {
+      "id": 553,
+      "duplicate_of": 100,
+      "reason": "variação trivial — 'Thank you so much' é igual a 'Thank you for your help' como agradecimento"
+    },
+    {
+      "id": 565,
+      "duplicate_of": 560,
+      "reason": "variação trivial — 'Have a great day!' é igual a 'Have a good one!'"
+    },
+    {
+      "id": 824,
+      "duplicate_of": 822,
+      "reason": "variação trivial — 'Just press here' duplica contexto de tirar foto já coberto"
+    },
+    {
+      "id": 826,
+      "duplicate_of": 576,
+      "reason": "variação trivial — 'Thanks so much, that's perfect!' é igual a 'Thanks, that's perfect.'"
+    },
+    {
+      "id": 829,
+      "duplicate_of": 532,
+      "reason": "variação trivial — 'What should I see in this neighborhood?' é igual a 'What's a must-see around here?'"
+    },
+    {
+      "id": 831,
+      "duplicate_of": 532,
+      "reason": "variação trivial — 'What's the must-see spot here?' é igual a 'What's a must-see around here?'"
+    },
+    {
+      "id": 533,
+      "duplicate_of": 172,
+      "reason": "variação trivial — 'Any good restaurants nearby?' é igual a 'Could you recommend a good restaurant nearby?'"
+    },
+    {
+      "id": 173,
+      "duplicate_of": 172,
+      "reason": "variação trivial — 'Is there a good place to grab dinner around here?' é igual a 'Could you recommend a good restaurant nearby?'"
+    },
+    {
+      "id": 591,
+      "duplicate_of": 532,
+      "reason": "variação trivial — 'Is there anything I shouldn't miss?' é igual a 'What's a must-see around here?'"
+    },
+    {
+      "id": 964,
+      "duplicate_of": 532,
+      "reason": "variação trivial — 'What should we not miss?' é igual a 'What's a must-see around here?'"
+    },
+    {
+      "id": 590,
+      "duplicate_of": 532,
+      "reason": "variação trivial — 'Where should I visit while I'm here?' é igual a 'What's a must-see around here?'"
+    },
+    {
+      "id": 644,
+      "duplicate_of": 532,
+      "reason": "variação trivial — 'What's worth visiting around here?' é igual a 'What's a must-see around here?'"
+    },
+    {
+      "id": 643,
+      "duplicate_of": 828,
+      "reason": "variação trivial — 'Do you have any tips for tourists?' é igual a 'Any tips for tourists?'"
+    },
+    {
+      "id": 615,
+      "duplicate_of": 600,
+      "reason": "variação trivial — 'How do I get to the Statue of Liberty?' duplica padrão de 'Could you tell me how to get to Times Square?'"
+    },
+    {
+      "id": 632,
+      "duplicate_of": 631,
+      "reason": "variação trivial — 'Excuse me, do you know where this place is?' é igual a 'How do I get to this address?'"
+    },
+    {
+      "id": 723,
+      "duplicate_of": 612,
+      "reason": "variação trivial — 'I need to see a doctor' duplica busca por hospital de 'How do I get to the nearest hospital?'"
     }
   ]
 }

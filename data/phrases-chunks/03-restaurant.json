@@ -1,0 +1,604 @@
+{
+  "phrases": [
+    {
+      "en": "Hi, table for two, please.",
+      "pt": "Oi, mesa para dois, por favor.",
+      "category": "restaurant",
+      "context": "Chegando ao restaurante — forma padrão de pedir mesa"
+    },
+    {
+      "en": "Do you have a reservation?",
+      "pt": "Vocês têm reserva?",
+      "category": "restaurant",
+      "context": "Pergunta comum do anfitrião (host) na entrada"
+    },
+    {
+      "en": "Yes, it's under Silva, for 7 PM.",
+      "pt": "Sim, está no nome Silva, para 19h.",
+      "category": "restaurant",
+      "context": "Confirmando reserva — 'under [name]' é padrão"
+    },
+    {
+      "en": "We don't have a reservation. How long is the wait?",
+      "pt": "Não temos reserva. Quanto tempo de espera?",
+      "category": "restaurant",
+      "context": "Sem reserva — perguntando o tempo de espera"
+    },
+    {
+      "en": "It'll be about 20 minutes.",
+      "pt": "Vai ser uns 20 minutos.",
+      "category": "restaurant",
+      "context": "Resposta comum do host sobre espera"
+    },
+    {
+      "en": "Can I get your name and phone number for the waitlist?",
+      "pt": "Posso pegar seu nome e telefone para a lista de espera?",
+      "category": "restaurant",
+      "context": "Host coletando dados para chamar quando a mesa abrir"
+    },
+    {
+      "en": "Indoor or outdoor seating?",
+      "pt": "Dentro ou área externa?",
+      "category": "restaurant",
+      "context": "Escolha comum nos EUA — patio/sidewalk seating é popular"
+    },
+    {
+      "en": "Outdoor, please. It's a nice evening.",
+      "pt": "Externa, por favor. A noite está agradável.",
+      "category": "restaurant",
+      "context": "Pedindo mesa na área externa"
+    },
+    {
+      "en": "Could we get a booth instead of a table?",
+      "pt": "Podemos pegar uma cabine em vez de uma mesa?",
+      "category": "restaurant",
+      "context": "Booth = aquela mesa com sofá típica de restaurante americano"
+    },
+    {
+      "en": "Right this way, please.",
+      "pt": "Por aqui, por favor.",
+      "category": "restaurant",
+      "context": "Host levando você até a mesa"
+    },
+    {
+      "en": "Your server will be right with you.",
+      "pt": "Seu garçom já vem atender vocês.",
+      "category": "restaurant",
+      "context": "Frase clássica do host após sentar — 'server' é mais usado que 'waiter'"
+    },
+    {
+      "en": "Could we see the menu, please?",
+      "pt": "Podemos ver o cardápio, por favor?",
+      "category": "restaurant",
+      "context": "Pedindo o menu"
+    },
+    {
+      "en": "Do you have a menu in English?",
+      "pt": "Vocês têm cardápio em inglês?",
+      "category": "restaurant",
+      "context": "Útil em áreas com forte presença latina"
+    },
+    {
+      "en": "What do you recommend?",
+      "pt": "O que você recomenda?",
+      "category": "restaurant",
+      "context": "Pedindo recomendação ao garçom"
+    },
+    {
+      "en": "What's the special today?",
+      "pt": "Qual é o prato do dia hoje?",
+      "category": "restaurant",
+      "context": "'Special' = prato do dia / promoção do dia"
+    },
+    {
+      "en": "What's popular here?",
+      "pt": "O que é mais pedido aqui?",
+      "category": "restaurant",
+      "context": "Perguntando os carros-chefe da casa"
+    },
+    {
+      "en": "Could you give us a few more minutes?",
+      "pt": "Pode nos dar mais alguns minutinhos?",
+      "category": "restaurant",
+      "context": "Quando o garçom volta cedo demais"
+    },
+    {
+      "en": "I think we're ready to order.",
+      "pt": "Acho que estamos prontos para pedir.",
+      "category": "restaurant",
+      "context": "Sinalizando que querem fazer o pedido"
+    },
+    {
+      "en": "What comes with that?",
+      "pt": "O que vem acompanhando?",
+      "category": "restaurant",
+      "context": "Perguntando os acompanhamentos do prato"
+    },
+    {
+      "en": "Does this dish have nuts?",
+      "pt": "Esse prato tem amendoim/castanhas?",
+      "category": "restaurant",
+      "context": "Perguntando sobre alergias — 'nuts' cobre castanhas em geral"
+    },
+    {
+      "en": "I'm allergic to peanuts.",
+      "pt": "Sou alérgico a amendoim.",
+      "category": "restaurant",
+      "context": "Avisando alergia — peanut é especificamente amendoim"
+    },
+    {
+      "en": "I'm lactose intolerant. Is there dairy in this?",
+      "pt": "Sou intolerante a lactose. Tem laticínio nisso?",
+      "category": "restaurant",
+      "context": "Dairy = qualquer laticínio (leite, queijo, manteiga)"
+    },
+    {
+      "en": "Do you have any gluten-free options?",
+      "pt": "Vocês têm opções sem glúten?",
+      "category": "restaurant",
+      "context": "Comum nos EUA — quase todo restaurante tem opções"
+    },
+    {
+      "en": "I'm vegetarian. What do you suggest?",
+      "pt": "Sou vegetariano. O que você sugere?",
+      "category": "restaurant",
+      "context": "Pedindo sugestão vegetariana"
+    },
+    {
+      "en": "I'll have the cheeseburger, please.",
+      "pt": "Vou querer o cheeseburger, por favor.",
+      "category": "restaurant",
+      "context": "Forma padrão de fazer pedido — 'I'll have'"
+    },
+    {
+      "en": "I'd like the Caesar salad to start.",
+      "pt": "Gostaria da salada Caesar para começar.",
+      "category": "restaurant",
+      "context": "'I'd like' (= I would like) é educado"
+    },
+    {
+      "en": "Could you make it without onions?",
+      "pt": "Pode fazer sem cebola?",
+      "category": "restaurant",
+      "context": "Pedindo modificação no prato"
+    },
+    {
+      "en": "Can I get the dressing on the side?",
+      "pt": "Pode trazer o molho à parte?",
+      "category": "restaurant",
+      "context": "'On the side' = à parte — muito comum nos EUA"
+    },
+    {
+      "en": "No pickles, please.",
+      "pt": "Sem picles, por favor.",
+      "category": "restaurant",
+      "context": "Modificação clássica em hambúrgueres americanos"
+    },
+    {
+      "en": "Extra cheese, please.",
+      "pt": "Queijo extra, por favor.",
+      "category": "restaurant",
+      "context": "Pedindo adicional"
+    },
+    {
+      "en": "Is that for here or to go?",
+      "pt": "É para comer aqui ou para viagem?",
+      "category": "restaurant",
+      "context": "Pergunta clássica em fast food e cafés"
+    },
+    {
+      "en": "For here, please.",
+      "pt": "Para comer aqui, por favor.",
+      "category": "restaurant",
+      "context": "Resposta — vai consumir no local"
+    },
+    {
+      "en": "To go, please.",
+      "pt": "Para viagem, por favor.",
+      "category": "restaurant",
+      "context": "Resposta — vai levar — também 'takeout'"
+    },
+    {
+      "en": "Could I get this to go?",
+      "pt": "Pode embalar para viagem?",
+      "category": "restaurant",
+      "context": "Pedindo para embalar o que sobrou"
+    },
+    {
+      "en": "Could I get a box for this?",
+      "pt": "Pode trazer uma marmita para isso?",
+      "category": "restaurant",
+      "context": "Pedindo embalagem para levar a sobra — comum nos EUA"
+    },
+    {
+      "en": "How would you like that cooked?",
+      "pt": "Como você gostaria do ponto da carne?",
+      "category": "restaurant",
+      "context": "Garçom pergunta sempre que você pede bife"
+    },
+    {
+      "en": "Medium rare, please.",
+      "pt": "Mal passado, por favor.",
+      "category": "restaurant",
+      "context": "Ponto da carne — vermelho por dentro, quente"
+    },
+    {
+      "en": "Medium, please.",
+      "pt": "Ao ponto, por favor.",
+      "category": "restaurant",
+      "context": "Ponto da carne — rosado no centro"
+    },
+    {
+      "en": "Well-done, please.",
+      "pt": "Bem passado, por favor.",
+      "category": "restaurant",
+      "context": "Ponto da carne — totalmente cozido"
+    },
+    {
+      "en": "What do you have on tap?",
+      "pt": "Quais chopes vocês têm?",
+      "category": "restaurant",
+      "context": "'On tap' = chope na torneira (não em garrafa)"
+    },
+    {
+      "en": "I'll have a draft beer.",
+      "pt": "Vou querer um chope.",
+      "category": "restaurant",
+      "context": "Draft beer = chope"
+    },
+    {
+      "en": "Could I see the wine list?",
+      "pt": "Pode me trazer a carta de vinhos?",
+      "category": "restaurant",
+      "context": "Pedindo carta de vinhos"
+    },
+    {
+      "en": "A glass of red wine, please.",
+      "pt": "Uma taça de vinho tinto, por favor.",
+      "category": "restaurant",
+      "context": "Pedindo taça (não garrafa)"
+    },
+    {
+      "en": "Still or sparkling water?",
+      "pt": "Água sem gás ou com gás?",
+      "category": "restaurant",
+      "context": "Pergunta padrão — 'sparkling' = com gás"
+    },
+    {
+      "en": "Tap water is fine, thanks.",
+      "pt": "Água da torneira está ótimo, obrigado.",
+      "category": "restaurant",
+      "context": "Tap water nos EUA é potável e geralmente grátis"
+    },
+    {
+      "en": "Could I get a refill on my Coke?",
+      "pt": "Pode encher minha Coca de novo?",
+      "category": "restaurant",
+      "context": "Refis grátis são comuns nos EUA — 'free refills'"
+    },
+    {
+      "en": "Are refills free?",
+      "pt": "Os refis são grátis?",
+      "category": "restaurant",
+      "context": "Vale confirmar — varia por lugar"
+    },
+    {
+      "en": "Could we get some more bread, please?",
+      "pt": "Pode trazer mais pão, por favor?",
+      "category": "restaurant",
+      "context": "Pão na mesa antes da refeição é comum"
+    },
+    {
+      "en": "Could I get more napkins?",
+      "pt": "Pode trazer mais guardanapos?",
+      "category": "restaurant",
+      "context": "Pedido frequente em lugares casuais"
+    },
+    {
+      "en": "Excuse me, could I get some ketchup?",
+      "pt": "Com licença, pode trazer ketchup?",
+      "category": "restaurant",
+      "context": "Chamando garçom educadamente"
+    },
+    {
+      "en": "Excuse me, when you have a moment.",
+      "pt": "Com licença, quando puder.",
+      "category": "restaurant",
+      "context": "Forma educada de chamar o garçom"
+    },
+    {
+      "en": "How's everything tasting?",
+      "pt": "Está tudo bom aí?",
+      "category": "restaurant",
+      "context": "Garçom checa no meio da refeição — clássico nos EUA"
+    },
+    {
+      "en": "Everything's great, thanks.",
+      "pt": "Está tudo ótimo, obrigado.",
+      "category": "restaurant",
+      "context": "Resposta padrão"
+    },
+    {
+      "en": "Actually, this is cold. Could you heat it up?",
+      "pt": "Na verdade, isso está frio. Pode esquentar?",
+      "category": "restaurant",
+      "context": "Reclamação educada sobre comida fria"
+    },
+    {
+      "en": "I'm sorry, but this isn't what I ordered.",
+      "pt": "Desculpa, mas não foi isso que eu pedi.",
+      "category": "restaurant",
+      "context": "Pedido errado — começar com 'I'm sorry' suaviza"
+    },
+    {
+      "en": "I ordered the chicken, not the fish.",
+      "pt": "Eu pedi o frango, não o peixe.",
+      "category": "restaurant",
+      "context": "Esclarecendo o pedido correto"
+    },
+    {
+      "en": "Could you send this back? It's undercooked.",
+      "pt": "Pode devolver para a cozinha? Está mal cozido.",
+      "category": "restaurant",
+      "context": "Devolvendo prato — undercooked = pouco passado/cru"
+    },
+    {
+      "en": "I asked for medium, but this is well-done.",
+      "pt": "Pedi ao ponto, mas está bem passado.",
+      "category": "restaurant",
+      "context": "Reclamação sobre ponto da carne errado"
+    },
+    {
+      "en": "We've been waiting a while. Any update on our food?",
+      "pt": "Estamos esperando faz tempo. Alguma novidade da nossa comida?",
+      "category": "restaurant",
+      "context": "Reclamação educada sobre demora"
+    },
+    {
+      "en": "I'm so sorry about that. Let me get that fixed for you.",
+      "pt": "Desculpa por isso. Vou resolver pra você.",
+      "category": "restaurant",
+      "context": "Resposta típica do garçom"
+    },
+    {
+      "en": "Could I get the check, please?",
+      "pt": "Pode trazer a conta, por favor?",
+      "category": "restaurant",
+      "context": "Pedindo conta nos EUA — 'check' (não 'bill')"
+    },
+    {
+      "en": "Can we split the bill?",
+      "pt": "Podemos dividir a conta?",
+      "category": "restaurant",
+      "context": "'Split the bill' ou 'split the check'"
+    },
+    {
+      "en": "Could you split it evenly between three cards?",
+      "pt": "Pode dividir igualmente em três cartões?",
+      "category": "restaurant",
+      "context": "Dividindo igualmente entre cartões"
+    },
+    {
+      "en": "We'd like separate checks, please.",
+      "pt": "Queremos contas separadas, por favor.",
+      "category": "restaurant",
+      "context": "Cada um paga o seu — comum nos EUA"
+    },
+    {
+      "en": "Is the tip included?",
+      "pt": "A gorjeta está incluída?",
+      "category": "restaurant",
+      "context": "Geralmente NÃO está — só em grupos grandes"
+    },
+    {
+      "en": "Do you take cards?",
+      "pt": "Vocês aceitam cartão?",
+      "category": "restaurant",
+      "context": "Quase todo lugar aceita, mas vale perguntar"
+    },
+    {
+      "en": "Do you take Apple Pay?",
+      "pt": "Vocês aceitam Apple Pay?",
+      "category": "restaurant",
+      "context": "Pagamento por celular muito comum nos EUA"
+    },
+    {
+      "en": "I think there's a mistake on the bill.",
+      "pt": "Acho que tem um erro na conta.",
+      "category": "restaurant",
+      "context": "Contestando a conta educadamente"
+    },
+    {
+      "en": "We didn't order this item.",
+      "pt": "Não pedimos esse item.",
+      "category": "restaurant",
+      "context": "Apontando cobrança indevida"
+    },
+    {
+      "en": "Could you double-check this charge?",
+      "pt": "Pode conferir essa cobrança?",
+      "category": "restaurant",
+      "context": "Pedindo para verificar valor"
+    },
+    {
+      "en": "I'll leave the tip in cash.",
+      "pt": "Vou deixar a gorjeta em dinheiro.",
+      "category": "restaurant",
+      "context": "Comum — gorjeta em cash é apreciada pelo garçom"
+    },
+    {
+      "en": "How much should I tip?",
+      "pt": "Quanto eu devo dar de gorjeta?",
+      "category": "restaurant",
+      "context": "Padrão nos EUA: 18-20% do total"
+    },
+    {
+      "en": "Twenty percent comes out to twelve dollars.",
+      "pt": "Vinte por cento dá doze dólares.",
+      "category": "restaurant",
+      "context": "Calculando gorjeta — 20% é o padrão atual"
+    },
+    {
+      "en": "Keep the change.",
+      "pt": "Pode ficar com o troco.",
+      "category": "restaurant",
+      "context": "Quando paga em cash e o troco serve de gorjeta"
+    },
+    {
+      "en": "The food was amazing, thank you.",
+      "pt": "A comida estava incrível, obrigado.",
+      "category": "restaurant",
+      "context": "Elogiando ao sair"
+    },
+    {
+      "en": "Compliments to the chef!",
+      "pt": "Elogios ao chef!",
+      "category": "restaurant",
+      "context": "Frase clássica de elogio à cozinha"
+    },
+    {
+      "en": "We had a great time. We'll be back.",
+      "pt": "Adoramos. Vamos voltar.",
+      "category": "restaurant",
+      "context": "Despedida positiva"
+    },
+    {
+      "en": "Welcome to McDonald's. What can I get for you?",
+      "pt": "Bem-vindo ao McDonald's. O que vai ser?",
+      "category": "restaurant",
+      "context": "Atendente em fast food drive-thru"
+    },
+    {
+      "en": "I'll have a number three, please.",
+      "pt": "Vou querer o combo número três, por favor.",
+      "category": "restaurant",
+      "context": "Combos no fast food são numerados"
+    },
+    {
+      "en": "Make it a combo, please.",
+      "pt": "Faz o combo, por favor.",
+      "category": "restaurant",
+      "context": "Adicionando batata e bebida"
+    },
+    {
+      "en": "Can I upsize the fries?",
+      "pt": "Posso aumentar a batata?",
+      "category": "restaurant",
+      "context": "Aumentando o tamanho do acompanhamento"
+    },
+    {
+      "en": "No onions, no pickles, please.",
+      "pt": "Sem cebola, sem picles, por favor.",
+      "category": "restaurant",
+      "context": "Customização clássica em fast food"
+    },
+    {
+      "en": "Could I get extra ketchup packets?",
+      "pt": "Pode me dar uns sachês de ketchup extras?",
+      "category": "restaurant",
+      "context": "Sachês de molho são separados nos EUA"
+    },
+    {
+      "en": "Anything else?",
+      "pt": "Mais alguma coisa?",
+      "category": "restaurant",
+      "context": "Atendente perguntando se quer mais"
+    },
+    {
+      "en": "That'll be it, thanks.",
+      "pt": "É só isso, obrigado.",
+      "category": "restaurant",
+      "context": "Encerrando o pedido"
+    },
+    {
+      "en": "Please pull up to the second window.",
+      "pt": "Por favor, avance até a segunda janela.",
+      "category": "restaurant",
+      "context": "Drive-thru — 'pull up' = avançar com o carro"
+    },
+    {
+      "en": "I'll have a tall latte, please.",
+      "pt": "Vou querer um latte pequeno, por favor.",
+      "category": "restaurant",
+      "context": "Starbucks — 'tall' é o tamanho pequeno (não 'small')"
+    },
+    {
+      "en": "A grande iced coffee, please.",
+      "pt": "Um café gelado médio, por favor.",
+      "category": "restaurant",
+      "context": "'Grande' = médio no Starbucks; 'venti' = grande"
+    },
+    {
+      "en": "Could I get that with oat milk?",
+      "pt": "Pode ser com leite de aveia?",
+      "category": "restaurant",
+      "context": "Oat milk é muito popular nos EUA"
+    },
+    {
+      "en": "Make it a decaf, please.",
+      "pt": "Faz descafeinado, por favor.",
+      "category": "restaurant",
+      "context": "Decaf = descafeinado"
+    },
+    {
+      "en": "An extra shot of espresso, please.",
+      "pt": "Uma dose extra de espresso, por favor.",
+      "category": "restaurant",
+      "context": "Comum no Starbucks — 'shot' = dose"
+    },
+    {
+      "en": "Can I get a name for the order?",
+      "pt": "Pode me dar um nome para o pedido?",
+      "category": "restaurant",
+      "context": "Padrão em cafés — eles chamam pelo nome"
+    },
+    {
+      "en": "I'll have a beer, please.",
+      "pt": "Vou querer uma cerveja, por favor.",
+      "category": "restaurant",
+      "context": "Pedido simples no bar"
+    },
+    {
+      "en": "Could I see your ID?",
+      "pt": "Posso ver seu documento?",
+      "category": "restaurant",
+      "context": "Bar — pedem ID até pra quem aparenta 40+ nos EUA"
+    },
+    {
+      "en": "Here's my passport.",
+      "pt": "Aqui está meu passaporte.",
+      "category": "restaurant",
+      "context": "Brasileiros usam passaporte como ID nos EUA"
+    },
+    {
+      "en": "Is happy hour still going?",
+      "pt": "O happy hour ainda está rolando?",
+      "category": "restaurant",
+      "context": "Happy hour nos EUA tem horário fixo, geralmente 4-7 PM"
+    },
+    {
+      "en": "What are your happy hour specials?",
+      "pt": "Quais são as promoções do happy hour?",
+      "category": "restaurant",
+      "context": "Perguntando sobre os preços promocionais"
+    },
+    {
+      "en": "Could I open a tab?",
+      "pt": "Posso abrir uma comanda?",
+      "category": "restaurant",
+      "context": "'Tab' = comanda do bar — você deixa o cartão e paga no fim"
+    },
+    {
+      "en": "Could I close my tab?",
+      "pt": "Pode fechar minha comanda?",
+      "category": "restaurant",
+      "context": "Fechando a conta do bar"
+    },
+    {
+      "en": "Another round, please.",
+      "pt": "Mais uma rodada, por favor.",
+      "category": "restaurant",
+      "context": "Pedindo outra bebida no bar"
+    }
+  ]
+}

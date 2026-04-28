@@ -1,0 +1,604 @@
+{
+  "phrases": [
+    {
+      "en": "I'd like two adult tickets, please.",
+      "pt": "Queria dois ingressos de adulto, por favor.",
+      "category": "attractions",
+      "context": "Bilheteria padrão"
+    },
+    {
+      "en": "How much is a one-day pass?",
+      "pt": "Quanto custa o ingresso de um dia?",
+      "category": "attractions",
+      "context": "Perguntando preço do ingresso"
+    },
+    {
+      "en": "Is there a discount for students?",
+      "pt": "Tem desconto para estudantes?",
+      "category": "attractions",
+      "context": "Pedindo desconto estudante"
+    },
+    {
+      "en": "Do you offer senior discounts?",
+      "pt": "Vocês têm desconto para idosos?",
+      "category": "attractions",
+      "context": "Desconto para terceira idade"
+    },
+    {
+      "en": "Do you have group discounts?",
+      "pt": "Vocês têm desconto para grupo?",
+      "category": "attractions",
+      "context": "Comprando para um grupo"
+    },
+    {
+      "en": "Is the entrance free?",
+      "pt": "A entrada é gratuita?",
+      "category": "attractions",
+      "context": "Verificando se é grátis"
+    },
+    {
+      "en": "Are kids under five free?",
+      "pt": "Crianças menores de cinco anos não pagam?",
+      "category": "attractions",
+      "context": "Política para crianças"
+    },
+    {
+      "en": "Could I buy tickets online instead?",
+      "pt": "Posso comprar os ingressos online?",
+      "category": "attractions",
+      "context": "Alternativa de compra"
+    },
+    {
+      "en": "Do you have any tours today?",
+      "pt": "Vocês têm algum tour hoje?",
+      "category": "attractions",
+      "context": "Reservando tour no dia"
+    },
+    {
+      "en": "How long does the tour last?",
+      "pt": "Quanto tempo dura o tour?",
+      "category": "attractions",
+      "context": "Duração do passeio"
+    },
+    {
+      "en": "Is the tour in English?",
+      "pt": "O tour é em inglês?",
+      "category": "attractions",
+      "context": "Idioma do guia"
+    },
+    {
+      "en": "Do you have tours in Portuguese?",
+      "pt": "Vocês têm tour em português?",
+      "category": "attractions",
+      "context": "Procurando tour em PT"
+    },
+    {
+      "en": "Where do we meet for the tour?",
+      "pt": "Onde a gente se encontra para o tour?",
+      "category": "attractions",
+      "context": "Ponto de encontro"
+    },
+    {
+      "en": "What time does the tour start?",
+      "pt": "Que horas começa o tour?",
+      "category": "attractions",
+      "context": "Horário de início"
+    },
+    {
+      "en": "Is this the line for tickets?",
+      "pt": "Esta é a fila para comprar ingresso?",
+      "category": "attractions",
+      "context": "Confirmando a fila"
+    },
+    {
+      "en": "How long is the wait?",
+      "pt": "Quanto tempo de espera?",
+      "category": "attractions",
+      "context": "Tempo de fila"
+    },
+    {
+      "en": "Is there a fast pass option?",
+      "pt": "Tem opção de passe rápido?",
+      "category": "attractions",
+      "context": "Furar fila legalmente"
+    },
+    {
+      "en": "Is it worth getting the Lightning Lane?",
+      "pt": "Vale a pena pegar o Lightning Lane?",
+      "category": "attractions",
+      "context": "Disney - Genie+/Lightning Lane"
+    },
+    {
+      "en": "How does the Genie Plus work?",
+      "pt": "Como funciona o Genie Plus?",
+      "category": "attractions",
+      "context": "Disney - sistema de filas"
+    },
+    {
+      "en": "Could we skip the line somehow?",
+      "pt": "Tem como pular a fila de algum jeito?",
+      "category": "attractions",
+      "context": "Procurando atalho na fila"
+    },
+    {
+      "en": "Which park do you recommend for our first day?",
+      "pt": "Qual parque você recomenda para o primeiro dia?",
+      "category": "attractions",
+      "context": "Disney - planejamento"
+    },
+    {
+      "en": "Is Magic Kingdom good for small kids?",
+      "pt": "O Magic Kingdom é bom para crianças pequenas?",
+      "category": "attractions",
+      "context": "Disney - perfil do parque"
+    },
+    {
+      "en": "Are kids allowed on this ride?",
+      "pt": "Crianças podem ir nessa atração?",
+      "category": "attractions",
+      "context": "Disney/Universal - restrição"
+    },
+    {
+      "en": "How tall do you have to be for this ride?",
+      "pt": "Qual a altura mínima para essa atração?",
+      "category": "attractions",
+      "context": "Restrição de altura"
+    },
+    {
+      "en": "Is there a virtual queue for this ride?",
+      "pt": "Tem fila virtual para essa atração?",
+      "category": "attractions",
+      "context": "Disney - fila virtual"
+    },
+    {
+      "en": "What time do the fireworks start?",
+      "pt": "Que horas começam os fogos?",
+      "category": "attractions",
+      "context": "Disney - fireworks"
+    },
+    {
+      "en": "Where's the best spot to watch the parade?",
+      "pt": "Qual o melhor lugar para assistir a parada?",
+      "category": "attractions",
+      "context": "Disney - parada"
+    },
+    {
+      "en": "Could we take a picture with you?",
+      "pt": "A gente pode tirar uma foto com você?",
+      "category": "attractions",
+      "context": "Foto com personagem da Disney"
+    },
+    {
+      "en": "Is character dining worth it?",
+      "pt": "Vale a pena o jantar com personagens?",
+      "category": "attractions",
+      "context": "Disney - refeição temática"
+    },
+    {
+      "en": "What time does the museum close?",
+      "pt": "Que horas o museu fecha?",
+      "category": "attractions",
+      "context": "Horário de fechamento"
+    },
+    {
+      "en": "What time is the last entry?",
+      "pt": "Que horas é a última entrada?",
+      "category": "attractions",
+      "context": "Última admissão"
+    },
+    {
+      "en": "Could I take pictures inside?",
+      "pt": "Posso tirar fotos lá dentro?",
+      "category": "attractions",
+      "context": "Permissão de foto em museu"
+    },
+    {
+      "en": "Is flash photography allowed?",
+      "pt": "Pode usar flash nas fotos?",
+      "category": "attractions",
+      "context": "Regras de fotografia"
+    },
+    {
+      "en": "Is there an audio guide available?",
+      "pt": "Tem áudio guia disponível?",
+      "category": "attractions",
+      "context": "Audioguia em museu"
+    },
+    {
+      "en": "Do you have the audio guide in Portuguese?",
+      "pt": "Vocês têm o áudio guia em português?",
+      "category": "attractions",
+      "context": "Audioguia em PT"
+    },
+    {
+      "en": "Where does the museum tour begin?",
+      "pt": "Onde começa o tour do museu?",
+      "category": "attractions",
+      "context": "Início do percurso"
+    },
+    {
+      "en": "Is there a coat check?",
+      "pt": "Tem guarda-volumes?",
+      "category": "attractions",
+      "context": "Chapelaria"
+    },
+    {
+      "en": "What's the most famous painting here?",
+      "pt": "Qual o quadro mais famoso daqui?",
+      "category": "attractions",
+      "context": "Destaques do museu"
+    },
+    {
+      "en": "Where can I exchange my chips?",
+      "pt": "Onde posso trocar minhas fichas?",
+      "category": "attractions",
+      "context": "Cassino - cashier"
+    },
+    {
+      "en": "What's the minimum bet at this table?",
+      "pt": "Qual a aposta mínima nessa mesa?",
+      "category": "attractions",
+      "context": "Cassino - aposta mínima"
+    },
+    {
+      "en": "Where's the slot machine area?",
+      "pt": "Onde fica a área de caça-níqueis?",
+      "category": "attractions",
+      "context": "Cassino - slots"
+    },
+    {
+      "en": "Could I get a player's card, please?",
+      "pt": "Pode fazer um cartão de jogador para mim, por favor?",
+      "category": "attractions",
+      "context": "Cassino - cartão de fidelidade"
+    },
+    {
+      "en": "Are the drinks free for players?",
+      "pt": "As bebidas são de graça para quem está jogando?",
+      "category": "attractions",
+      "context": "Cassino em Vegas"
+    },
+    {
+      "en": "Could you teach me how to play blackjack?",
+      "pt": "Pode me ensinar a jogar blackjack?",
+      "category": "attractions",
+      "context": "Cassino - aprender jogo"
+    },
+    {
+      "en": "Where are our seats?",
+      "pt": "Onde são nossos lugares?",
+      "category": "attractions",
+      "context": "Show ou jogo - localizando assento"
+    },
+    {
+      "en": "Is there an intermission?",
+      "pt": "Tem intervalo?",
+      "category": "attractions",
+      "context": "Broadway/teatro"
+    },
+    {
+      "en": "How long is the show?",
+      "pt": "Quanto tempo dura o show?",
+      "category": "attractions",
+      "context": "Duração do espetáculo"
+    },
+    {
+      "en": "Could I leave and come back during the show?",
+      "pt": "Posso sair e voltar durante o show?",
+      "category": "attractions",
+      "context": "Reentrada"
+    },
+    {
+      "en": "What time do the doors open?",
+      "pt": "Que horas abrem os portões?",
+      "category": "attractions",
+      "context": "Abertura de show/concerto"
+    },
+    {
+      "en": "Is there a dress code?",
+      "pt": "Tem código de vestimenta?",
+      "category": "attractions",
+      "context": "Teatro/show fino"
+    },
+    {
+      "en": "Are these seats good for the view?",
+      "pt": "Esses lugares têm boa visão?",
+      "category": "attractions",
+      "context": "Visibilidade do assento"
+    },
+    {
+      "en": "Is there a cover charge?",
+      "pt": "Tem couvert?",
+      "category": "attractions",
+      "context": "Bar/clube - taxa de entrada"
+    },
+    {
+      "en": "Do I need an ID to get in?",
+      "pt": "Preciso de documento para entrar?",
+      "category": "attractions",
+      "context": "Bar/clube - identificação"
+    },
+    {
+      "en": "We're on the guest list under Silva.",
+      "pt": "A gente está na lista de convidados no nome Silva.",
+      "category": "attractions",
+      "context": "Lista VIP"
+    },
+    {
+      "en": "Could we get a table for four?",
+      "pt": "Tem mesa para quatro?",
+      "category": "attractions",
+      "context": "Bar/clube - mesa"
+    },
+    {
+      "en": "Is there a minimum spend at the table?",
+      "pt": "Tem consumo mínimo na mesa?",
+      "category": "attractions",
+      "context": "Mesa em clube"
+    },
+    {
+      "en": "What time does the DJ start?",
+      "pt": "Que horas o DJ começa?",
+      "category": "attractions",
+      "context": "Clube - horário"
+    },
+    {
+      "en": "Is there happy hour?",
+      "pt": "Tem happy hour?",
+      "category": "attractions",
+      "context": "Bar - promoção"
+    },
+    {
+      "en": "Is the beach free to use?",
+      "pt": "A praia é de uso gratuito?",
+      "category": "attractions",
+      "context": "Praia em Miami"
+    },
+    {
+      "en": "Are there lifeguards on duty?",
+      "pt": "Tem salva-vidas de plantão?",
+      "category": "attractions",
+      "context": "Segurança na praia"
+    },
+    {
+      "en": "Is it safe to swim here?",
+      "pt": "É seguro nadar aqui?",
+      "category": "attractions",
+      "context": "Condição do mar"
+    },
+    {
+      "en": "Are there sharks in this area?",
+      "pt": "Tem tubarão nessa área?",
+      "category": "attractions",
+      "context": "Segurança no mar"
+    },
+    {
+      "en": "Where can I rent a beach chair?",
+      "pt": "Onde posso alugar uma cadeira de praia?",
+      "category": "attractions",
+      "context": "Aluguel na praia"
+    },
+    {
+      "en": "How much for an umbrella for the day?",
+      "pt": "Quanto custa um guarda-sol pelo dia todo?",
+      "category": "attractions",
+      "context": "Aluguel de guarda-sol"
+    },
+    {
+      "en": "Is the park open year-round?",
+      "pt": "O parque fica aberto o ano todo?",
+      "category": "attractions",
+      "context": "Parque nacional"
+    },
+    {
+      "en": "Do I need a permit to hike?",
+      "pt": "Preciso de autorização para fazer trilha?",
+      "category": "attractions",
+      "context": "Trilha em parque"
+    },
+    {
+      "en": "Where's our seat for the game?",
+      "pt": "Onde fica nosso lugar para o jogo?",
+      "category": "attractions",
+      "context": "Estádio - assento"
+    },
+    {
+      "en": "What time does the game start?",
+      "pt": "Que horas começa o jogo?",
+      "category": "attractions",
+      "context": "Início da partida"
+    },
+    {
+      "en": "Is parking included with the ticket?",
+      "pt": "O estacionamento está incluso no ingresso?",
+      "category": "attractions",
+      "context": "Estádio - estacionamento"
+    },
+    {
+      "en": "Do they sell beer here?",
+      "pt": "Vendem cerveja aqui dentro?",
+      "category": "attractions",
+      "context": "Bebida no estádio"
+    },
+    {
+      "en": "Until what inning do they sell alcohol?",
+      "pt": "Até que entrada vendem bebida alcoólica?",
+      "category": "attractions",
+      "context": "MLB - regra do álcool"
+    },
+    {
+      "en": "Where are the team store and the merch?",
+      "pt": "Onde fica a loja do time e os produtos oficiais?",
+      "category": "attractions",
+      "context": "Estádio - loja"
+    },
+    {
+      "en": "What time does the boat leave?",
+      "pt": "Que horas sai o barco?",
+      "category": "attractions",
+      "context": "Cruzeiro/passeio"
+    },
+    {
+      "en": "Is it round trip or one way?",
+      "pt": "É ida e volta ou só ida?",
+      "category": "attractions",
+      "context": "Tipo de bilhete"
+    },
+    {
+      "en": "Do you serve food on board?",
+      "pt": "Servem comida a bordo?",
+      "category": "attractions",
+      "context": "Cruzeiro - alimentação"
+    },
+    {
+      "en": "Is there an open bar on the cruise?",
+      "pt": "Tem open bar no cruzeiro?",
+      "category": "attractions",
+      "context": "Bebida no cruzeiro"
+    },
+    {
+      "en": "Will we get seasick on this boat?",
+      "pt": "A gente vai enjoar nesse barco?",
+      "category": "attractions",
+      "context": "Preocupação com mar"
+    },
+    {
+      "en": "Could you take a picture of us, please?",
+      "pt": "Pode tirar uma foto da gente, por favor?",
+      "category": "attractions",
+      "context": "Pedindo foto a estranho"
+    },
+    {
+      "en": "Could you take one more, please?",
+      "pt": "Tira mais uma, por favor?",
+      "category": "attractions",
+      "context": "Foto extra"
+    },
+    {
+      "en": "Could you get the building in the shot?",
+      "pt": "Pode pegar o prédio na foto?",
+      "category": "attractions",
+      "context": "Enquadramento - landmark"
+    },
+    {
+      "en": "Do you sell souvenirs here?",
+      "pt": "Vocês vendem lembrancinhas aqui?",
+      "category": "attractions",
+      "context": "Lojinha"
+    },
+    {
+      "en": "Where's the gift shop?",
+      "pt": "Onde fica a loja de souvenirs?",
+      "category": "attractions",
+      "context": "Loja de presentes"
+    },
+    {
+      "en": "Do you have anything with the city's name on it?",
+      "pt": "Tem alguma coisa com o nome da cidade?",
+      "category": "attractions",
+      "context": "Souvenir clássico"
+    },
+    {
+      "en": "Is the tour still on if it rains?",
+      "pt": "O tour acontece mesmo se chover?",
+      "category": "attractions",
+      "context": "Mau tempo"
+    },
+    {
+      "en": "What's your refund policy?",
+      "pt": "Qual a política de reembolso?",
+      "category": "attractions",
+      "context": "Cancelamento"
+    },
+    {
+      "en": "Could I reschedule for tomorrow?",
+      "pt": "Posso remarcar para amanhã?",
+      "category": "attractions",
+      "context": "Mudança de data"
+    },
+    {
+      "en": "What's the most popular thing to do here?",
+      "pt": "Qual a coisa mais popular para fazer aqui?",
+      "category": "attractions",
+      "context": "Pedindo dica"
+    },
+    {
+      "en": "Is one day enough to see everything?",
+      "pt": "Um dia é suficiente para ver tudo?",
+      "category": "attractions",
+      "context": "Planejamento"
+    },
+    {
+      "en": "What should we not miss?",
+      "pt": "O que a gente não pode perder?",
+      "category": "attractions",
+      "context": "Imperdíveis"
+    },
+    {
+      "en": "Is there a map of the park?",
+      "pt": "Tem um mapa do parque?",
+      "category": "attractions",
+      "context": "Mapa impresso/app"
+    },
+    {
+      "en": "We're running late. Could we still get in?",
+      "pt": "A gente está atrasado. Ainda dá para entrar?",
+      "category": "attractions",
+      "context": "Chegando depois do horário"
+    },
+    {
+      "en": "Is there a re-entry policy?",
+      "pt": "Posso sair e voltar com o mesmo ingresso?",
+      "category": "attractions",
+      "context": "Reentrada no parque"
+    },
+    {
+      "en": "Where's the entrance for ticket holders?",
+      "pt": "Onde fica a entrada para quem já tem ingresso?",
+      "category": "attractions",
+      "context": "Entrada com ingresso"
+    },
+    {
+      "en": "Could I upgrade to a multi-day pass?",
+      "pt": "Posso fazer upgrade para um passe de vários dias?",
+      "category": "attractions",
+      "context": "Upgrade de ingresso"
+    },
+    {
+      "en": "Is the Hop-On Hop-Off bus worth it?",
+      "pt": "Vale a pena o ônibus Hop-On Hop-Off?",
+      "category": "attractions",
+      "context": "Tour em ônibus"
+    },
+    {
+      "en": "How often does the next bus come?",
+      "pt": "De quanto em quanto tempo passa o próximo ônibus?",
+      "category": "attractions",
+      "context": "Frequência do tour"
+    },
+    {
+      "en": "Where's the closest restroom?",
+      "pt": "Onde fica o banheiro mais próximo?",
+      "category": "attractions",
+      "context": "Banheiro no parque"
+    },
+    {
+      "en": "Where can I charge my phone?",
+      "pt": "Onde posso carregar o celular?",
+      "category": "attractions",
+      "context": "Tomada/charging station"
+    },
+    {
+      "en": "Is there free Wi-Fi here?",
+      "pt": "Tem Wi-Fi grátis aqui?",
+      "category": "attractions",
+      "context": "Wi-Fi público"
+    },
+    {
+      "en": "Could you recommend a good spot for sunset?",
+      "pt": "Pode recomendar um lugar bom para ver o pôr do sol?",
+      "category": "attractions",
+      "context": "Mirante/observatório"
+    }
+  ]
+}

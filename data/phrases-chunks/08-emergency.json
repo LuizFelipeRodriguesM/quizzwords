@@ -1,0 +1,604 @@
+{
+  "phrases": [
+    {
+      "en": "I need help.",
+      "pt": "Preciso de ajuda.",
+      "category": "emergency",
+      "context": "Frase básica e direta para qualquer emergência"
+    },
+    {
+      "en": "This is an emergency.",
+      "pt": "Isso é uma emergência.",
+      "category": "emergency",
+      "context": "Use para deixar claro que a situação é urgente"
+    },
+    {
+      "en": "Please call 911.",
+      "pt": "Por favor, ligue para o 911.",
+      "category": "emergency",
+      "context": "911 é o número único de emergência nos EUA"
+    },
+    {
+      "en": "I lost my passport.",
+      "pt": "Perdi meu passaporte.",
+      "category": "emergency",
+      "context": "Frase essencial — depois ligue pro consulado brasileiro"
+    },
+    {
+      "en": "My passport was stolen.",
+      "pt": "Meu passaporte foi roubado.",
+      "category": "emergency",
+      "context": "Diferente de perdido — registre B.O. na polícia"
+    },
+    {
+      "en": "My wallet was stolen.",
+      "pt": "Minha carteira foi roubada.",
+      "category": "emergency",
+      "context": "Para reportar à polícia americana"
+    },
+    {
+      "en": "Someone stole my phone.",
+      "pt": "Alguém roubou meu celular.",
+      "category": "emergency",
+      "context": "Reporte à polícia e bloqueie a linha"
+    },
+    {
+      "en": "My credit card was stolen.",
+      "pt": "Meu cartão de crédito foi roubado.",
+      "category": "emergency",
+      "context": "Ligue imediatamente para o banco bloquear"
+    },
+    {
+      "en": "I need to contact my embassy.",
+      "pt": "Preciso entrar em contato com minha embaixada.",
+      "category": "emergency",
+      "context": "Embaixada do Brasil fica em Washington, DC"
+    },
+    {
+      "en": "Where's the Brazilian consulate?",
+      "pt": "Onde fica o consulado brasileiro?",
+      "category": "emergency",
+      "context": "Há consulados em várias cidades dos EUA"
+    },
+    {
+      "en": "I need an emergency passport.",
+      "pt": "Preciso de um passaporte de emergência.",
+      "category": "emergency",
+      "context": "O consulado pode emitir um documento de viagem"
+    },
+    {
+      "en": "I'd like to report a theft.",
+      "pt": "Queria registrar um roubo.",
+      "category": "emergency",
+      "context": "Pra polícia americana"
+    },
+    {
+      "en": "I was robbed.",
+      "pt": "Eu fui roubado.",
+      "category": "emergency",
+      "context": "Roubo com confronto/violência"
+    },
+    {
+      "en": "I was mugged.",
+      "pt": "Eu fui assaltado na rua.",
+      "category": "emergency",
+      "context": "Assalto na rua especificamente"
+    },
+    {
+      "en": "Could you call the police?",
+      "pt": "Você poderia chamar a polícia?",
+      "category": "emergency",
+      "context": "Pedido educado mas urgente"
+    },
+    {
+      "en": "I need to file a police report.",
+      "pt": "Preciso registrar um boletim de ocorrência.",
+      "category": "emergency",
+      "context": "Necessário para seguro e consulado"
+    },
+    {
+      "en": "I need a copy of the police report.",
+      "pt": "Preciso de uma cópia do boletim de ocorrência.",
+      "category": "emergency",
+      "context": "Importante para o seguro viagem"
+    },
+    {
+      "en": "My name is Lucas Silva.",
+      "pt": "Meu nome é Lucas Silva.",
+      "category": "emergency",
+      "context": "Identificação básica para autoridades"
+    },
+    {
+      "en": "I'm a Brazilian citizen.",
+      "pt": "Sou cidadão brasileiro.",
+      "category": "emergency",
+      "context": "Importante deixar claro para autoridades"
+    },
+    {
+      "en": "Here's my passport.",
+      "pt": "Aqui está meu passaporte.",
+      "category": "emergency",
+      "context": "Ao apresentar documento para autoridades"
+    },
+    {
+      "en": "My passport number is FA123456.",
+      "pt": "Meu número de passaporte é FA123456.",
+      "category": "emergency",
+      "context": "Substitua pelo seu número real"
+    },
+    {
+      "en": "I'm staying at the Marriott Hotel.",
+      "pt": "Estou hospedado no Hotel Marriott.",
+      "category": "emergency",
+      "context": "Sempre saiba o nome do seu hotel"
+    },
+    {
+      "en": "I arrived on April twentieth.",
+      "pt": "Cheguei no dia vinte de abril.",
+      "category": "emergency",
+      "context": "Importante para autoridades migratórias"
+    },
+    {
+      "en": "I'm leaving on May fifth.",
+      "pt": "Vou embora no dia cinco de maio.",
+      "category": "emergency",
+      "context": "Data de saída do país"
+    },
+    {
+      "en": "I don't speak English very well.",
+      "pt": "Eu não falo inglês muito bem.",
+      "category": "emergency",
+      "context": "Avise a autoridade para falarem devagar"
+    },
+    {
+      "en": "Could you speak more slowly, please?",
+      "pt": "Você poderia falar mais devagar, por favor?",
+      "category": "emergency",
+      "context": "Útil em situações de stress"
+    },
+    {
+      "en": "Do you speak Portuguese?",
+      "pt": "Você fala português?",
+      "category": "emergency",
+      "context": "Pode ter sorte em áreas com brasileiros"
+    },
+    {
+      "en": "I need a translator.",
+      "pt": "Preciso de um tradutor.",
+      "category": "emergency",
+      "context": "Tem direito a intérprete em ocorrências"
+    },
+    {
+      "en": "I'm not feeling well.",
+      "pt": "Não estou me sentindo bem.",
+      "category": "emergency",
+      "context": "Frase geral para mal-estar"
+    },
+    {
+      "en": "I need to see a doctor.",
+      "pt": "Preciso ver um médico.",
+      "category": "emergency",
+      "context": "Ao chegar em um hospital ou clínica"
+    },
+    {
+      "en": "Where's the nearest hospital?",
+      "pt": "Onde fica o hospital mais próximo?",
+      "category": "emergency",
+      "context": "Pergunta direta para qualquer pessoa"
+    },
+    {
+      "en": "I need an ambulance.",
+      "pt": "Preciso de uma ambulância.",
+      "category": "emergency",
+      "context": "Emergência médica grave"
+    },
+    {
+      "en": "Is there a doctor here?",
+      "pt": "Tem algum médico aqui?",
+      "category": "emergency",
+      "context": "Em locais públicos durante emergência"
+    },
+    {
+      "en": "I have a headache.",
+      "pt": "Estou com dor de cabeça.",
+      "category": "emergency",
+      "context": "Sintoma comum"
+    },
+    {
+      "en": "I have a stomach ache.",
+      "pt": "Estou com dor de estômago.",
+      "category": "emergency",
+      "context": "Sintoma comum em viagens"
+    },
+    {
+      "en": "I have a fever.",
+      "pt": "Estou com febre.",
+      "category": "emergency",
+      "context": "Sintoma importante de relatar"
+    },
+    {
+      "en": "I think I have food poisoning.",
+      "pt": "Acho que comi algo estragado.",
+      "category": "emergency",
+      "context": "Comum em viagens — descreva o sintoma"
+    },
+    {
+      "en": "I'm allergic to penicillin.",
+      "pt": "Sou alérgico a penicilina.",
+      "category": "emergency",
+      "context": "Sempre informe alergias ao médico"
+    },
+    {
+      "en": "I'm allergic to peanuts.",
+      "pt": "Sou alérgico a amendoim.",
+      "category": "emergency",
+      "context": "Alergia alimentar comum"
+    },
+    {
+      "en": "I have asthma.",
+      "pt": "Eu tenho asma.",
+      "category": "emergency",
+      "context": "Condição médica importante de informar"
+    },
+    {
+      "en": "I have diabetes.",
+      "pt": "Eu tenho diabetes.",
+      "category": "emergency",
+      "context": "Condição crônica importante"
+    },
+    {
+      "en": "I have high blood pressure.",
+      "pt": "Eu tenho pressão alta.",
+      "category": "emergency",
+      "context": "Hipertensão — informe ao médico"
+    },
+    {
+      "en": "I take medication for my heart.",
+      "pt": "Tomo remédio para o coração.",
+      "category": "emergency",
+      "context": "Importante mencionar tratamentos"
+    },
+    {
+      "en": "I'm pregnant.",
+      "pt": "Eu estou grávida.",
+      "category": "emergency",
+      "context": "Importante informar para qualquer tratamento"
+    },
+    {
+      "en": "I have travel insurance.",
+      "pt": "Eu tenho seguro viagem.",
+      "category": "emergency",
+      "context": "Informe no atendimento médico"
+    },
+    {
+      "en": "Is this covered by my travel insurance?",
+      "pt": "Isso é coberto pelo meu seguro viagem?",
+      "category": "emergency",
+      "context": "Confirme antes de tratamentos caros"
+    },
+    {
+      "en": "How much will it cost?",
+      "pt": "Quanto vai custar?",
+      "category": "emergency",
+      "context": "Saúde nos EUA é cara — sempre pergunte"
+    },
+    {
+      "en": "Can you contact my insurance company?",
+      "pt": "Você pode entrar em contato com minha seguradora?",
+      "category": "emergency",
+      "context": "Hospital pode ligar direto pro seguro"
+    },
+    {
+      "en": "Here's my insurance card.",
+      "pt": "Aqui está meu cartão do seguro.",
+      "category": "emergency",
+      "context": "Tenha sempre em mãos"
+    },
+    {
+      "en": "I have chest pain.",
+      "pt": "Estou com dor no peito.",
+      "category": "emergency",
+      "context": "Sintoma grave — peça atendimento imediato"
+    },
+    {
+      "en": "I can't breathe properly.",
+      "pt": "Não estou conseguindo respirar direito.",
+      "category": "emergency",
+      "context": "Sintoma respiratório urgente"
+    },
+    {
+      "en": "I feel dizzy.",
+      "pt": "Estou com tontura.",
+      "category": "emergency",
+      "context": "Tontura/vertigem"
+    },
+    {
+      "en": "I'm going to faint.",
+      "pt": "Eu vou desmaiar.",
+      "category": "emergency",
+      "context": "Aviso urgente"
+    },
+    {
+      "en": "I had an accident.",
+      "pt": "Eu sofri um acidente.",
+      "category": "emergency",
+      "context": "Frase geral para qualquer tipo de acidente"
+    },
+    {
+      "en": "I fell.",
+      "pt": "Eu caí.",
+      "category": "emergency",
+      "context": "Para descrever uma queda"
+    },
+    {
+      "en": "I twisted my ankle.",
+      "pt": "Torci o tornozelo.",
+      "category": "emergency",
+      "context": "Lesão comum"
+    },
+    {
+      "en": "I cut myself.",
+      "pt": "Eu me cortei.",
+      "category": "emergency",
+      "context": "Para corte/ferimento"
+    },
+    {
+      "en": "I think I broke my arm.",
+      "pt": "Acho que quebrei o braço.",
+      "category": "emergency",
+      "context": "Suspeita de fratura"
+    },
+    {
+      "en": "I'm bleeding.",
+      "pt": "Estou sangrando.",
+      "category": "emergency",
+      "context": "Para indicar sangramento"
+    },
+    {
+      "en": "I burned my hand.",
+      "pt": "Eu queimei a mão.",
+      "category": "emergency",
+      "context": "Para queimaduras"
+    },
+    {
+      "en": "I was in a car accident.",
+      "pt": "Eu sofri um acidente de carro.",
+      "category": "emergency",
+      "context": "Acidente automobilístico"
+    },
+    {
+      "en": "Where's the nearest pharmacy?",
+      "pt": "Onde fica a farmácia mais próxima?",
+      "category": "emergency",
+      "context": "Walgreens e CVS são as maiores redes"
+    },
+    {
+      "en": "Do you have anything for a headache?",
+      "pt": "Você tem alguma coisa para dor de cabeça?",
+      "category": "emergency",
+      "context": "Na farmácia"
+    },
+    {
+      "en": "Do you have anything for a cold?",
+      "pt": "Você tem alguma coisa para resfriado?",
+      "category": "emergency",
+      "context": "Sintomas de gripe/resfriado"
+    },
+    {
+      "en": "Do I need a prescription for this?",
+      "pt": "Preciso de receita para isso?",
+      "category": "emergency",
+      "context": "Muitos remédios são vendidos sem receita"
+    },
+    {
+      "en": "I need ibuprofen.",
+      "pt": "Eu preciso de ibuprofeno.",
+      "category": "emergency",
+      "context": "Anti-inflamatório comum"
+    },
+    {
+      "en": "I need some allergy medicine.",
+      "pt": "Preciso de remédio para alergia.",
+      "category": "emergency",
+      "context": "Antialérgicos como Claritin, Zyrtec"
+    },
+    {
+      "en": "Do you have band-aids?",
+      "pt": "Você tem curativos?",
+      "category": "emergency",
+      "context": "Band-Aid é marca, mas virou nome genérico"
+    },
+    {
+      "en": "I need sunburn cream.",
+      "pt": "Preciso de pomada para queimadura de sol.",
+      "category": "emergency",
+      "context": "Aloe vera é o mais usado"
+    },
+    {
+      "en": "Do you have anything for an upset stomach?",
+      "pt": "Você tem alguma coisa para mal-estar no estômago?",
+      "category": "emergency",
+      "context": "Pepto-Bismol, Tums são populares"
+    },
+    {
+      "en": "How often should I take this?",
+      "pt": "Com que frequência devo tomar isso?",
+      "category": "emergency",
+      "context": "Sempre confirme dosagem"
+    },
+    {
+      "en": "My card got declined.",
+      "pt": "Meu cartão foi recusado.",
+      "category": "emergency",
+      "context": "Ligue pro banco — pode ser bloqueio por segurança"
+    },
+    {
+      "en": "Could you try it again, please?",
+      "pt": "Você poderia tentar de novo, por favor?",
+      "category": "emergency",
+      "context": "Às vezes a maquininha falha"
+    },
+    {
+      "en": "I need to call my bank.",
+      "pt": "Preciso ligar para o meu banco.",
+      "category": "emergency",
+      "context": "Bancos brasileiros têm número internacional"
+    },
+    {
+      "en": "I need to block my credit card.",
+      "pt": "Preciso bloquear meu cartão de crédito.",
+      "category": "emergency",
+      "context": "Faça isso imediatamente em caso de roubo"
+    },
+    {
+      "en": "Do you accept another form of payment?",
+      "pt": "Vocês aceitam outra forma de pagamento?",
+      "category": "emergency",
+      "context": "Quando o cartão não passa"
+    },
+    {
+      "en": "Is there an ATM nearby?",
+      "pt": "Tem um caixa eletrônico por perto?",
+      "category": "emergency",
+      "context": "ATM = Automated Teller Machine"
+    },
+    {
+      "en": "My phone died.",
+      "pt": "Meu celular descarregou.",
+      "category": "emergency",
+      "context": "Bateria acabou"
+    },
+    {
+      "en": "Could I borrow your phone?",
+      "pt": "Você poderia me emprestar seu celular?",
+      "category": "emergency",
+      "context": "Em emergência — peça educadamente"
+    },
+    {
+      "en": "I need to make an urgent call.",
+      "pt": "Preciso fazer uma ligação urgente.",
+      "category": "emergency",
+      "context": "Justifica o pedido de emprestar telefone"
+    },
+    {
+      "en": "I need to call Brazil.",
+      "pt": "Eu preciso ligar para o Brasil.",
+      "category": "emergency",
+      "context": "Código do Brasil é +55"
+    },
+    {
+      "en": "Do you have a phone charger?",
+      "pt": "Você tem um carregador de celular?",
+      "category": "emergency",
+      "context": "Útil em hotéis, lojas, aeroportos"
+    },
+    {
+      "en": "Is there free Wi-Fi here?",
+      "pt": "Tem Wi-Fi grátis aqui?",
+      "category": "emergency",
+      "context": "Para usar WhatsApp em emergência"
+    },
+    {
+      "en": "Leave me alone.",
+      "pt": "Me deixe em paz.",
+      "category": "emergency",
+      "context": "Direto e firme em situação ruim"
+    },
+    {
+      "en": "Stop following me.",
+      "pt": "Pare de me seguir.",
+      "category": "emergency",
+      "context": "Se sentir-se ameaçado"
+    },
+    {
+      "en": "I'll call the police.",
+      "pt": "Eu vou chamar a polícia.",
+      "category": "emergency",
+      "context": "Para afastar pessoa indesejada"
+    },
+    {
+      "en": "No, thank you.",
+      "pt": "Não, obrigado.",
+      "category": "emergency",
+      "context": "Recusa firme mas educada"
+    },
+    {
+      "en": "Please get away from me.",
+      "pt": "Por favor, se afaste de mim.",
+      "category": "emergency",
+      "context": "Mais formal que 'leave me alone'"
+    },
+    {
+      "en": "Help! Somebody help me!",
+      "pt": "Socorro! Alguém me ajuda!",
+      "category": "emergency",
+      "context": "Em situação de perigo imediato"
+    },
+    {
+      "en": "There's a fire.",
+      "pt": "Tem um incêndio.",
+      "category": "emergency",
+      "context": "Avise imediatamente a recepção do hotel"
+    },
+    {
+      "en": "Someone tried to enter my room.",
+      "pt": "Alguém tentou entrar no meu quarto.",
+      "category": "emergency",
+      "context": "Reporte à recepção e polícia se necessário"
+    },
+    {
+      "en": "The room next door is too loud.",
+      "pt": "O quarto ao lado está muito barulhento.",
+      "category": "emergency",
+      "context": "Ligue para a recepção"
+    },
+    {
+      "en": "I'm locked out of my room.",
+      "pt": "Fiquei trancado pra fora do meu quarto.",
+      "category": "emergency",
+      "context": "Perdeu o cartão-chave"
+    },
+    {
+      "en": "I left my key in the room.",
+      "pt": "Deixei minha chave no quarto.",
+      "category": "emergency",
+      "context": "Recepção fará uma nova"
+    },
+    {
+      "en": "Could you call the manager?",
+      "pt": "Você poderia chamar o gerente?",
+      "category": "emergency",
+      "context": "Para situações que precisam de autoridade"
+    },
+    {
+      "en": "I lost my luggage.",
+      "pt": "Eu perdi minha bagagem.",
+      "category": "emergency",
+      "context": "No aeroporto ou hotel"
+    },
+    {
+      "en": "I forgot my bag in the taxi.",
+      "pt": "Esqueci minha bolsa no táxi.",
+      "category": "emergency",
+      "context": "Tente lembrar a empresa do táxi"
+    },
+    {
+      "en": "I need to speak to someone in charge.",
+      "pt": "Preciso falar com alguém responsável.",
+      "category": "emergency",
+      "context": "Para escalar uma situação"
+    },
+    {
+      "en": "Please write that down for me.",
+      "pt": "Por favor, anota isso pra mim.",
+      "category": "emergency",
+      "context": "Quando não entender informações importantes"
+    },
+    {
+      "en": "Can I have your name and badge number?",
+      "pt": "Pode me passar seu nome e número do distintivo?",
+      "category": "emergency",
+      "context": "Para policiais — direito do cidadão"
+    }
+  ]
+}
