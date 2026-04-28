@@ -1,0 +1,523 @@
+{
+  "phrases": [
+    {
+      "en": "Can I try this on?",
+      "pt": "Posso experimentar isso?",
+      "category": "shopping",
+      "context": "Em loja de roupa"
+    },
+    {
+      "en": "Do you take Apple Pay?",
+      "pt": "Vocês aceitam Apple Pay?",
+      "category": "shopping"
+    },
+    {
+      "en": "How much is this?",
+      "pt": "Quanto custa isso?",
+      "category": "shopping"
+    },
+    {
+      "en": "Is this on sale?",
+      "pt": "Isso está em promoção?",
+      "category": "shopping"
+    },
+    {
+      "en": "Where's the fitting room?",
+      "pt": "Onde fica o provador?",
+      "category": "shopping",
+      "context": "Loja de roupas"
+    },
+    {
+      "en": "Do you have this in a medium?",
+      "pt": "Vocês têm isso em tamanho médio?",
+      "category": "shopping"
+    },
+    {
+      "en": "I'll just take this one.",
+      "pt": "Vou levar só esse.",
+      "category": "shopping"
+    },
+    {
+      "en": "Can you ring this up for me?",
+      "pt": "Pode passar isso no caixa pra mim?",
+      "category": "shopping"
+    },
+    {
+      "en": "I'm just browsing, thanks.",
+      "pt": "Só estou olhando, obrigado.",
+      "category": "shopping",
+      "context": "Quando o atendente oferece ajuda"
+    },
+    {
+      "en": "Do you have this in another color?",
+      "pt": "Vocês têm isso em outra cor?",
+      "category": "shopping"
+    },
+    {
+      "en": "Is there a discount on this?",
+      "pt": "Tem algum desconto nisso?",
+      "category": "shopping"
+    },
+    {
+      "en": "Can I get a receipt, please?",
+      "pt": "Posso pegar o recibo, por favor?",
+      "category": "shopping"
+    },
+    {
+      "en": "I'd like to return this.",
+      "pt": "Gostaria de devolver isso.",
+      "category": "shopping"
+    },
+    {
+      "en": "Do you have any coupons I can use?",
+      "pt": "Vocês têm algum cupom que eu possa usar?",
+      "category": "shopping"
+    },
+    {
+      "en": "It's buy one get one free, right?",
+      "pt": "É pague um leve dois, certo?",
+      "category": "shopping",
+      "context": "BOGO"
+    },
+    {
+      "en": "Where can I find the self-checkout?",
+      "pt": "Onde fica o caixa de autoatendimento?",
+      "category": "shopping",
+      "context": "Supermercado"
+    },
+    {
+      "en": "Do you guys deliver?",
+      "pt": "Vocês fazem entrega?",
+      "category": "shopping"
+    },
+    {
+      "en": "How much is shipping?",
+      "pt": "Quanto custa o frete?",
+      "category": "shopping"
+    },
+    {
+      "en": "Can I pay in installments?",
+      "pt": "Posso parcelar?",
+      "category": "shopping"
+    },
+    {
+      "en": "I'll pay with cash.",
+      "pt": "Vou pagar em dinheiro.",
+      "category": "shopping"
+    },
+    {
+      "en": "Can I just tap my card?",
+      "pt": "Posso só aproximar o cartão?",
+      "category": "shopping",
+      "context": "Pagamento contactless"
+    },
+    {
+      "en": "Do you have a loyalty program?",
+      "pt": "Vocês têm programa de fidelidade?",
+      "category": "shopping"
+    },
+    {
+      "en": "Is this in stock?",
+      "pt": "Isso está em estoque?",
+      "category": "shopping"
+    },
+    {
+      "en": "Sorry, we're out of stock.",
+      "pt": "Desculpe, está fora de estoque.",
+      "category": "shopping"
+    },
+    {
+      "en": "When will it be back in stock?",
+      "pt": "Quando vai voltar pro estoque?",
+      "category": "shopping"
+    },
+    {
+      "en": "It's back-ordered for two weeks.",
+      "pt": "Está com entrega atrasada por duas semanas.",
+      "category": "shopping"
+    },
+    {
+      "en": "Can you knock a few bucks off?",
+      "pt": "Dá pra abaixar uns trocados?",
+      "category": "shopping",
+      "context": "Pechinchando"
+    },
+    {
+      "en": "What's your best price?",
+      "pt": "Qual é o melhor preço?",
+      "category": "shopping",
+      "context": "Pechinchando"
+    },
+    {
+      "en": "I'm gonna stock up on these.",
+      "pt": "Vou estocar essas coisas.",
+      "category": "shopping"
+    },
+    {
+      "en": "We ran out of milk again.",
+      "pt": "Acabou o leite de novo.",
+      "category": "shopping"
+    },
+    {
+      "en": "Can you grab me a cart?",
+      "pt": "Pode pegar um carrinho pra mim?",
+      "category": "shopping",
+      "context": "Supermercado"
+    },
+    {
+      "en": "I left my cart over there.",
+      "pt": "Deixei meu carrinho ali.",
+      "category": "shopping"
+    },
+    {
+      "en": "Can I check out here?",
+      "pt": "Posso pagar aqui?",
+      "category": "shopping",
+      "context": "Caixa"
+    },
+    {
+      "en": "Paper or plastic?",
+      "pt": "Saco de papel ou plástico?",
+      "category": "shopping",
+      "context": "Pergunta clássica do supermercado"
+    },
+    {
+      "en": "I brought my own bags.",
+      "pt": "Trouxe minhas próprias sacolas.",
+      "category": "shopping"
+    },
+    {
+      "en": "Did you find everything okay?",
+      "pt": "Encontrou tudo que precisava?",
+      "category": "shopping",
+      "context": "Pergunta padrão do caixa"
+    },
+    {
+      "en": "I think you charged me twice.",
+      "pt": "Acho que você cobrou duas vezes.",
+      "category": "shopping"
+    },
+    {
+      "en": "Can I speak to a manager?",
+      "pt": "Posso falar com o gerente?",
+      "category": "shopping",
+      "context": "Reclamação"
+    },
+    {
+      "en": "This came up wrong on the receipt.",
+      "pt": "Isso saiu errado no recibo.",
+      "category": "shopping"
+    },
+    {
+      "en": "Can you scan this again?",
+      "pt": "Pode passar isso de novo?",
+      "category": "shopping"
+    },
+    {
+      "en": "It rang up at the wrong price.",
+      "pt": "Foi cobrado pelo preço errado.",
+      "category": "shopping"
+    },
+    {
+      "en": "I'd like to exchange this for a smaller size.",
+      "pt": "Gostaria de trocar isso por um tamanho menor.",
+      "category": "shopping"
+    },
+    {
+      "en": "Do you offer a warranty?",
+      "pt": "Vocês oferecem garantia?",
+      "category": "shopping"
+    },
+    {
+      "en": "Is this covered under warranty?",
+      "pt": "Isso está coberto pela garantia?",
+      "category": "shopping"
+    },
+    {
+      "en": "I wanna check out as a guest.",
+      "pt": "Quero finalizar a compra como visitante.",
+      "category": "shopping",
+      "context": "Compra online"
+    },
+    {
+      "en": "My order hasn't arrived yet.",
+      "pt": "Meu pedido ainda não chegou.",
+      "category": "shopping"
+    },
+    {
+      "en": "Can I track my package?",
+      "pt": "Posso rastrear meu pacote?",
+      "category": "shopping"
+    },
+    {
+      "en": "Amazon delivers it tomorrow.",
+      "pt": "A Amazon entrega amanhã.",
+      "category": "shopping"
+    },
+    {
+      "en": "I added it to my cart.",
+      "pt": "Coloquei no carrinho.",
+      "category": "shopping",
+      "context": "Compra online"
+    },
+    {
+      "en": "Let me read the reviews first.",
+      "pt": "Deixa eu ler as avaliações primeiro.",
+      "category": "shopping"
+    },
+    {
+      "en": "It got really good reviews.",
+      "pt": "Recebeu avaliações muito boas.",
+      "category": "shopping"
+    },
+    {
+      "en": "I picked out a nice gift for her.",
+      "pt": "Escolhi um belo presente pra ela.",
+      "category": "shopping"
+    },
+    {
+      "en": "These jeans don't fit right.",
+      "pt": "Esse jeans não serviu direito.",
+      "category": "shopping"
+    },
+    {
+      "en": "Do you have anything cheaper?",
+      "pt": "Vocês têm algo mais barato?",
+      "category": "shopping"
+    },
+    {
+      "en": "That's a rip-off.",
+      "pt": "Isso é um roubo.",
+      "category": "shopping"
+    },
+    {
+      "en": "What a steal!",
+      "pt": "Que pechincha!",
+      "category": "shopping"
+    },
+    {
+      "en": "I got it for half off.",
+      "pt": "Comprei pela metade do preço.",
+      "category": "shopping"
+    },
+    {
+      "en": "Everything's 30% off today.",
+      "pt": "Tudo com 30% de desconto hoje.",
+      "category": "shopping"
+    },
+    {
+      "en": "Black Friday deals are insane.",
+      "pt": "As ofertas de Black Friday são absurdas.",
+      "category": "shopping"
+    },
+    {
+      "en": "Can I use a gift card?",
+      "pt": "Posso usar um vale-presente?",
+      "category": "shopping"
+    },
+    {
+      "en": "How do I redeem this code?",
+      "pt": "Como eu uso esse código?",
+      "category": "shopping",
+      "context": "Cupom online"
+    },
+    {
+      "en": "The promo code isn't working.",
+      "pt": "O código promocional não está funcionando.",
+      "category": "shopping"
+    },
+    {
+      "en": "I'd like to apply this coupon.",
+      "pt": "Gostaria de aplicar esse cupom.",
+      "category": "shopping"
+    },
+    {
+      "en": "Just swipe your card here.",
+      "pt": "Só passa seu cartão aqui.",
+      "category": "shopping"
+    },
+    {
+      "en": "Insert your chip, please.",
+      "pt": "Insira o chip, por favor.",
+      "category": "shopping"
+    },
+    {
+      "en": "Would you like to round up for charity?",
+      "pt": "Gostaria de arredondar para caridade?",
+      "category": "shopping"
+    },
+    {
+      "en": "Email or print receipt?",
+      "pt": "Recibo por e-mail ou impresso?",
+      "category": "shopping"
+    },
+    {
+      "en": "I'll take two of these.",
+      "pt": "Vou levar dois desses.",
+      "category": "shopping"
+    },
+    {
+      "en": "Where are the dressing rooms?",
+      "pt": "Onde ficam os provadores?",
+      "category": "shopping"
+    },
+    {
+      "en": "These shoes are killing me.",
+      "pt": "Esses sapatos estão me matando.",
+      "category": "shopping",
+      "context": "Sapato apertado"
+    },
+    {
+      "en": "Do they have it in my size?",
+      "pt": "Eles têm no meu tamanho?",
+      "category": "shopping"
+    },
+    {
+      "en": "Can you hold this for me?",
+      "pt": "Pode reservar isso pra mim?",
+      "category": "shopping"
+    },
+    {
+      "en": "I'm gonna sleep on it.",
+      "pt": "Vou pensar a respeito.",
+      "category": "shopping",
+      "context": "Decisão de compra"
+    },
+    {
+      "en": "I can't decide between these two.",
+      "pt": "Não consigo decidir entre esses dois.",
+      "category": "shopping"
+    },
+    {
+      "en": "Which one would you recommend?",
+      "pt": "Qual você recomendaria?",
+      "category": "shopping"
+    },
+    {
+      "en": "What's the difference between these?",
+      "pt": "Qual a diferença entre esses?",
+      "category": "shopping"
+    },
+    {
+      "en": "Is this any good?",
+      "pt": "Isso presta?",
+      "category": "shopping"
+    },
+    {
+      "en": "I love this — I gotta have it.",
+      "pt": "Adorei isso — tenho que ter.",
+      "category": "shopping"
+    },
+    {
+      "en": "It's a little out of my budget.",
+      "pt": "Está um pouco fora do meu orçamento.",
+      "category": "shopping"
+    },
+    {
+      "en": "I'm trying to stick to a budget.",
+      "pt": "Estou tentando manter o orçamento.",
+      "category": "shopping"
+    },
+    {
+      "en": "I need to pick up a few things.",
+      "pt": "Preciso pegar algumas coisinhas.",
+      "category": "shopping"
+    },
+    {
+      "en": "Let's hit up the mall later.",
+      "pt": "Vamos passar no shopping mais tarde.",
+      "category": "shopping"
+    },
+    {
+      "en": "Do you have a bigger size in the back?",
+      "pt": "Tem um tamanho maior no estoque?",
+      "category": "shopping"
+    },
+    {
+      "en": "Can I get a price check on this?",
+      "pt": "Pode verificar o preço disso?",
+      "category": "shopping"
+    },
+    {
+      "en": "It's on clearance.",
+      "pt": "Está em liquidação.",
+      "category": "shopping"
+    },
+    {
+      "en": "Final sale, no returns.",
+      "pt": "Venda final, sem devolução.",
+      "category": "shopping"
+    },
+    {
+      "en": "Within 30 days with the receipt.",
+      "pt": "Dentro de 30 dias com o recibo.",
+      "category": "shopping",
+      "context": "Política de devolução"
+    },
+    {
+      "en": "Free shipping on orders over fifty bucks.",
+      "pt": "Frete grátis em compras acima de cinquenta dólares.",
+      "category": "shopping"
+    },
+    {
+      "en": "I wanna show off my new jacket.",
+      "pt": "Quero mostrar minha jaqueta nova.",
+      "category": "shopping"
+    },
+    {
+      "en": "My credit card got declined.",
+      "pt": "Meu cartão de crédito foi recusado.",
+      "category": "shopping"
+    },
+    {
+      "en": "Try a different card.",
+      "pt": "Tenta outro cartão.",
+      "category": "shopping"
+    },
+    {
+      "en": "Do you split the bill?",
+      "pt": "Vocês dividem a conta?",
+      "category": "shopping"
+    },
+    {
+      "en": "Can I pay half now and half later?",
+      "pt": "Posso pagar metade agora e metade depois?",
+      "category": "shopping"
+    },
+    {
+      "en": "I'd like to open a store credit card.",
+      "pt": "Gostaria de abrir um cartão da loja.",
+      "category": "shopping"
+    },
+    {
+      "en": "What's your return policy?",
+      "pt": "Qual é a política de devolução?",
+      "category": "shopping"
+    },
+    {
+      "en": "Can I get store credit instead?",
+      "pt": "Posso ficar com crédito na loja?",
+      "category": "shopping"
+    },
+    {
+      "en": "It came damaged in the box.",
+      "pt": "Veio danificado na caixa.",
+      "category": "shopping"
+    },
+    {
+      "en": "I wanna file a complaint.",
+      "pt": "Quero registrar uma reclamação.",
+      "category": "shopping"
+    },
+    {
+      "en": "Customer service was super helpful.",
+      "pt": "O atendimento foi super prestativo.",
+      "category": "shopping"
+    },
+    {
+      "en": "Let's check out — the line's getting long.",
+      "pt": "Vamos pagar — a fila está aumentando.",
+      "category": "shopping"
+    }
+  ]
+}

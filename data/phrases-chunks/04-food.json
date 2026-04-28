@@ -1,0 +1,604 @@
+{
+  "phrases": [
+    {
+      "en": "I'm starving — let's grab a bite.",
+      "pt": "Tô morrendo de fome — bora comer alguma coisa.",
+      "category": "food",
+      "context": "'grab a bite' = comer rapidinho"
+    },
+    {
+      "en": "Can I get the check, please?",
+      "pt": "Pode trazer a conta, por favor?",
+      "category": "food",
+      "context": "Pedindo conta no restaurante (US)"
+    },
+    {
+      "en": "What do you guys recommend?",
+      "pt": "O que vocês recomendam?",
+      "category": "food",
+      "context": "Pedindo sugestão ao garçom"
+    },
+    {
+      "en": "I'll have the cheeseburger, please.",
+      "pt": "Vou querer o cheeseburger, por favor.",
+      "category": "food",
+      "context": "Fazendo pedido (uso de 'I'll have')"
+    },
+    {
+      "en": "Is this gonna be for here or to go?",
+      "pt": "Vai ser pra comer aqui ou pra viagem?",
+      "category": "food",
+      "context": "Pergunta clássica em fast food (US)"
+    },
+    {
+      "en": "I'll take it to go, thanks.",
+      "pt": "Vou levar pra viagem, valeu.",
+      "category": "food",
+      "context": "'to go' = pra levar (US)"
+    },
+    {
+      "en": "Could I see the menu, please?",
+      "pt": "Posso ver o cardápio, por favor?",
+      "category": "food",
+      "context": "Pedindo cardápio educadamente"
+    },
+    {
+      "en": "What's the soup of the day?",
+      "pt": "Qual é a sopa do dia?",
+      "category": "food",
+      "context": "Pergunta comum em restaurantes"
+    },
+    {
+      "en": "This pasta is to die for!",
+      "pt": "Essa massa tá sensacional!",
+      "category": "food",
+      "context": "'to die for' = maravilhoso"
+    },
+    {
+      "en": "I'm absolutely stuffed.",
+      "pt": "Tô completamente cheio.",
+      "category": "food",
+      "context": "'stuffed' = muito cheio depois de comer"
+    },
+    {
+      "en": "Wanna order some pizza tonight?",
+      "pt": "Quer pedir uma pizza hoje à noite?",
+      "category": "food",
+      "context": "'wanna' = want to"
+    },
+    {
+      "en": "I'm gonna pig out at the buffet.",
+      "pt": "Vou comer pra caramba no buffet.",
+      "category": "food",
+      "context": "'pig out' = comer demais"
+    },
+    {
+      "en": "Let's eat out tonight.",
+      "pt": "Vamos comer fora hoje à noite.",
+      "category": "food",
+      "context": "'eat out' = comer em restaurante"
+    },
+    {
+      "en": "Could you hold the onions, please?",
+      "pt": "Pode tirar a cebola, por favor?",
+      "category": "food",
+      "context": "'hold' = não colocar (ingrediente)"
+    },
+    {
+      "en": "I'm allergic to peanuts.",
+      "pt": "Sou alérgico a amendoim.",
+      "category": "food",
+      "context": "Avisar sobre alergia"
+    },
+    {
+      "en": "Does this contain any dairy?",
+      "pt": "Isso contém algum laticínio?",
+      "category": "food",
+      "context": "Pergunta para restrição alimentar"
+    },
+    {
+      "en": "I'll have a venti latte, please.",
+      "pt": "Vou querer um latte venti, por favor.",
+      "category": "food",
+      "context": "Pedindo no Starbucks"
+    },
+    {
+      "en": "Can I get that with oat milk?",
+      "pt": "Pode ser com leite de aveia?",
+      "category": "food",
+      "context": "Substituindo o leite no café"
+    },
+    {
+      "en": "Make it a large, please.",
+      "pt": "Pode fazer grande, por favor.",
+      "category": "food",
+      "context": "Aumentando tamanho do pedido"
+    },
+    {
+      "en": "I'd like extra cheese on that.",
+      "pt": "Queria queijo extra nisso.",
+      "category": "food",
+      "context": "Pedindo extra de algo"
+    },
+    {
+      "en": "This food is nasty — I can't eat it.",
+      "pt": "Essa comida tá horrível — não consigo comer.",
+      "category": "food",
+      "context": "'nasty' = ruim, nojento"
+    },
+    {
+      "en": "My order is wrong.",
+      "pt": "Meu pedido veio errado.",
+      "category": "food",
+      "context": "Reclamando de pedido errado"
+    },
+    {
+      "en": "The food's cold — could you heat it up?",
+      "pt": "A comida tá fria — pode esquentar?",
+      "category": "food",
+      "context": "Reclamando de comida fria"
+    },
+    {
+      "en": "Let's split the bill.",
+      "pt": "Bora dividir a conta.",
+      "category": "food",
+      "context": "Dividindo conta entre amigos"
+    },
+    {
+      "en": "I got this — it's on me.",
+      "pt": "Eu pago essa — é por minha conta.",
+      "category": "food",
+      "context": "Oferecendo pagar a conta"
+    },
+    {
+      "en": "How much should I tip?",
+      "pt": "Quanto devo dar de gorjeta?",
+      "category": "food",
+      "context": "Dúvida sobre gorjeta nos EUA"
+    },
+    {
+      "en": "Twenty percent is the standard tip.",
+      "pt": "Vinte por cento é a gorjeta padrão.",
+      "category": "food",
+      "context": "Padrão de gorjeta nos EUA"
+    },
+    {
+      "en": "I'm gonna drop by the coffee shop.",
+      "pt": "Vou passar na cafeteria.",
+      "category": "food",
+      "context": "'drop by' = dar uma passada"
+    },
+    {
+      "en": "Let's hit up that new ramen place.",
+      "pt": "Bora naquele lamen novo.",
+      "category": "food",
+      "context": "'hit up' = ir num lugar"
+    },
+    {
+      "en": "I've got the munchies.",
+      "pt": "Tô com vontade de beliscar.",
+      "category": "food",
+      "context": "'munchies' = vontade de petiscar"
+    },
+    {
+      "en": "This place looks kinda sketchy.",
+      "pt": "Esse lugar parece meio duvidoso.",
+      "category": "food",
+      "context": "'sketchy' = suspeito, duvidoso"
+    },
+    {
+      "en": "I'll just have water, thanks.",
+      "pt": "Vou querer só água, valeu.",
+      "category": "food",
+      "context": "Pedindo bebida simples"
+    },
+    {
+      "en": "Can I get a refill?",
+      "pt": "Posso ganhar mais um (de bebida)?",
+      "category": "food",
+      "context": "'refill' = recarga grátis (comum nos EUA)"
+    },
+    {
+      "en": "I'd like my steak medium rare.",
+      "pt": "Quero o bife ao ponto pra mal passado.",
+      "category": "food",
+      "context": "Pedindo ponto da carne"
+    },
+    {
+      "en": "What comes with that?",
+      "pt": "O que vem junto?",
+      "category": "food",
+      "context": "Perguntando sobre acompanhamentos"
+    },
+    {
+      "en": "I'm vegetarian — any meatless options?",
+      "pt": "Sou vegetariano — tem opção sem carne?",
+      "category": "food",
+      "context": "Perguntando opção vegetariana"
+    },
+    {
+      "en": "Do you have any vegan dishes?",
+      "pt": "Vocês têm pratos veganos?",
+      "category": "food",
+      "context": "Perguntando opção vegana"
+    },
+    {
+      "en": "I'm cutting back on carbs.",
+      "pt": "Tô diminuindo os carboidratos.",
+      "category": "food",
+      "context": "'cut back on' = reduzir consumo"
+    },
+    {
+      "en": "I'm on a diet right now.",
+      "pt": "Tô de dieta agora.",
+      "category": "food",
+      "context": "Falando sobre estar de dieta"
+    },
+    {
+      "en": "Wolf it down — we're late!",
+      "pt": "Come rápido — tamo atrasado!",
+      "category": "food",
+      "context": "'wolf down' = comer rapidamente"
+    },
+    {
+      "en": "I could really go for a burger.",
+      "pt": "Tô morrendo de vontade de um hambúrguer.",
+      "category": "food",
+      "context": "'go for' = ter vontade de"
+    },
+    {
+      "en": "Let's swing by the drive-thru.",
+      "pt": "Bora passar no drive-thru.",
+      "category": "food",
+      "context": "'swing by' = passar rapidinho"
+    },
+    {
+      "en": "I'll take a number three combo.",
+      "pt": "Vou querer o combo número três.",
+      "category": "food",
+      "context": "Pedindo combo no fast food"
+    },
+    {
+      "en": "Can I supersize that?",
+      "pt": "Pode aumentar pro tamanho grande?",
+      "category": "food",
+      "context": "Termo clássico de fast food americano"
+    },
+    {
+      "en": "Hold the mayo, please.",
+      "pt": "Sem maionese, por favor.",
+      "category": "food",
+      "context": "'hold' = não colocar (uso comum)"
+    },
+    {
+      "en": "I'll grab a coffee on the way.",
+      "pt": "Vou pegar um café no caminho.",
+      "category": "food",
+      "context": "'grab' = pegar rapidinho"
+    },
+    {
+      "en": "These cookies are delish!",
+      "pt": "Esses biscoitos tão uma delícia!",
+      "category": "food",
+      "context": "'delish' = abreviação de delicious"
+    },
+    {
+      "en": "This sauce is yummy.",
+      "pt": "Esse molho tá uma delícia.",
+      "category": "food",
+      "context": "'yummy' = gostoso (informal)"
+    },
+    {
+      "en": "I'm famished — feed me!",
+      "pt": "Tô faminto — me alimenta!",
+      "category": "food",
+      "context": "'famished' = morto de fome (formal)"
+    },
+    {
+      "en": "What's in this dish?",
+      "pt": "O que tem nesse prato?",
+      "category": "food",
+      "context": "Perguntando ingredientes"
+    },
+    {
+      "en": "Is it spicy?",
+      "pt": "É apimentado?",
+      "category": "food",
+      "context": "Perguntando se é picante"
+    },
+    {
+      "en": "Could I have it on the side?",
+      "pt": "Pode ser à parte?",
+      "category": "food",
+      "context": "'on the side' = à parte (molho, etc.)"
+    },
+    {
+      "en": "I'll have what she's having.",
+      "pt": "Vou querer o mesmo que ela.",
+      "category": "food",
+      "context": "Frase clássica em restaurantes"
+    },
+    {
+      "en": "Can we get separate checks?",
+      "pt": "Podemos pedir contas separadas?",
+      "category": "food",
+      "context": "Pedindo contas individuais"
+    },
+    {
+      "en": "Keep the change.",
+      "pt": "Pode ficar com o troco.",
+      "category": "food",
+      "context": "Frase clássica ao pagar"
+    },
+    {
+      "en": "I'll pick up takeout on my way home.",
+      "pt": "Vou pegar comida pra viagem voltando pra casa.",
+      "category": "food",
+      "context": "'pick up' = pegar (food)"
+    },
+    {
+      "en": "Let's order in tonight.",
+      "pt": "Bora pedir delivery hoje à noite.",
+      "category": "food",
+      "context": "'order in' = pedir comida em casa"
+    },
+    {
+      "en": "DoorDash is gonna take forever.",
+      "pt": "O DoorDash vai demorar uma eternidade.",
+      "category": "food",
+      "context": "App de delivery popular nos EUA"
+    },
+    {
+      "en": "My Uber Eats just got here.",
+      "pt": "Meu Uber Eats acabou de chegar.",
+      "category": "food",
+      "context": "Conversa sobre delivery"
+    },
+    {
+      "en": "I'm whipping up some dinner.",
+      "pt": "Tô preparando um jantar rapidinho.",
+      "category": "food",
+      "context": "'whip up' = preparar rápido"
+    },
+    {
+      "en": "Dinner's ready — come and get it!",
+      "pt": "O jantar tá pronto — vem pegar!",
+      "category": "food",
+      "context": "Chamando pra comer em casa"
+    },
+    {
+      "en": "Can you pass the salt?",
+      "pt": "Pode me passar o sal?",
+      "category": "food",
+      "context": "Pedindo na mesa"
+    },
+    {
+      "en": "This needs a pinch of salt.",
+      "pt": "Tá faltando uma pitada de sal.",
+      "category": "food",
+      "context": "'pinch' = pitada (cozinha)"
+    },
+    {
+      "en": "I burned the toast again.",
+      "pt": "Queimei a torrada de novo.",
+      "category": "food",
+      "context": "Reclamando enquanto cozinha"
+    },
+    {
+      "en": "Dinner's on me tonight.",
+      "pt": "O jantar é por minha conta hoje.",
+      "category": "food",
+      "context": "Pagando o jantar"
+    },
+    {
+      "en": "We should hit that brunch spot.",
+      "pt": "Bora naquele lugar de brunch.",
+      "category": "food",
+      "context": "Brunch é cultura nos EUA"
+    },
+    {
+      "en": "I'll take a slice of cheese pizza.",
+      "pt": "Vou querer uma fatia de pizza de queijo.",
+      "category": "food",
+      "context": "Pedindo fatia (NY style)"
+    },
+    {
+      "en": "These wings are insanely good.",
+      "pt": "Essas asinhas tão absurdamente boas.",
+      "category": "food",
+      "context": "Elogiando comida (informal)"
+    },
+    {
+      "en": "I could eat this every day.",
+      "pt": "Eu comeria isso todo dia.",
+      "category": "food",
+      "context": "Elogiando muito a comida"
+    },
+    {
+      "en": "Mind if I steal a fry?",
+      "pt": "Posso pegar uma batata sua?",
+      "category": "food",
+      "context": "Pedindo um pedacinho da comida"
+    },
+    {
+      "en": "Pass me a napkin, would you?",
+      "pt": "Me passa um guardanapo aí.",
+      "category": "food",
+      "context": "Pedindo na mesa"
+    },
+    {
+      "en": "I'll have the same, please.",
+      "pt": "Vou querer o mesmo, por favor.",
+      "category": "food",
+      "context": "Repetindo pedido de outro"
+    },
+    {
+      "en": "I'm not really a fan of cilantro.",
+      "pt": "Eu não curto muito coentro.",
+      "category": "food",
+      "context": "Falando de algo que não gosta"
+    },
+    {
+      "en": "Coffee's on me this morning.",
+      "pt": "O café é por minha conta hoje de manhã.",
+      "category": "food",
+      "context": "Oferecendo pagar o café"
+    },
+    {
+      "en": "I'll have a black coffee, no sugar.",
+      "pt": "Vou querer café preto, sem açúcar.",
+      "category": "food",
+      "context": "Pedindo café simples"
+    },
+    {
+      "en": "Could I get that iced?",
+      "pt": "Pode ser gelado?",
+      "category": "food",
+      "context": "Pedindo bebida gelada"
+    },
+    {
+      "en": "Make mine a decaf, please.",
+      "pt": "O meu vai ser descafeinado, por favor.",
+      "category": "food",
+      "context": "Pedindo café sem cafeína"
+    },
+    {
+      "en": "Anything to drink with that?",
+      "pt": "Algo pra beber junto?",
+      "category": "food",
+      "context": "Pergunta padrão do atendente"
+    },
+    {
+      "en": "I'll skip dessert tonight.",
+      "pt": "Vou pular a sobremesa hoje.",
+      "category": "food",
+      "context": "Recusando sobremesa"
+    },
+    {
+      "en": "Save room for dessert!",
+      "pt": "Guarda espaço pra sobremesa!",
+      "category": "food",
+      "context": "Frase comum em refeição"
+    },
+    {
+      "en": "I've gotta watch what I eat.",
+      "pt": "Tenho que cuidar do que eu como.",
+      "category": "food",
+      "context": "'gotta' = have got to"
+    },
+    {
+      "en": "I'm trying to eat clean these days.",
+      "pt": "Tô tentando comer saudável esses dias.",
+      "category": "food",
+      "context": "'eat clean' = comer saudável"
+    },
+    {
+      "en": "Let's order a couple of appetizers.",
+      "pt": "Bora pedir umas entradinhas.",
+      "category": "food",
+      "context": "'appetizers' = entradas"
+    },
+    {
+      "en": "Could we get some bread to start?",
+      "pt": "Pode trazer um pão pra começar?",
+      "category": "food",
+      "context": "Pedindo couvert/entrada"
+    },
+    {
+      "en": "I'll just nibble on this.",
+      "pt": "Vou só beliscar isso.",
+      "category": "food",
+      "context": "'nibble' = comer pouquinho"
+    },
+    {
+      "en": "I'm craving sushi like crazy.",
+      "pt": "Tô com uma vontade louca de sushi.",
+      "category": "food",
+      "context": "'craving' = desejo de comer algo"
+    },
+    {
+      "en": "This place has the best tacos in town.",
+      "pt": "Esse lugar tem os melhores tacos da cidade.",
+      "category": "food",
+      "context": "Recomendando lugar"
+    },
+    {
+      "en": "Let's hit happy hour.",
+      "pt": "Bora pro happy hour.",
+      "category": "food",
+      "context": "Hora de drinks com desconto"
+    },
+    {
+      "en": "Can I get this boxed up?",
+      "pt": "Pode embalar isso pra eu levar?",
+      "category": "food",
+      "context": "Pedindo pra embrulhar a sobra"
+    },
+    {
+      "en": "I'll take a doggy bag.",
+      "pt": "Quero levar a sobra pra casa.",
+      "category": "food",
+      "context": "'doggy bag' = embalagem pras sobras"
+    },
+    {
+      "en": "Reservation for two at seven.",
+      "pt": "Reserva pra dois às sete.",
+      "category": "food",
+      "context": "Confirmando reserva"
+    },
+    {
+      "en": "How long's the wait?",
+      "pt": "Quanto tempo de espera?",
+      "category": "food",
+      "context": "Pergunta na entrada do restaurante"
+    },
+    {
+      "en": "Table for four, please.",
+      "pt": "Mesa pra quatro, por favor.",
+      "category": "food",
+      "context": "Pedindo mesa ao chegar"
+    },
+    {
+      "en": "I'll go halfsies on the appetizer.",
+      "pt": "Bora dividir a entrada meio a meio.",
+      "category": "food",
+      "context": "'go halfsies' = dividir 50/50"
+    },
+    {
+      "en": "Are you done with that?",
+      "pt": "Você já terminou isso?",
+      "category": "food",
+      "context": "Perguntando se já comeu tudo"
+    },
+    {
+      "en": "I'm gluten-free, by the way.",
+      "pt": "Aliás, eu não como glúten.",
+      "category": "food",
+      "context": "Avisando restrição de glúten"
+    },
+    {
+      "en": "This soup is bland — needs seasoning.",
+      "pt": "Essa sopa tá sem graça — precisa de tempero.",
+      "category": "food",
+      "context": "'bland' = sem sabor"
+    },
+    {
+      "en": "It tastes off — send it back.",
+      "pt": "Tá com gosto estranho — manda devolver.",
+      "category": "food",
+      "context": "'tastes off' = gosto estranho/estragado"
+    },
+    {
+      "en": "Compliments to the chef!",
+      "pt": "Parabéns ao chef!",
+      "category": "food",
+      "context": "Elogiando comida formalmente"
+    },
+    {
+      "en": "Let's grub — I'm hangry.",
+      "pt": "Bora comer — tô com fome e raiva.",
+      "category": "food",
+      "context": "'grub' = comer; 'hangry' = hungry+angry"
+    }
+  ]
+}

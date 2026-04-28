@@ -1,0 +1,604 @@
+{
+  "phrases": [
+    {
+      "en": "What's up?",
+      "pt": "E aí?",
+      "category": "greetings",
+      "context": "Cumprimento super casual entre amigos"
+    },
+    {
+      "en": "How's it goin'?",
+      "pt": "Como tá indo?",
+      "category": "greetings",
+      "context": "Forma falada de 'how's it going'"
+    },
+    {
+      "en": "Hey, what's good?",
+      "pt": "E aí, beleza?",
+      "category": "greetings",
+      "context": "Gíria comum entre jovens"
+    },
+    {
+      "en": "Sup, dude?",
+      "pt": "E aí, cara?",
+      "category": "greetings",
+      "context": "'Sup' é versão curta de 'what's up'"
+    },
+    {
+      "en": "Yo, what's poppin'?",
+      "pt": "E aí, qual é a boa?",
+      "category": "greetings",
+      "context": "Gíria moderna pra perguntar o que tá rolando"
+    },
+    {
+      "en": "Hey y'all!",
+      "pt": "E aí, galera!",
+      "category": "greetings",
+      "context": "'Y'all' é típico do sul dos EUA, virou nacional"
+    },
+    {
+      "en": "How ya doin'?",
+      "pt": "Como tu tá?",
+      "category": "greetings",
+      "context": "'Ya' = 'you' falado rápido"
+    },
+    {
+      "en": "What's the deal?",
+      "pt": "Qual é a parada?",
+      "category": "greetings",
+      "context": "Pergunta o que tá rolando"
+    },
+    {
+      "en": "Long time no see!",
+      "pt": "Quanto tempo!",
+      "category": "greetings",
+      "context": "Pra reencontros depois de muito tempo"
+    },
+    {
+      "en": "Hey stranger!",
+      "pt": "Olá, sumido!",
+      "category": "greetings",
+      "context": "Pra alguém que tá sumido faz tempo"
+    },
+    {
+      "en": "Catch you later!",
+      "pt": "Te vejo depois!",
+      "category": "greetings",
+      "context": "Despedida casual"
+    },
+    {
+      "en": "See ya!",
+      "pt": "Falou!",
+      "category": "greetings",
+      "context": "'Ya' é forma rápida de 'you'"
+    },
+    {
+      "en": "Take care!",
+      "pt": "Se cuida!",
+      "category": "greetings",
+      "context": "Despedida amigável"
+    },
+    {
+      "en": "Later, dude!",
+      "pt": "Falou, cara!",
+      "category": "greetings",
+      "context": "'Later' = 'see you later'"
+    },
+    {
+      "en": "Peace out!",
+      "pt": "Tô fora, valeu!",
+      "category": "greetings",
+      "context": "Despedida descolada"
+    },
+    {
+      "en": "Holla at me later.",
+      "pt": "Me dá um toque depois.",
+      "category": "greetings",
+      "context": "'Holla' = chamar/ligar"
+    },
+    {
+      "en": "I gotta run.",
+      "pt": "Tenho que correr.",
+      "category": "greetings",
+      "context": "'Gotta' = 'got to'"
+    },
+    {
+      "en": "I gotta bounce.",
+      "pt": "Tenho que vazar.",
+      "category": "greetings",
+      "context": "'Bounce' = ir embora"
+    },
+    {
+      "en": "I'm gonna head out.",
+      "pt": "Vou indo já.",
+      "category": "greetings",
+      "context": "'Gonna' = 'going to'"
+    },
+    {
+      "en": "I'm out!",
+      "pt": "Tô vazando!",
+      "category": "greetings",
+      "context": "Forma curta de 'I'm leaving'"
+    },
+    {
+      "en": "Alright, take it easy.",
+      "pt": "Beleza, fica suave.",
+      "category": "greetings",
+      "context": "Despedida tranquila"
+    },
+    {
+      "en": "Hit me up later!",
+      "pt": "Me chama depois!",
+      "category": "greetings",
+      "context": "'Hit up' = entrar em contato"
+    },
+    {
+      "en": "Mornin'!",
+      "pt": "Bom dia!",
+      "category": "greetings",
+      "context": "Forma curta e casual de 'good morning'"
+    },
+    {
+      "en": "Good mornin', sunshine!",
+      "pt": "Bom dia, raio de sol!",
+      "category": "greetings",
+      "context": "Cumprimento carinhoso pela manhã"
+    },
+    {
+      "en": "Howdy, partner!",
+      "pt": "E aí, parceiro!",
+      "category": "greetings",
+      "context": "Estilo cowboy/sulista, mas usado em tom de brincadeira"
+    },
+    {
+      "en": "What's new with ya?",
+      "pt": "Quais as novidades?",
+      "category": "greetings",
+      "context": "Small talk casual"
+    },
+    {
+      "en": "How's life treatin' ya?",
+      "pt": "Como a vida tá te tratando?",
+      "category": "greetings",
+      "context": "Pergunta como a pessoa tá indo na vida"
+    },
+    {
+      "en": "Long day, huh?",
+      "pt": "Dia longo, né?",
+      "category": "greetings",
+      "context": "Small talk no fim do dia"
+    },
+    {
+      "en": "How was your weekend?",
+      "pt": "Como foi seu fim de semana?",
+      "category": "greetings",
+      "context": "Small talk típico de segunda-feira"
+    },
+    {
+      "en": "Got any plans for the weekend?",
+      "pt": "Tem plano pro fim de semana?",
+      "category": "greetings",
+      "context": "Small talk de sexta"
+    },
+    {
+      "en": "Crazy weather, huh?",
+      "pt": "Tempo doido, né?",
+      "category": "greetings",
+      "context": "Small talk clássico sobre clima"
+    },
+    {
+      "en": "Can you believe this heat?",
+      "pt": "Dá pra acreditar nesse calor?",
+      "category": "greetings",
+      "context": "Small talk sobre o tempo"
+    },
+    {
+      "en": "It's freezin' out there!",
+      "pt": "Tá um frio danado lá fora!",
+      "category": "greetings",
+      "context": "'Freezin' = 'freezing' falado"
+    },
+    {
+      "en": "Nice to finally meet ya!",
+      "pt": "Que bom finalmente te conhecer!",
+      "category": "greetings",
+      "context": "Quando conhece alguém pessoalmente após muito tempo"
+    },
+    {
+      "en": "Pleased to meet ya.",
+      "pt": "Prazer em te conhecer.",
+      "category": "greetings",
+      "context": "Apresentação informal"
+    },
+    {
+      "en": "I've heard a lot about ya.",
+      "pt": "Já ouvi falar muito de você.",
+      "category": "greetings",
+      "context": "Quando conhece alguém pela primeira vez"
+    },
+    {
+      "en": "Come on in!",
+      "pt": "Entra aí!",
+      "category": "greetings",
+      "context": "Recebendo alguém em casa"
+    },
+    {
+      "en": "Make yourself at home.",
+      "pt": "Fica à vontade.",
+      "category": "greetings",
+      "context": "Convidando alguém a relaxar"
+    },
+    {
+      "en": "Wanna grab a coffee?",
+      "pt": "Quer pegar um café?",
+      "category": "greetings",
+      "context": "'Wanna' = 'want to'"
+    },
+    {
+      "en": "Wanna hang out later?",
+      "pt": "Quer sair depois?",
+      "category": "greetings",
+      "context": "'Hang out' = passar tempo junto"
+    },
+    {
+      "en": "You free tonight?",
+      "pt": "Tá livre hoje à noite?",
+      "category": "greetings",
+      "context": "Convite casual"
+    },
+    {
+      "en": "What're ya up to?",
+      "pt": "Que cê tá fazendo?",
+      "category": "greetings",
+      "context": "'Up to' = fazendo no momento"
+    },
+    {
+      "en": "Whatcha doin'?",
+      "pt": "Que cê tá fazendo aí?",
+      "category": "greetings",
+      "context": "Forma super falada de 'what are you doing'"
+    },
+    {
+      "en": "Not much, you?",
+      "pt": "Nada demais, e você?",
+      "category": "greetings",
+      "context": "Resposta padrão pra 'what's up'"
+    },
+    {
+      "en": "Same old, same old.",
+      "pt": "Mesma coisa de sempre.",
+      "category": "greetings",
+      "context": "Resposta quando nada mudou"
+    },
+    {
+      "en": "Just chillin'.",
+      "pt": "Só relaxando.",
+      "category": "greetings",
+      "context": "'Chillin' = 'chilling'"
+    },
+    {
+      "en": "I'm doin' alright.",
+      "pt": "Tô numa boa.",
+      "category": "greetings",
+      "context": "Resposta casual sobre como tá"
+    },
+    {
+      "en": "Can't complain.",
+      "pt": "Não posso reclamar.",
+      "category": "greetings",
+      "context": "Resposta otimista clássica"
+    },
+    {
+      "en": "Hangin' in there.",
+      "pt": "Levando a vida.",
+      "category": "greetings",
+      "context": "Quando tá meio difícil mas tocando"
+    },
+    {
+      "en": "Same to you!",
+      "pt": "Pra você também!",
+      "category": "greetings",
+      "context": "Devolvendo um cumprimento"
+    },
+    {
+      "en": "Right back at ya!",
+      "pt": "Igualmente!",
+      "category": "greetings",
+      "context": "Devolvendo elogio ou desejo"
+    },
+    {
+      "en": "Have a good one!",
+      "pt": "Tenha um bom dia!",
+      "category": "greetings",
+      "context": "Despedida genérica e amigável"
+    },
+    {
+      "en": "Have a great day!",
+      "pt": "Tenha um ótimo dia!",
+      "category": "greetings",
+      "context": "Despedida educada"
+    },
+    {
+      "en": "Y'all come back now!",
+      "pt": "Voltem sempre, hein!",
+      "category": "greetings",
+      "context": "Despedida sulista, super amigável"
+    },
+    {
+      "en": "Drop by anytime!",
+      "pt": "Aparece quando quiser!",
+      "category": "greetings",
+      "context": "'Drop by' = passar pra visitar"
+    },
+    {
+      "en": "Stop by whenever!",
+      "pt": "Passa aqui quando der!",
+      "category": "greetings",
+      "context": "'Stop by' = dar uma passada"
+    },
+    {
+      "en": "I'll swing by later.",
+      "pt": "Dou uma passada depois.",
+      "category": "greetings",
+      "context": "'Swing by' = passar rapidinho"
+    },
+    {
+      "en": "Lemme know when you get here.",
+      "pt": "Me avisa quando chegar.",
+      "category": "greetings",
+      "context": "'Lemme' = 'let me'"
+    },
+    {
+      "en": "Gimme a sec.",
+      "pt": "Me dá um segundo.",
+      "category": "greetings",
+      "context": "'Gimme' = 'give me'"
+    },
+    {
+      "en": "Dunno, you tell me.",
+      "pt": "Sei lá, me conta você.",
+      "category": "greetings",
+      "context": "'Dunno' = 'don't know'"
+    },
+    {
+      "en": "Yeah, I'm down.",
+      "pt": "É, tô dentro.",
+      "category": "greetings",
+      "context": "'Down' = topar algo"
+    },
+    {
+      "en": "Nah, I'm good.",
+      "pt": "Nah, tô de boa.",
+      "category": "greetings",
+      "context": "Recusa educada"
+    },
+    {
+      "en": "Yep, sounds good.",
+      "pt": "Isso, parece bom.",
+      "category": "greetings",
+      "context": "Confirmação casual"
+    },
+    {
+      "en": "Nope, not today.",
+      "pt": "Não, hoje não.",
+      "category": "greetings",
+      "context": "Negativa casual"
+    },
+    {
+      "en": "Hey, you got a sec?",
+      "pt": "Ei, tem um segundo?",
+      "category": "greetings",
+      "context": "Pedindo atenção rápida"
+    },
+    {
+      "en": "Are ya busy?",
+      "pt": "Cê tá ocupado?",
+      "category": "greetings",
+      "context": "Verificando se pode interromper"
+    },
+    {
+      "en": "Got a minute?",
+      "pt": "Tem um minuto?",
+      "category": "greetings",
+      "context": "Pedindo um momento da pessoa"
+    },
+    {
+      "en": "Sorry to bug ya.",
+      "pt": "Desculpa incomodar.",
+      "category": "greetings",
+      "context": "'Bug' = incomodar"
+    },
+    {
+      "en": "It's been ages!",
+      "pt": "Faz uma eternidade!",
+      "category": "greetings",
+      "context": "Reencontro depois de muito tempo"
+    },
+    {
+      "en": "Where ya been?",
+      "pt": "Cadê você?",
+      "category": "greetings",
+      "context": "Perguntando por alguém sumido"
+    },
+    {
+      "en": "Good seein' ya!",
+      "pt": "Bom te ver!",
+      "category": "greetings",
+      "context": "'Seein' = 'seeing' falado"
+    },
+    {
+      "en": "Nice runnin' into ya!",
+      "pt": "Que bom esbarrar com você!",
+      "category": "greetings",
+      "context": "Encontro casual na rua"
+    },
+    {
+      "en": "Fancy meetin' you here!",
+      "pt": "Olha quem tá aqui!",
+      "category": "greetings",
+      "context": "Surpresa em encontro casual"
+    },
+    {
+      "en": "Small world, huh?",
+      "pt": "Mundo pequeno, né?",
+      "category": "greetings",
+      "context": "Quando encontra conhecido inesperadamente"
+    },
+    {
+      "en": "Gotta head home.",
+      "pt": "Tenho que ir pra casa.",
+      "category": "greetings",
+      "context": "'Head home' = ir pra casa"
+    },
+    {
+      "en": "I'm gonna take off.",
+      "pt": "Vou indo nessa.",
+      "category": "greetings",
+      "context": "'Take off' = sair, ir embora"
+    },
+    {
+      "en": "Time to hit the road.",
+      "pt": "Hora de cair na estrada.",
+      "category": "greetings",
+      "context": "'Hit the road' = ir embora"
+    },
+    {
+      "en": "Catch ya on the flip side!",
+      "pt": "A gente se vê por aí!",
+      "category": "greetings",
+      "context": "Despedida vintage, ainda usada"
+    },
+    {
+      "en": "Talk to ya later!",
+      "pt": "Falamos depois!",
+      "category": "greetings",
+      "context": "Abrev. comum: TTYL"
+    },
+    {
+      "en": "Shoot me a text.",
+      "pt": "Me manda uma mensagem.",
+      "category": "greetings",
+      "context": "'Shoot' = mandar rapidinho"
+    },
+    {
+      "en": "Hit me up on insta.",
+      "pt": "Me chama no insta.",
+      "category": "greetings",
+      "context": "Forma moderna de combinar contato"
+    },
+    {
+      "en": "Y'all stay safe!",
+      "pt": "Se cuidem aí!",
+      "category": "greetings",
+      "context": "Despedida pra grupo"
+    },
+    {
+      "en": "Don't be a stranger!",
+      "pt": "Não some, hein!",
+      "category": "greetings",
+      "context": "Pedindo pra manter contato"
+    },
+    {
+      "en": "Keep in touch!",
+      "pt": "Mantém contato!",
+      "category": "greetings",
+      "context": "Despedida pedindo pra não sumir"
+    },
+    {
+      "en": "Tell the fam I said hi.",
+      "pt": "Manda um oi pra família.",
+      "category": "greetings",
+      "context": "'Fam' = 'family'"
+    },
+    {
+      "en": "Say hi to your folks.",
+      "pt": "Manda um oi pros seus pais.",
+      "category": "greetings",
+      "context": "'Folks' = pais/família"
+    },
+    {
+      "en": "Tell her I said what's up.",
+      "pt": "Fala pra ela que mandei um alô.",
+      "category": "greetings",
+      "context": "Mandando recado casual"
+    },
+    {
+      "en": "How's the fam?",
+      "pt": "Como tá a família?",
+      "category": "greetings",
+      "context": "Perguntando da família"
+    },
+    {
+      "en": "How's work treatin' ya?",
+      "pt": "Como o trabalho tá te tratando?",
+      "category": "greetings",
+      "context": "Small talk sobre trampo"
+    },
+    {
+      "en": "Workin' hard or hardly workin'?",
+      "pt": "Trabalhando muito ou só matando tempo?",
+      "category": "greetings",
+      "context": "Brincadeira clássica de small talk"
+    },
+    {
+      "en": "TGIF, am I right?",
+      "pt": "Sexta-feira, graças a Deus, né?",
+      "category": "greetings",
+      "context": "TGIF = 'Thank God It's Friday'"
+    },
+    {
+      "en": "Almost the weekend!",
+      "pt": "Quase fim de semana!",
+      "category": "greetings",
+      "context": "Small talk de quinta/sexta"
+    },
+    {
+      "en": "Mondays, huh?",
+      "pt": "Segundas, né?",
+      "category": "greetings",
+      "context": "Comiseração sobre segunda-feira"
+    },
+    {
+      "en": "Hope ya have a good night!",
+      "pt": "Boa noite pra você!",
+      "category": "greetings",
+      "context": "Despedida ao fim do dia"
+    },
+    {
+      "en": "Sleep tight!",
+      "pt": "Durma bem!",
+      "category": "greetings",
+      "context": "Boa noite carinhoso"
+    },
+    {
+      "en": "Catch some Z's!",
+      "pt": "Vai dormir aí!",
+      "category": "greetings",
+      "context": "'Z's' = soneca/sono"
+    },
+    {
+      "en": "G'night, y'all!",
+      "pt": "Boa noite, galera!",
+      "category": "greetings",
+      "context": "'G'night' = 'good night'"
+    },
+    {
+      "en": "It ain't no big deal.",
+      "pt": "Não é grande coisa.",
+      "category": "greetings",
+      "context": "'Ain't' = não é (informal)"
+    },
+    {
+      "en": "I'd love to catch up soon.",
+      "pt": "Adoraria colocar o papo em dia logo.",
+      "category": "greetings",
+      "context": "'I'd' = 'I would'; 'catch up' = pôr em dia"
+    },
+    {
+      "en": "We oughta hang out sometime.",
+      "pt": "A gente devia sair qualquer hora.",
+      "category": "greetings",
+      "context": "'Oughta' = 'ought to'"
+    }
+  ]
+}

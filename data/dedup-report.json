@@ -1,0 +1,142 @@
+{
+  "duplicates_to_remove": [
+    {
+      "id": 76,
+      "en": "I'm gonna take off.",
+      "duplicate_of": 19,
+      "reason": "variação trivial de 'I'm gonna head out' — 'take off' e 'head out' são sinônimos diretos para sair"
+    },
+    {
+      "id": 51,
+      "en": "Right back at ya!",
+      "duplicate_of": 50,
+      "reason": "variação trivial de 'Same to you!' — mesma resposta de retribuição"
+    },
+    {
+      "id": 53,
+      "en": "Have a great day!",
+      "duplicate_of": 52,
+      "reason": "variação trivial de 'Have a good one!' — mesma despedida educada genérica"
+    },
+    {
+      "id": 56,
+      "en": "Stop by whenever!",
+      "duplicate_of": 55,
+      "reason": "variação trivial de 'Drop by anytime!' — mesmo convite para visitar a qualquer hora"
+    },
+    {
+      "id": 67,
+      "en": "Got a minute?",
+      "duplicate_of": 65,
+      "reason": "variação trivial de 'Hey, you got a sec?' — mesmo pedido de tempo rápido"
+    },
+    {
+      "id": 124,
+      "en": "Gimme a sec, I'm coming.",
+      "duplicate_of": 59,
+      "reason": "variação trivial de 'Gimme a sec' — apenas adiciona 'I'm coming' a uma expressão já presente"
+    },
+    {
+      "id": 169,
+      "en": "Just shoot me a text.",
+      "duplicate_of": 80,
+      "reason": "variação trivial de 'Shoot me a text' — apenas adiciona 'just'"
+    },
+    {
+      "id": 372,
+      "en": "I'll have the same, please.",
+      "duplicate_of": 353,
+      "reason": "variação trivial de 'I'll have what she's having' — mesmo pedido de repetir a escolha de outra pessoa"
+    },
+    {
+      "id": 390,
+      "en": "I'll take a doggy bag.",
+      "duplicate_of": 389,
+      "reason": "variação trivial de 'Can I get this boxed up?' — mesma ação de levar restos pra casa"
+    },
+    {
+      "id": 569,
+      "en": "Where are the dressing rooms?",
+      "duplicate_of": 505,
+      "reason": "variação trivial de 'Where's the fitting room?' — 'fitting room' e 'dressing room' são sinônimos diretos"
+    },
+    {
+      "id": 606,
+      "en": "I'm pumped about this.",
+      "duplicate_of": 601,
+      "reason": "variação trivial de 'I'm so stoked for the trip' — 'pumped' e 'stoked' são sinônimos diretos para animação"
+    },
+    {
+      "id": 624,
+      "en": "I'm psyched about the show.",
+      "duplicate_of": 623,
+      "reason": "variação trivial de 'I'm hyped, can't wait!' — 'hyped' e 'psyched' são sinônimos diretos"
+    },
+    {
+      "id": 652,
+      "en": "I'm vibing with this song.",
+      "duplicate_of": 174,
+      "reason": "variação trivial de 'I'm vibin' with this song' — apenas diferença de spelling/contração"
+    },
+    {
+      "id": 666,
+      "en": "I'm losing my mind.",
+      "duplicate_of": 626,
+      "reason": "variação trivial de 'I'm gonna lose it' — 'losing my mind' e 'lose it' são sinônimos diretos"
+    },
+    {
+      "id": 697,
+      "en": "I'm dying, that's so funny!",
+      "duplicate_of": 144,
+      "reason": "variação trivial de 'I'm dead, that's hilarious' — 'dying'/'dead' e 'funny'/'hilarious' são sinônimos diretos"
+    },
+    {
+      "id": 718,
+      "en": "Want me to help you out?",
+      "duplicate_of": 717,
+      "reason": "variação trivial de 'Need a hand?' — mesma oferta de ajuda casual"
+    },
+    {
+      "id": 719,
+      "en": "Let me give you a hand with that.",
+      "duplicate_of": 717,
+      "reason": "variação trivial de 'Need a hand?' — mesma oferta de ajuda usando 'a hand'"
+    },
+    {
+      "id": 759,
+      "en": "Sorry, could you repeat that?",
+      "duplicate_of": 249,
+      "reason": "variação trivial de 'Sorry, can you repeat that?' — apenas troca 'can' por 'could'"
+    },
+    {
+      "id": 786,
+      "en": "Is there an ATM around here?",
+      "duplicate_of": 493,
+      "reason": "variação trivial de 'Where's the nearest ATM?' — mesma pergunta sobre localizar caixa eletrônico"
+    },
+    {
+      "id": 795,
+      "en": "I'm here if you need a hand.",
+      "duplicate_of": 794,
+      "reason": "variação trivial de 'Just let me know if you need anything' — mesma oferta passiva de ajuda"
+    },
+    {
+      "id": 799,
+      "en": "Shoot me a text when you get there.",
+      "duplicate_of": 80,
+      "reason": "variação trivial de 'Shoot me a text' — apenas adiciona 'when you get there'"
+    },
+    {
+      "id": 872,
+      "en": "I'll CC you on it.",
+      "duplicate_of": 235,
+      "reason": "variação trivial de 'I'll cc you on the email' — mesma frase com pequena diferença de pronome"
+    },
+    {
+      "id": 349,
+      "en": "I'm famished — feed me!",
+      "duplicate_of": 301,
+      "reason": "variação trivial de 'I'm starving — let's grab a bite' — 'famished' e 'starving' são sinônimos diretos"
+    }
+  ]
+}

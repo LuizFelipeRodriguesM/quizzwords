@@ -1,0 +1,6859 @@
+{
+  "phrases": [
+    {
+      "id": 1,
+      "en": "What's up?",
+      "pt": "E aí?",
+      "category": "greetings",
+      "context": "Cumprimento super casual entre amigos"
+    },
+    {
+      "id": 2,
+      "en": "How's it goin'?",
+      "pt": "Como tá indo?",
+      "category": "greetings",
+      "context": "Forma falada de 'how's it going'"
+    },
+    {
+      "id": 3,
+      "en": "Hey, what's good?",
+      "pt": "E aí, beleza?",
+      "category": "greetings",
+      "context": "Gíria comum entre jovens"
+    },
+    {
+      "id": 4,
+      "en": "Sup, dude?",
+      "pt": "E aí, cara?",
+      "category": "greetings",
+      "context": "'Sup' é versão curta de 'what's up'"
+    },
+    {
+      "id": 5,
+      "en": "Yo, what's poppin'?",
+      "pt": "E aí, qual é a boa?",
+      "category": "greetings",
+      "context": "Gíria moderna pra perguntar o que tá rolando"
+    },
+    {
+      "id": 6,
+      "en": "Hey y'all!",
+      "pt": "E aí, galera!",
+      "category": "greetings",
+      "context": "'Y'all' é típico do sul dos EUA, virou nacional"
+    },
+    {
+      "id": 7,
+      "en": "How ya doin'?",
+      "pt": "Como tu tá?",
+      "category": "greetings",
+      "context": "'Ya' = 'you' falado rápido"
+    },
+    {
+      "id": 8,
+      "en": "What's the deal?",
+      "pt": "Qual é a parada?",
+      "category": "greetings",
+      "context": "Pergunta o que tá rolando"
+    },
+    {
+      "id": 9,
+      "en": "Long time no see!",
+      "pt": "Quanto tempo!",
+      "category": "greetings",
+      "context": "Pra reencontros depois de muito tempo"
+    },
+    {
+      "id": 10,
+      "en": "Hey stranger!",
+      "pt": "Olá, sumido!",
+      "category": "greetings",
+      "context": "Pra alguém que tá sumido faz tempo"
+    },
+    {
+      "id": 11,
+      "en": "Catch you later!",
+      "pt": "Te vejo depois!",
+      "category": "greetings",
+      "context": "Despedida casual"
+    },
+    {
+      "id": 12,
+      "en": "See ya!",
+      "pt": "Falou!",
+      "category": "greetings",
+      "context": "'Ya' é forma rápida de 'you'"
+    },
+    {
+      "id": 13,
+      "en": "Take care!",
+      "pt": "Se cuida!",
+      "category": "greetings",
+      "context": "Despedida amigável"
+    },
+    {
+      "id": 14,
+      "en": "Later, dude!",
+      "pt": "Falou, cara!",
+      "category": "greetings",
+      "context": "'Later' = 'see you later'"
+    },
+    {
+      "id": 15,
+      "en": "Peace out!",
+      "pt": "Tô fora, valeu!",
+      "category": "greetings",
+      "context": "Despedida descolada"
+    },
+    {
+      "id": 16,
+      "en": "Holla at me later.",
+      "pt": "Me dá um toque depois.",
+      "category": "greetings",
+      "context": "'Holla' = chamar/ligar"
+    },
+    {
+      "id": 17,
+      "en": "I gotta run.",
+      "pt": "Tenho que correr (sair).",
+      "category": "greetings",
+      "context": "'Gotta run' = preciso ir embora (apressado), não correr literalmente"
+    },
+    {
+      "id": 18,
+      "en": "I gotta bounce.",
+      "pt": "Tenho que vazar.",
+      "category": "greetings",
+      "context": "'Bounce' = ir embora"
+    },
+    {
+      "id": 19,
+      "en": "I'm gonna head out.",
+      "pt": "Vou indo já.",
+      "category": "greetings",
+      "context": "'Gonna' = 'going to'"
+    },
+    {
+      "id": 20,
+      "en": "I'm out!",
+      "pt": "Tô vazando!",
+      "category": "greetings",
+      "context": "Forma curta de 'I'm leaving'"
+    },
+    {
+      "id": 21,
+      "en": "Alright, take it easy.",
+      "pt": "Beleza, fica suave.",
+      "category": "greetings",
+      "context": "Despedida tranquila"
+    },
+    {
+      "id": 22,
+      "en": "Hit me up later!",
+      "pt": "Me chama depois!",
+      "category": "greetings",
+      "context": "'Hit up' = entrar em contato"
+    },
+    {
+      "id": 23,
+      "en": "Mornin'!",
+      "pt": "Bom dia!",
+      "category": "greetings",
+      "context": "Forma curta e casual de 'good morning'"
+    },
+    {
+      "id": 24,
+      "en": "Good mornin', sunshine!",
+      "pt": "Bom dia, raio de sol!",
+      "category": "greetings",
+      "context": "Cumprimento carinhoso pela manhã"
+    },
+    {
+      "id": 25,
+      "en": "Howdy, partner!",
+      "pt": "E aí, parceiro!",
+      "category": "greetings",
+      "context": "Estilo cowboy/sulista, mas usado em tom de brincadeira"
+    },
+    {
+      "id": 26,
+      "en": "What's new with ya?",
+      "pt": "Quais as novidades?",
+      "category": "greetings",
+      "context": "Small talk casual"
+    },
+    {
+      "id": 27,
+      "en": "How's life treatin' ya?",
+      "pt": "Como a vida tá te tratando?",
+      "category": "greetings",
+      "context": "Pergunta como a pessoa tá indo na vida"
+    },
+    {
+      "id": 28,
+      "en": "Long day, huh?",
+      "pt": "Dia longo, né?",
+      "category": "greetings",
+      "context": "Small talk no fim do dia"
+    },
+    {
+      "id": 29,
+      "en": "How was your weekend?",
+      "pt": "Como foi seu fim de semana?",
+      "category": "greetings",
+      "context": "Small talk típico de segunda-feira"
+    },
+    {
+      "id": 30,
+      "en": "Got any plans for the weekend?",
+      "pt": "Tem plano pro fim de semana?",
+      "category": "greetings",
+      "context": "Small talk de sexta"
+    },
+    {
+      "id": 31,
+      "en": "Crazy weather, huh?",
+      "pt": "Tempo doido, né?",
+      "category": "greetings",
+      "context": "Small talk clássico sobre clima"
+    },
+    {
+      "id": 32,
+      "en": "Can you believe this heat?",
+      "pt": "Dá pra acreditar nesse calor?",
+      "category": "greetings",
+      "context": "Small talk sobre o tempo"
+    },
+    {
+      "id": 33,
+      "en": "It's freezin' out there!",
+      "pt": "Tá um frio danado lá fora!",
+      "category": "greetings",
+      "context": "'Freezin' = 'freezing' falado"
+    },
+    {
+      "id": 34,
+      "en": "Nice to finally meet ya!",
+      "pt": "Que bom finalmente te conhecer!",
+      "category": "greetings",
+      "context": "Quando conhece alguém pessoalmente após muito tempo"
+    },
+    {
+      "id": 35,
+      "en": "Pleased to meet ya.",
+      "pt": "Prazer em te conhecer.",
+      "category": "greetings",
+      "context": "Apresentação informal"
+    },
+    {
+      "id": 36,
+      "en": "I've heard a lot about ya.",
+      "pt": "Já ouvi falar muito de você.",
+      "category": "greetings",
+      "context": "Quando conhece alguém pela primeira vez"
+    },
+    {
+      "id": 37,
+      "en": "Come on in!",
+      "pt": "Entra aí!",
+      "category": "greetings",
+      "context": "Recebendo alguém em casa"
+    },
+    {
+      "id": 38,
+      "en": "Make yourself at home.",
+      "pt": "Fica à vontade.",
+      "category": "greetings",
+      "context": "Convidando alguém a relaxar"
+    },
+    {
+      "id": 39,
+      "en": "Wanna grab a coffee?",
+      "pt": "Quer pegar um café?",
+      "category": "greetings",
+      "context": "'Wanna' = 'want to'"
+    },
+    {
+      "id": 40,
+      "en": "Wanna hang out later?",
+      "pt": "Quer sair depois?",
+      "category": "greetings",
+      "context": "'Hang out' = passar tempo junto"
+    },
+    {
+      "id": 41,
+      "en": "You free tonight?",
+      "pt": "Tá livre hoje à noite?",
+      "category": "greetings",
+      "context": "Convite casual"
+    },
+    {
+      "id": 42,
+      "en": "What're ya up to?",
+      "pt": "Que cê tá fazendo?",
+      "category": "greetings",
+      "context": "'Up to' = fazendo no momento"
+    },
+    {
+      "id": 43,
+      "en": "Whatcha doin'?",
+      "pt": "Que cê tá fazendo aí?",
+      "category": "greetings",
+      "context": "Forma super falada de 'what are you doing'"
+    },
+    {
+      "id": 44,
+      "en": "Not much, you?",
+      "pt": "Nada demais, e você?",
+      "category": "greetings",
+      "context": "Resposta padrão pra 'what's up'"
+    },
+    {
+      "id": 45,
+      "en": "Same old, same old.",
+      "pt": "Mesma coisa de sempre.",
+      "category": "greetings",
+      "context": "Resposta quando nada mudou"
+    },
+    {
+      "id": 46,
+      "en": "Just chillin'.",
+      "pt": "Só relaxando.",
+      "category": "greetings",
+      "context": "'Chillin' = 'chilling'"
+    },
+    {
+      "id": 47,
+      "en": "I'm doin' alright.",
+      "pt": "Tô numa boa.",
+      "category": "greetings",
+      "context": "Resposta casual sobre como tá"
+    },
+    {
+      "id": 48,
+      "en": "Can't complain.",
+      "pt": "Não posso reclamar.",
+      "category": "greetings",
+      "context": "Resposta otimista clássica"
+    },
+    {
+      "id": 49,
+      "en": "Hangin' in there.",
+      "pt": "Levando a vida.",
+      "category": "greetings",
+      "context": "Quando tá meio difícil mas tocando"
+    },
+    {
+      "id": 50,
+      "en": "Same to you!",
+      "pt": "Pra você também!",
+      "category": "greetings",
+      "context": "Devolvendo um cumprimento"
+    },
+    {
+      "id": 51,
+      "en": "Have a good one!",
+      "pt": "Tenha um bom dia!",
+      "category": "greetings",
+      "context": "Despedida genérica e amigável"
+    },
+    {
+      "id": 52,
+      "en": "Y'all come back now!",
+      "pt": "Voltem sempre, hein!",
+      "category": "greetings",
+      "context": "Despedida sulista, super amigável"
+    },
+    {
+      "id": 53,
+      "en": "Drop by anytime!",
+      "pt": "Aparece quando quiser!",
+      "category": "greetings",
+      "context": "'Drop by' = passar pra visitar"
+    },
+    {
+      "id": 54,
+      "en": "I'll swing by later.",
+      "pt": "Dou uma passada depois.",
+      "category": "greetings",
+      "context": "'Swing by' = passar rapidinho"
+    },
+    {
+      "id": 55,
+      "en": "Lemme know when you get here.",
+      "pt": "Me avisa quando chegar.",
+      "category": "greetings",
+      "context": "'Lemme' = 'let me'"
+    },
+    {
+      "id": 56,
+      "en": "Gimme a sec.",
+      "pt": "Me dá um segundo.",
+      "category": "greetings",
+      "context": "'Gimme' = 'give me'"
+    },
+    {
+      "id": 57,
+      "en": "Dunno, you tell me.",
+      "pt": "Sei lá, me conta você.",
+      "category": "greetings",
+      "context": "'Dunno' = 'don't know'"
+    },
+    {
+      "id": 58,
+      "en": "Yeah, I'm down.",
+      "pt": "É, tô dentro.",
+      "category": "greetings",
+      "context": "'Down' = topar algo"
+    },
+    {
+      "id": 59,
+      "en": "Nah, I'm good.",
+      "pt": "Nah, tô de boa.",
+      "category": "greetings",
+      "context": "Recusa educada"
+    },
+    {
+      "id": 60,
+      "en": "Yep, sounds good.",
+      "pt": "Isso, parece bom.",
+      "category": "greetings",
+      "context": "Confirmação casual"
+    },
+    {
+      "id": 61,
+      "en": "Nope, not today.",
+      "pt": "Não, hoje não.",
+      "category": "greetings",
+      "context": "Negativa casual"
+    },
+    {
+      "id": 62,
+      "en": "Hey, you got a sec?",
+      "pt": "Ei, tem um segundo?",
+      "category": "greetings",
+      "context": "Pedindo atenção rápida"
+    },
+    {
+      "id": 63,
+      "en": "Are ya busy?",
+      "pt": "Cê tá ocupado?",
+      "category": "greetings",
+      "context": "Verificando se pode interromper"
+    },
+    {
+      "id": 64,
+      "en": "Sorry to bug ya.",
+      "pt": "Desculpa incomodar.",
+      "category": "greetings",
+      "context": "'Bug' = incomodar"
+    },
+    {
+      "id": 65,
+      "en": "It's been ages!",
+      "pt": "Faz uma eternidade!",
+      "category": "greetings",
+      "context": "Reencontro depois de muito tempo"
+    },
+    {
+      "id": 66,
+      "en": "Where ya been?",
+      "pt": "Cadê você?",
+      "category": "greetings",
+      "context": "Perguntando por alguém sumido"
+    },
+    {
+      "id": 67,
+      "en": "Good seein' ya!",
+      "pt": "Bom te ver!",
+      "category": "greetings",
+      "context": "'Seein' = 'seeing' falado"
+    },
+    {
+      "id": 68,
+      "en": "Nice runnin' into ya!",
+      "pt": "Que bom esbarrar com você!",
+      "category": "greetings",
+      "context": "Encontro casual na rua"
+    },
+    {
+      "id": 69,
+      "en": "Fancy meetin' you here!",
+      "pt": "Olha quem tá aqui!",
+      "category": "greetings",
+      "context": "Surpresa em encontro casual"
+    },
+    {
+      "id": 70,
+      "en": "Small world, huh?",
+      "pt": "Mundo pequeno, né?",
+      "category": "greetings",
+      "context": "Quando encontra conhecido inesperadamente"
+    },
+    {
+      "id": 71,
+      "en": "Gotta head home.",
+      "pt": "Tenho que ir pra casa.",
+      "category": "greetings",
+      "context": "'Head home' = ir pra casa"
+    },
+    {
+      "id": 72,
+      "en": "Time to hit the road.",
+      "pt": "Hora de cair na estrada.",
+      "category": "greetings",
+      "context": "'Hit the road' = ir embora"
+    },
+    {
+      "id": 73,
+      "en": "Catch ya on the flip side!",
+      "pt": "A gente se vê por aí!",
+      "category": "greetings",
+      "context": "Despedida vintage, ainda usada"
+    },
+    {
+      "id": 74,
+      "en": "Talk to ya later!",
+      "pt": "Falamos depois!",
+      "category": "greetings",
+      "context": "Abrev. comum: TTYL"
+    },
+    {
+      "id": 75,
+      "en": "Shoot me a text.",
+      "pt": "Me manda uma mensagem.",
+      "category": "greetings",
+      "context": "'Shoot' = mandar rapidinho"
+    },
+    {
+      "id": 76,
+      "en": "Hit me up on insta.",
+      "pt": "Me chama no insta.",
+      "category": "greetings",
+      "context": "Forma moderna de combinar contato"
+    },
+    {
+      "id": 77,
+      "en": "Y'all stay safe!",
+      "pt": "Se cuidem aí!",
+      "category": "greetings",
+      "context": "Despedida pra grupo"
+    },
+    {
+      "id": 78,
+      "en": "Don't be a stranger!",
+      "pt": "Não some, hein!",
+      "category": "greetings",
+      "context": "Pedindo pra manter contato"
+    },
+    {
+      "id": 79,
+      "en": "Keep in touch!",
+      "pt": "Mantém contato!",
+      "category": "greetings",
+      "context": "Despedida pedindo pra não sumir"
+    },
+    {
+      "id": 80,
+      "en": "Tell the fam I said hi.",
+      "pt": "Manda um oi pra família.",
+      "category": "greetings",
+      "context": "'Fam' = 'family'"
+    },
+    {
+      "id": 81,
+      "en": "Say hi to your folks.",
+      "pt": "Manda um oi pros seus pais.",
+      "category": "greetings",
+      "context": "'Folks' = pais/família"
+    },
+    {
+      "id": 82,
+      "en": "Tell her I said what's up.",
+      "pt": "Fala pra ela que mandei um alô.",
+      "category": "greetings",
+      "context": "Mandando recado casual"
+    },
+    {
+      "id": 83,
+      "en": "How's the fam?",
+      "pt": "Como tá a família?",
+      "category": "greetings",
+      "context": "Perguntando da família"
+    },
+    {
+      "id": 84,
+      "en": "How's work treatin' ya?",
+      "pt": "Como o trabalho tá te tratando?",
+      "category": "greetings",
+      "context": "Small talk sobre trampo"
+    },
+    {
+      "id": 85,
+      "en": "Workin' hard or hardly workin'?",
+      "pt": "Trabalhando muito ou só matando tempo?",
+      "category": "greetings",
+      "context": "Brincadeira clássica de small talk"
+    },
+    {
+      "id": 86,
+      "en": "TGIF, am I right?",
+      "pt": "Sexta-feira, graças a Deus, né?",
+      "category": "greetings",
+      "context": "TGIF = 'Thank God It's Friday'"
+    },
+    {
+      "id": 87,
+      "en": "Almost the weekend!",
+      "pt": "Quase fim de semana!",
+      "category": "greetings",
+      "context": "Small talk de quinta/sexta"
+    },
+    {
+      "id": 88,
+      "en": "Mondays, huh?",
+      "pt": "Segundas, né?",
+      "category": "greetings",
+      "context": "Comiseração sobre segunda-feira"
+    },
+    {
+      "id": 89,
+      "en": "Hope ya have a good night!",
+      "pt": "Boa noite pra você!",
+      "category": "greetings",
+      "context": "Despedida ao fim do dia"
+    },
+    {
+      "id": 90,
+      "en": "Sleep tight!",
+      "pt": "Durma bem!",
+      "category": "greetings",
+      "context": "Boa noite carinhoso"
+    },
+    {
+      "id": 91,
+      "en": "Catch some Z's!",
+      "pt": "Vai dormir aí!",
+      "category": "greetings",
+      "context": "'Z's' = soneca/sono"
+    },
+    {
+      "id": 92,
+      "en": "G'night, y'all!",
+      "pt": "Boa noite, galera!",
+      "category": "greetings",
+      "context": "'G'night' = 'good night'"
+    },
+    {
+      "id": 93,
+      "en": "It ain't no big deal.",
+      "pt": "Não é grande coisa.",
+      "category": "greetings",
+      "context": "'Ain't' = não é (informal)"
+    },
+    {
+      "id": 94,
+      "en": "I'd love to catch up soon.",
+      "pt": "Adoraria colocar o papo em dia logo.",
+      "category": "greetings",
+      "context": "'I'd' = 'I would'; 'catch up' = pôr em dia"
+    },
+    {
+      "id": 95,
+      "en": "We oughta hang out sometime.",
+      "pt": "A gente devia sair qualquer hora.",
+      "category": "greetings",
+      "context": "'Oughta' = 'ought to'"
+    },
+    {
+      "id": 96,
+      "en": "No cap, that movie was lit.",
+      "pt": "Sem mentira, esse filme foi sensacional.",
+      "category": "casual",
+      "context": "'No cap' = sem mentir; 'lit' = muito bom"
+    },
+    {
+      "id": 97,
+      "en": "I'm tryna chill tonight.",
+      "pt": "Tô tentando relaxar hoje à noite.",
+      "category": "casual",
+      "context": "'tryna' = trying to (forma falada)"
+    },
+    {
+      "id": 98,
+      "en": "Bro, you gotta see this.",
+      "pt": "Mano, você precisa ver isso.",
+      "category": "casual",
+      "context": "'gotta' = got to (precisa)"
+    },
+    {
+      "id": 99,
+      "en": "Wanna grab some food later?",
+      "pt": "Quer pegar uma comida mais tarde?",
+      "category": "casual",
+      "context": "'wanna' = want to"
+    },
+    {
+      "id": 100,
+      "en": "Dude, that party was insane.",
+      "pt": "Cara, aquela festa foi insana.",
+      "category": "casual"
+    },
+    {
+      "id": 101,
+      "en": "I'm deadass not going.",
+      "pt": "Eu juro que não vou.",
+      "category": "casual",
+      "context": "'deadass' = falando sério, juro"
+    },
+    {
+      "id": 102,
+      "en": "That's kinda sus, ngl.",
+      "pt": "Isso é meio suspeito, pra ser sincero.",
+      "category": "casual",
+      "context": "'sus' = suspicious; 'ngl' = not gonna lie"
+    },
+    {
+      "id": 103,
+      "en": "Lowkey, I'm down for it.",
+      "pt": "Sinceramente, tô de boa pra isso.",
+      "category": "casual",
+      "context": "'lowkey' = na real, meio que; 'down' = topar"
+    },
+    {
+      "id": 104,
+      "en": "Bet, see you at eight.",
+      "pt": "Fechou, te vejo às oito.",
+      "category": "casual",
+      "context": "'bet' = combinado, fechou"
+    },
+    {
+      "id": 105,
+      "en": "Nah, I ain't feeling it.",
+      "pt": "Nada, não tô a fim.",
+      "category": "casual"
+    },
+    {
+      "id": 106,
+      "en": "Lemme tell you what happened.",
+      "pt": "Deixa eu te contar o que rolou.",
+      "category": "casual",
+      "context": "'lemme' = let me"
+    },
+    {
+      "id": 107,
+      "en": "Y'all are crazy, fr.",
+      "pt": "Vocês são loucos, sério.",
+      "category": "casual",
+      "context": "'y'all' = you all; 'fr' = for real"
+    },
+    {
+      "id": 108,
+      "en": "I dunno, man, sounds sketchy.",
+      "pt": "Sei lá, cara, parece estranho.",
+      "category": "casual",
+      "context": "'dunno' = don't know"
+    },
+    {
+      "id": 109,
+      "en": "Stop messing around and focus.",
+      "pt": "Para de palhaçada e foca.",
+      "category": "casual",
+      "context": "'mess around' = bagunçar, palhaçar"
+    },
+    {
+      "id": 110,
+      "en": "She's gonna freak out, dude.",
+      "pt": "Ela vai pirar, mano.",
+      "category": "casual",
+      "context": "'freak out' = pirar, surtar"
+    },
+    {
+      "id": 111,
+      "en": "Let's just hang out at my place.",
+      "pt": "Vamo só ficar na minha casa.",
+      "category": "casual",
+      "context": "'hang out' = passar tempo junto"
+    },
+    {
+      "id": 112,
+      "en": "Bruh, that's hella expensive.",
+      "pt": "Mano, isso é caro pra caramba.",
+      "category": "casual",
+      "context": "'hella' = muito (gíria da Califórnia)"
+    },
+    {
+      "id": 113,
+      "en": "I'm finna head out soon.",
+      "pt": "Tô prestes a ir embora logo.",
+      "category": "casual",
+      "context": "'finna' = fixing to (prestes a)"
+    },
+    {
+      "id": 114,
+      "en": "That dude is straight up weird.",
+      "pt": "Esse cara é estranho mesmo.",
+      "category": "casual",
+      "context": "'straight up' = direto, sem rodeios"
+    },
+    {
+      "id": 115,
+      "en": "We were vibing all night.",
+      "pt": "A gente curtiu a noite toda.",
+      "category": "casual",
+      "context": "'vibing' = curtindo, na vibe"
+    },
+    {
+      "id": 116,
+      "en": "Tbh, I forgot we had plans.",
+      "pt": "Pra ser sincero, esqueci que a gente tinha plano.",
+      "category": "casual",
+      "context": "'tbh' = to be honest"
+    },
+    {
+      "id": 117,
+      "en": "Yo, did you see her post?",
+      "pt": "Ei, viu o post dela?",
+      "category": "casual",
+      "context": "'yo' = chamando atenção, ei"
+    },
+    {
+      "id": 118,
+      "en": "I'm so done with this guy.",
+      "pt": "Tô de saco cheio desse cara.",
+      "category": "casual"
+    },
+    {
+      "id": 119,
+      "en": "She lowkey has a crush on him.",
+      "pt": "Ela meio que tá afim dele.",
+      "category": "casual",
+      "context": "'crush' = paixonite"
+    },
+    {
+      "id": 120,
+      "en": "That's straight fire, bro.",
+      "pt": "Isso é sensacional, mano.",
+      "category": "casual",
+      "context": "'fire' = muito bom"
+    },
+    {
+      "id": 121,
+      "en": "He totally ghosted me.",
+      "pt": "Ele me deu um perdido total.",
+      "category": "casual",
+      "context": "'ghosted' = sumiu, deu perdido"
+    },
+    {
+      "id": 122,
+      "en": "Cuz I said so, that's why.",
+      "pt": "Porque eu falei, por isso.",
+      "category": "casual",
+      "context": "'cuz' = because"
+    },
+    {
+      "id": 123,
+      "en": "We're gonna be late again.",
+      "pt": "A gente vai se atrasar de novo.",
+      "category": "casual",
+      "context": "'gonna' = going to"
+    },
+    {
+      "id": 124,
+      "en": "Don't be such a flake.",
+      "pt": "Não seja de dar bolo assim.",
+      "category": "casual",
+      "context": "'flake' = pessoa que sempre cancela compromissos / dá bolo"
+    },
+    {
+      "id": 125,
+      "en": "I'm tryna make it work.",
+      "pt": "Tô tentando fazer dar certo.",
+      "category": "casual"
+    },
+    {
+      "id": 126,
+      "en": "He's been acting kinda shady.",
+      "pt": "Ele tá agindo meio estranho.",
+      "category": "casual",
+      "context": "'shady' = suspeito, mal-intencionado"
+    },
+    {
+      "id": 127,
+      "en": "Highkey miss those days.",
+      "pt": "Sinto muita falta daqueles dias.",
+      "category": "casual",
+      "context": "'highkey' = abertamente, muito (oposto de lowkey)"
+    },
+    {
+      "id": 128,
+      "en": "Yeah, nah, I can't tonight.",
+      "pt": "É, não rola hoje à noite.",
+      "category": "casual",
+      "context": "'yeah nah' = jeito casual de dizer não"
+    },
+    {
+      "id": 129,
+      "en": "She's the one who spilled the tea.",
+      "pt": "Foi ela que entregou a fofoca.",
+      "category": "casual",
+      "context": "'spill the tea' = soltar a fofoca"
+    },
+    {
+      "id": 130,
+      "en": "That joke was sending me, bro.",
+      "pt": "Essa piada me matou, mano.",
+      "category": "casual",
+      "context": "'sending me' = me matando de rir"
+    },
+    {
+      "id": 131,
+      "en": "We had a whole vibe going.",
+      "pt": "A gente tava num clima muito bom.",
+      "category": "casual",
+      "context": "'a whole vibe going' = um climão rolando entre o casal/grupo"
+    },
+    {
+      "id": 132,
+      "en": "I'm shook, dude.",
+      "pt": "Tô em choque, cara.",
+      "category": "casual",
+      "context": "'shook' = chocado, abalado"
+    },
+    {
+      "id": 133,
+      "en": "Stop tripping, it's fine.",
+      "pt": "Para de surtar, tá tudo bem.",
+      "category": "casual",
+      "context": "'tripping' = surtando, exagerando"
+    },
+    {
+      "id": 134,
+      "en": "Wanna come over and chill?",
+      "pt": "Quer vir aqui e relaxar?",
+      "category": "casual",
+      "context": "'come over' = vir até aqui"
+    },
+    {
+      "id": 135,
+      "en": "He totally bailed on us.",
+      "pt": "Ele deu um perdido total na gente.",
+      "category": "casual",
+      "context": "'bail' = abandonar, dar perdido"
+    },
+    {
+      "id": 136,
+      "en": "I'd rather just stay in.",
+      "pt": "Prefiro ficar em casa mesmo.",
+      "category": "casual",
+      "context": "'stay in' = ficar em casa"
+    },
+    {
+      "id": 137,
+      "en": "Bro, that's cap.",
+      "pt": "Mano, isso é mentira.",
+      "category": "casual",
+      "context": "'cap' = mentira"
+    },
+    {
+      "id": 138,
+      "en": "I'm dead, that's hilarious.",
+      "pt": "Eu morri, isso é hilário.",
+      "category": "casual",
+      "context": "'I'm dead' = morri de rir"
+    },
+    {
+      "id": 139,
+      "en": "Let's just wing it.",
+      "pt": "Vamo improvisar.",
+      "category": "casual",
+      "context": "'wing it' = fazer sem planejar"
+    },
+    {
+      "id": 140,
+      "en": "She's been blowing up my phone.",
+      "pt": "Ela não para de me ligar.",
+      "category": "casual",
+      "context": "'blowing up my phone' = enchendo de mensagens/ligações"
+    },
+    {
+      "id": 141,
+      "en": "Dude, I'm hella tired.",
+      "pt": "Cara, tô morto de cansado.",
+      "category": "casual"
+    },
+    {
+      "id": 142,
+      "en": "That party was a whole mood.",
+      "pt": "Essa festa foi a vibe perfeita.",
+      "category": "casual",
+      "context": "'a whole mood' = era exatamente o clima/vibe que a gente queria"
+    },
+    {
+      "id": 143,
+      "en": "Nope, ain't doing that.",
+      "pt": "Nada, não vou fazer isso.",
+      "category": "casual"
+    },
+    {
+      "id": 144,
+      "en": "I gotta bounce, see ya.",
+      "pt": "Tenho que vazar, falou.",
+      "category": "casual",
+      "context": "'bounce' = vazar, ir embora"
+    },
+    {
+      "id": 145,
+      "en": "He's such a try-hard.",
+      "pt": "Ele se esforça demais pra impressionar.",
+      "category": "casual",
+      "context": "'try-hard' = quem tenta demais"
+    },
+    {
+      "id": 146,
+      "en": "We were just goofing off.",
+      "pt": "A gente só tava de palhaçada.",
+      "category": "casual",
+      "context": "'goofing off' = palhaçando, sem fazer nada sério"
+    },
+    {
+      "id": 147,
+      "en": "That's a vibe, fr fr.",
+      "pt": "Essa é a vibe, sério mesmo.",
+      "category": "casual",
+      "context": "'fr fr' = for real, for real (sério)"
+    },
+    {
+      "id": 148,
+      "en": "I'ma pull up in five.",
+      "pt": "Vou aí em cinco minutos.",
+      "category": "casual",
+      "context": "'I'ma' = I'm gonna; 'pull up' = chegar/aparecer"
+    },
+    {
+      "id": 149,
+      "en": "Bruh, she did not just say that.",
+      "pt": "Mano, ela não falou isso.",
+      "category": "casual"
+    },
+    {
+      "id": 150,
+      "en": "I'm so over him, deadass.",
+      "pt": "Tô totalmente de saco cheio dele, juro.",
+      "category": "casual",
+      "context": "'over him' = superou, cansou dele"
+    },
+    {
+      "id": 151,
+      "en": "Yep, that checks out.",
+      "pt": "Isso, faz sentido.",
+      "category": "casual",
+      "context": "'checks out' = bate, faz sentido"
+    },
+    {
+      "id": 152,
+      "en": "He's lowkey kinda cute.",
+      "pt": "Ele é meio bonitinho na real.",
+      "category": "casual"
+    },
+    {
+      "id": 153,
+      "en": "We hooked up at the party.",
+      "pt": "A gente ficou na festa.",
+      "category": "casual",
+      "context": "'hook up' = ficar com alguém"
+    },
+    {
+      "id": 154,
+      "en": "She showed up at like midnight.",
+      "pt": "Ela apareceu tipo meia-noite.",
+      "category": "casual",
+      "context": "'show up' = aparecer; 'like' = tipo"
+    },
+    {
+      "id": 155,
+      "en": "That's so random, lol.",
+      "pt": "Isso foi muito aleatório, kkkk.",
+      "category": "casual"
+    },
+    {
+      "id": 156,
+      "en": "I'm gonna pass on that.",
+      "pt": "Vou deixar passar essa.",
+      "category": "casual",
+      "context": "'pass on' = recusar"
+    },
+    {
+      "id": 157,
+      "en": "Dude was acting hella sus.",
+      "pt": "O cara tava agindo super suspeito.",
+      "category": "casual"
+    },
+    {
+      "id": 158,
+      "en": "Catch me at the bar later.",
+      "pt": "Me encontra no bar depois.",
+      "category": "casual",
+      "context": "'catch me' = me encontre"
+    },
+    {
+      "id": 159,
+      "en": "She's been flexing on Insta.",
+      "pt": "Ela tá se exibindo no Insta.",
+      "category": "casual",
+      "context": "'flexing' = se exibindo"
+    },
+    {
+      "id": 160,
+      "en": "I can't even, dude.",
+      "pt": "Eu nem consigo, cara.",
+      "category": "casual",
+      "context": "'I can't even' = expressão de incredulidade"
+    },
+    {
+      "id": 161,
+      "en": "Bro, you tryna grab a beer?",
+      "pt": "Mano, tá afim de pegar uma cerveja?",
+      "category": "casual"
+    },
+    {
+      "id": 162,
+      "en": "That whole thing was a mess.",
+      "pt": "Essa parada toda foi uma bagunça.",
+      "category": "casual"
+    },
+    {
+      "id": 163,
+      "en": "Yeah, I'm down for whatever.",
+      "pt": "É, tô de boa pra qualquer coisa.",
+      "category": "casual",
+      "context": "'down for whatever' = topo qualquer parada"
+    },
+    {
+      "id": 164,
+      "en": "He's salty cuz he lost.",
+      "pt": "Ele tá puto porque perdeu.",
+      "category": "casual",
+      "context": "'salty' = puto, ressentido"
+    },
+    {
+      "id": 165,
+      "en": "We pulled an all-nighter.",
+      "pt": "A gente virou a noite.",
+      "category": "casual",
+      "context": "'pull an all-nighter' = virar a noite"
+    },
+    {
+      "id": 166,
+      "en": "Stop being so extra.",
+      "pt": "Para de ser tão dramático.",
+      "category": "casual",
+      "context": "'extra' = exagerado, dramático"
+    },
+    {
+      "id": 167,
+      "en": "I'm vibin' with this song.",
+      "pt": "Tô curtindo essa música.",
+      "category": "casual"
+    },
+    {
+      "id": 168,
+      "en": "Honestly, she slayed that fit.",
+      "pt": "Sinceramente, ela arrasou nessa roupa.",
+      "category": "casual",
+      "context": "'slayed' = arrasou; 'fit' = outfit (roupa)"
+    },
+    {
+      "id": 169,
+      "en": "I'm not tryna deal with him.",
+      "pt": "Não tô afim de lidar com ele.",
+      "category": "casual"
+    },
+    {
+      "id": 170,
+      "en": "Lemme cop that real quick.",
+      "pt": "Deixa eu pegar isso rapidinho.",
+      "category": "casual",
+      "context": "'cop' = comprar, pegar"
+    },
+    {
+      "id": 171,
+      "en": "Sis is throwing major shade.",
+      "pt": "A mina tá soltando umas indiretas pesadas.",
+      "category": "casual",
+      "context": "'sis' = forma carinhosa pra amiga/mulher; 'shade' = indireta, desdém"
+    },
+    {
+      "id": 172,
+      "en": "He's a whole snack, fr.",
+      "pt": "Ele é uma delícia, sério.",
+      "category": "casual",
+      "context": "'snack' = pessoa atraente"
+    },
+    {
+      "id": 173,
+      "en": "I'm bouta lose it.",
+      "pt": "Tô prestes a surtar.",
+      "category": "casual",
+      "context": "'bouta' = about to (prestes a)"
+    },
+    {
+      "id": 174,
+      "en": "Wanna split an Uber?",
+      "pt": "Quer dividir um Uber?",
+      "category": "casual",
+      "context": "'split' = dividir"
+    },
+    {
+      "id": 175,
+      "en": "He's been on one tonight.",
+      "pt": "Ele tá num modo zoado hoje.",
+      "category": "casual",
+      "context": "'on one' = num clima estranho/zoado"
+    },
+    {
+      "id": 176,
+      "en": "That's straight up wild.",
+      "pt": "Isso é completamente doido.",
+      "category": "casual"
+    },
+    {
+      "id": 177,
+      "en": "I be doing the most.",
+      "pt": "Eu vivo exagerando.",
+      "category": "casual",
+      "context": "'I be' = AAVE pra ação habitual; 'doing the most' = exagerando, indo além"
+    },
+    {
+      "id": 178,
+      "en": "She finessed him hella good.",
+      "pt": "Ela enrolou ele direitinho.",
+      "category": "casual",
+      "context": "'finesse' = enrolar com jeitinho"
+    },
+    {
+      "id": 179,
+      "en": "Bet you can't beat my score.",
+      "pt": "Aposto que não bate meu placar.",
+      "category": "casual"
+    },
+    {
+      "id": 180,
+      "en": "Dude, chill out for a sec.",
+      "pt": "Cara, relaxa um pouco.",
+      "category": "casual",
+      "context": "'chill out' = relaxar"
+    },
+    {
+      "id": 181,
+      "en": "I ain't even mad about it.",
+      "pt": "Nem tô bravo por isso.",
+      "category": "casual"
+    },
+    {
+      "id": 182,
+      "en": "She's catfishing on her profile.",
+      "pt": "Ela tá enganando no perfil dela.",
+      "category": "casual",
+      "context": "'catfish' = se passar por outra pessoa online"
+    },
+    {
+      "id": 183,
+      "en": "Let's hit up that new spot.",
+      "pt": "Vamo lá no lugar novo.",
+      "category": "casual",
+      "context": "'hit up' = ir até; 'spot' = lugar"
+    },
+    {
+      "id": 184,
+      "en": "Yo, that beat slaps.",
+      "pt": "Caraca, essa batida é foda.",
+      "category": "casual",
+      "context": "'slaps' = é muito bom (música)"
+    },
+    {
+      "id": 185,
+      "en": "I'd rather bail tbh.",
+      "pt": "Prefiro nem ir, sinceramente.",
+      "category": "casual"
+    },
+    {
+      "id": 186,
+      "en": "He fr thinks he's slick.",
+      "pt": "Ele acha mesmo que é esperto.",
+      "category": "casual",
+      "context": "'slick' = esperto, malandro"
+    },
+    {
+      "id": 187,
+      "en": "Stop simping over her, bro.",
+      "pt": "Para de babar por ela, mano.",
+      "category": "casual",
+      "context": "'simping' = babando exageradamente"
+    },
+    {
+      "id": 188,
+      "en": "Dunno why he's tweaking.",
+      "pt": "Sei lá por que ele tá pirando.",
+      "category": "casual",
+      "context": "'tweaking' = pirando, agindo estranho"
+    },
+    {
+      "id": 189,
+      "en": "Y'all wanna pre-game first?",
+      "pt": "Vocês querem beber antes de sair?",
+      "category": "casual",
+      "context": "'pre-game' = beber antes da festa"
+    },
+    {
+      "id": 190,
+      "en": "She's giving main character energy.",
+      "pt": "Ela tá com aquela energia de protagonista.",
+      "category": "casual",
+      "context": "'main character energy' = vibe de protagonista"
+    },
+    {
+      "id": 191,
+      "en": "I'm rolling solo tonight.",
+      "pt": "Tô de boa sozinho hoje.",
+      "category": "casual",
+      "context": "'rolling solo' = indo sozinho"
+    },
+    {
+      "id": 192,
+      "en": "That dude can't take a hint.",
+      "pt": "Esse cara não pega uma indireta.",
+      "category": "casual",
+      "context": "'take a hint' = pegar a indireta"
+    },
+    {
+      "id": 193,
+      "en": "Periodt, end of story.",
+      "pt": "Pronto, fim de papo.",
+      "category": "casual",
+      "context": "'periodt' = ponto final, encerra o assunto"
+    },
+    {
+      "id": 194,
+      "en": "I'll loop you in on the email.",
+      "pt": "Vou te incluir no email.",
+      "category": "work",
+      "context": "'loop in' = incluir alguém em uma conversa/projeto"
+    },
+    {
+      "id": 195,
+      "en": "Can we touch base tomorrow?",
+      "pt": "Podemos conversar amanhã?",
+      "category": "work",
+      "context": "'touch base' = se reunir/conversar brevemente"
+    },
+    {
+      "id": 196,
+      "en": "Let's circle back on this next week.",
+      "pt": "Vamos retomar isso na semana que vem.",
+      "category": "work",
+      "context": "'circle back' = voltar a um assunto depois"
+    },
+    {
+      "id": 197,
+      "en": "I need this done by EOD.",
+      "pt": "Preciso disso pronto até o final do dia.",
+      "category": "work",
+      "context": "EOD = end of day (fim do expediente)"
+    },
+    {
+      "id": 198,
+      "en": "Can you send it ASAP?",
+      "pt": "Você pode mandar o quanto antes?",
+      "category": "work",
+      "context": "ASAP = as soon as possible (o mais rápido possível)"
+    },
+    {
+      "id": 199,
+      "en": "I'm OOO until Monday.",
+      "pt": "Vou estar fora do escritório até segunda.",
+      "category": "work",
+      "context": "OOO = out of office (fora do escritório)"
+    },
+    {
+      "id": 200,
+      "en": "What's the ETA on the report?",
+      "pt": "Qual a previsão pra entregar o relatório?",
+      "category": "work",
+      "context": "ETA = estimated time of arrival (previsão)"
+    },
+    {
+      "id": 201,
+      "en": "I'm gonna take some PTO next month.",
+      "pt": "Vou tirar uns dias de férias mês que vem.",
+      "category": "work",
+      "context": "PTO = paid time off (férias remuneradas)"
+    },
+    {
+      "id": 202,
+      "en": "Let's kick off the project on Monday.",
+      "pt": "Vamos dar início ao projeto na segunda.",
+      "category": "work",
+      "context": "'kick off' = iniciar um projeto/reunião"
+    },
+    {
+      "id": 203,
+      "en": "I need to wrap up this report.",
+      "pt": "Preciso terminar esse relatório.",
+      "category": "work",
+      "context": "'wrap up' = finalizar/concluir algo"
+    },
+    {
+      "id": 204,
+      "en": "Could you please follow up with the client?",
+      "pt": "Você poderia dar um retorno pro cliente?",
+      "category": "work",
+      "context": "'follow up' = dar continuidade/acompanhar"
+    },
+    {
+      "id": 205,
+      "en": "I'll reach out to the team later.",
+      "pt": "Vou entrar em contato com o time mais tarde.",
+      "category": "work",
+      "context": "'reach out' = entrar em contato"
+    },
+    {
+      "id": 206,
+      "en": "Let's pencil in a meeting for Thursday.",
+      "pt": "Vamos marcar uma reunião provisória pra quinta.",
+      "category": "work",
+      "context": "'pencil in' = agendar provisoriamente"
+    },
+    {
+      "id": 207,
+      "en": "I can't log in to the system.",
+      "pt": "Não consigo entrar no sistema.",
+      "category": "work",
+      "context": "'log in' = fazer login/entrar no sistema"
+    },
+    {
+      "id": 208,
+      "en": "I'm logging off for the day.",
+      "pt": "Vou desconectar por hoje.",
+      "category": "work",
+      "context": "'log off' = sair/desconectar"
+    },
+    {
+      "id": 209,
+      "en": "I'm totally burned out this week.",
+      "pt": "Estou completamente esgotado essa semana.",
+      "category": "work",
+      "context": "'burn out' = ficar exausto/esgotado"
+    },
+    {
+      "id": 210,
+      "en": "Wanna grab lunch later?",
+      "pt": "Quer almoçar mais tarde?",
+      "category": "work",
+      "context": "'wanna' = forma casual de 'want to'"
+    },
+    {
+      "id": 211,
+      "en": "Let's catch up over coffee.",
+      "pt": "Vamos colocar a conversa em dia tomando um café.",
+      "category": "work",
+      "context": "'catch up' = colocar a conversa em dia"
+    },
+    {
+      "id": 212,
+      "en": "I have a 1:1 with my manager at 3.",
+      "pt": "Tenho um one-on-one com meu gerente às 3.",
+      "category": "work",
+      "context": "1:1 = reunião individual com chefe"
+    },
+    {
+      "id": 213,
+      "en": "Don't forget the daily stand-up at 9.",
+      "pt": "Não esquece da daily às 9.",
+      "category": "work",
+      "context": "stand-up = reunião curta diária do time"
+    },
+    {
+      "id": 214,
+      "en": "I need some deep work time today.",
+      "pt": "Preciso de um tempo de foco hoje.",
+      "category": "work",
+      "context": "deep work = trabalho focado sem interrupções"
+    },
+    {
+      "id": 215,
+      "en": "What's the deadline for this task?",
+      "pt": "Qual o prazo dessa tarefa?",
+      "category": "work",
+      "context": "deadline = prazo final"
+    },
+    {
+      "id": 216,
+      "en": "The deliverable is due Friday.",
+      "pt": "A entrega é pra sexta.",
+      "category": "work",
+      "context": "deliverable = produto/material a ser entregue"
+    },
+    {
+      "id": 217,
+      "en": "I'm swamped with work right now.",
+      "pt": "Estou afogado de trabalho agora.",
+      "category": "work",
+      "context": "'swamped' = sobrecarregado"
+    },
+    {
+      "id": 218,
+      "en": "Let's table this discussion for now.",
+      "pt": "Vamos deixar essa discussão pra depois.",
+      "category": "work",
+      "context": "'table' (verbo) = adiar discussão"
+    },
+    {
+      "id": 219,
+      "en": "Could you sign off on this proposal?",
+      "pt": "Você poderia aprovar essa proposta?",
+      "category": "work",
+      "context": "'sign off on' = aprovar oficialmente"
+    },
+    {
+      "id": 220,
+      "en": "I'll shoot you an email later.",
+      "pt": "Vou te mandar um email depois.",
+      "category": "work",
+      "context": "'shoot an email' = enviar email casualmente"
+    },
+    {
+      "id": 221,
+      "en": "Let's hop on a quick call.",
+      "pt": "Vamos fazer uma call rapidinho.",
+      "category": "work",
+      "context": "'hop on a call' = entrar numa ligação"
+    },
+    {
+      "id": 222,
+      "en": "Can you ping me when you're free?",
+      "pt": "Me chama quando você estiver livre?",
+      "category": "work",
+      "context": "'ping' = mandar mensagem rápida"
+    },
+    {
+      "id": 223,
+      "en": "I'm working from home today.",
+      "pt": "Estou trabalhando de casa hoje.",
+      "category": "work",
+      "context": "frase comum sobre home office"
+    },
+    {
+      "id": 224,
+      "en": "My WiFi is acting up again.",
+      "pt": "Meu WiFi tá dando problema de novo.",
+      "category": "work",
+      "context": "'acting up' = funcionando mal"
+    },
+    {
+      "id": 225,
+      "en": "Sorry, I think you're on mute.",
+      "pt": "Desculpa, acho que você está mudo.",
+      "category": "work",
+      "context": "frase clássica em reuniões online"
+    },
+    {
+      "id": 226,
+      "en": "Can you share your screen?",
+      "pt": "Você pode compartilhar a tela?",
+      "category": "work",
+      "context": "pedido em reuniões virtuais"
+    },
+    {
+      "id": 227,
+      "en": "Let me put you on speaker.",
+      "pt": "Deixa eu colocar no viva-voz.",
+      "category": "work",
+      "context": "frase em ligações de trabalho"
+    },
+    {
+      "id": 228,
+      "en": "I'll cc you on the email.",
+      "pt": "Vou te colocar em cópia no email.",
+      "category": "work",
+      "context": "cc = with copy (em cópia)"
+    },
+    {
+      "id": 229,
+      "en": "Please bcc me on that one.",
+      "pt": "Me coloca em cópia oculta nesse aí.",
+      "category": "work",
+      "context": "bcc = blind carbon copy (cópia oculta)"
+    },
+    {
+      "id": 230,
+      "en": "I'm running late for the meeting.",
+      "pt": "Estou atrasado pra reunião.",
+      "category": "work",
+      "context": "'running late' = chegando atrasado"
+    },
+    {
+      "id": 231,
+      "en": "Could we push the meeting to 4?",
+      "pt": "Podemos remarcar a reunião pras 4?",
+      "category": "work",
+      "context": "'push' = adiar/remarcar para mais tarde"
+    },
+    {
+      "id": 232,
+      "en": "Let's move the deadline to next week.",
+      "pt": "Vamos passar o prazo pra semana que vem.",
+      "category": "work",
+      "context": "'move the deadline' = mudar o prazo"
+    },
+    {
+      "id": 233,
+      "en": "I'm slammed with deadlines today.",
+      "pt": "Estou cheio de prazos hoje.",
+      "category": "work",
+      "context": "'slammed' = muito ocupado"
+    },
+    {
+      "id": 234,
+      "en": "Can I pick your brain for a minute?",
+      "pt": "Posso te perguntar uma coisa rapidinho?",
+      "category": "work",
+      "context": "'pick your brain' = pedir opinião/conselho"
+    },
+    {
+      "id": 235,
+      "en": "I'd appreciate your feedback on this.",
+      "pt": "Eu agradeceria seu feedback sobre isso.",
+      "category": "work",
+      "context": "pedido formal de feedback"
+    },
+    {
+      "id": 236,
+      "en": "Great job on the presentation!",
+      "pt": "Mandou muito bem na apresentação!",
+      "category": "work",
+      "context": "elogio casual a colega"
+    },
+    {
+      "id": 237,
+      "en": "I think you nailed it.",
+      "pt": "Acho que você arrasou.",
+      "category": "work",
+      "context": "'nail it' = mandar muito bem"
+    },
+    {
+      "id": 238,
+      "en": "Could you walk me through the process?",
+      "pt": "Você pode me explicar o processo passo a passo?",
+      "category": "work",
+      "context": "'walk through' = explicar detalhadamente"
+    },
+    {
+      "id": 239,
+      "en": "Let me get back to you on that.",
+      "pt": "Deixa eu te dar um retorno depois.",
+      "category": "work",
+      "context": "'get back to you' = retornar com resposta"
+    },
+    {
+      "id": 240,
+      "en": "I'm not 100% sure, but I'll check.",
+      "pt": "Não tenho 100% de certeza, mas vou verificar.",
+      "category": "work",
+      "context": "frase para confirmar depois"
+    },
+    {
+      "id": 241,
+      "en": "Bear with me while I pull up the file.",
+      "pt": "Aguenta aí enquanto eu abro o arquivo.",
+      "category": "work",
+      "context": "'bear with me' = pedir paciência"
+    },
+    {
+      "id": 242,
+      "en": "Sorry, can you repeat that?",
+      "pt": "Desculpa, você pode repetir?",
+      "category": "work",
+      "context": "comum em reuniões"
+    },
+    {
+      "id": 243,
+      "en": "I missed the last part.",
+      "pt": "Perdi a última parte.",
+      "category": "work",
+      "context": "quando não escutou em reuniões"
+    },
+    {
+      "id": 244,
+      "en": "Let's take this offline.",
+      "pt": "Vamos discutir isso depois em particular.",
+      "category": "work",
+      "context": "'take it offline' = conversar fora da reunião"
+    },
+    {
+      "id": 245,
+      "en": "I'll send a follow-up email today.",
+      "pt": "Vou mandar um email de acompanhamento hoje.",
+      "category": "work",
+      "context": "'follow-up email' = email de retomada"
+    },
+    {
+      "id": 246,
+      "en": "Just a heads-up: the client is coming Friday.",
+      "pt": "Só pra avisar: o cliente vem na sexta.",
+      "category": "work",
+      "context": "'heads-up' = aviso prévio"
+    },
+    {
+      "id": 247,
+      "en": "FYI, the meeting was canceled.",
+      "pt": "Pra sua informação, a reunião foi cancelada.",
+      "category": "work",
+      "context": "FYI = for your information"
+    },
+    {
+      "id": 248,
+      "en": "I'm thinking about asking for a raise.",
+      "pt": "Estou pensando em pedir um aumento.",
+      "category": "work",
+      "context": "'raise' = aumento de salário"
+    },
+    {
+      "id": 249,
+      "en": "I'd like to discuss a promotion.",
+      "pt": "Gostaria de conversar sobre uma promoção.",
+      "category": "work",
+      "context": "frase formal pra falar com chefe"
+    },
+    {
+      "id": 250,
+      "en": "How did the interview go?",
+      "pt": "Como foi a entrevista?",
+      "category": "work",
+      "context": "pergunta casual sobre entrevista"
+    },
+    {
+      "id": 251,
+      "en": "I have a job interview tomorrow.",
+      "pt": "Tenho uma entrevista de emprego amanhã.",
+      "category": "work",
+      "context": "frase comum sobre processo seletivo"
+    },
+    {
+      "id": 252,
+      "en": "Could you tell me about yourself?",
+      "pt": "Pode me falar um pouco sobre você?",
+      "category": "work",
+      "context": "pergunta clássica de entrevista"
+    },
+    {
+      "id": 253,
+      "en": "What's your biggest weakness?",
+      "pt": "Qual seu maior ponto fraco?",
+      "category": "work",
+      "context": "pergunta clássica de entrevista"
+    },
+    {
+      "id": 254,
+      "en": "Where do you see yourself in five years?",
+      "pt": "Onde você se vê daqui a cinco anos?",
+      "category": "work",
+      "context": "pergunta clássica de entrevista"
+    },
+    {
+      "id": 255,
+      "en": "I got the job offer!",
+      "pt": "Consegui a proposta de emprego!",
+      "category": "work",
+      "context": "frase pra comemorar"
+    },
+    {
+      "id": 256,
+      "en": "I'm putting in my two weeks.",
+      "pt": "Estou pedindo demissão (aviso de 2 semanas).",
+      "category": "work",
+      "context": "two weeks = aviso prévio de 2 semanas nos EUA"
+    },
+    {
+      "id": 257,
+      "en": "Did you submit your timesheet?",
+      "pt": "Você enviou seu controle de horas?",
+      "category": "work",
+      "context": "timesheet = registro de horas trabalhadas"
+    },
+    {
+      "id": 258,
+      "en": "We need all hands on deck for this.",
+      "pt": "Precisamos de todo mundo nessa.",
+      "category": "work",
+      "context": "'all hands on deck' = todos engajados"
+    },
+    {
+      "id": 259,
+      "en": "Let's brainstorm some ideas.",
+      "pt": "Vamos fazer um brainstorm de ideias.",
+      "category": "work",
+      "context": "brainstorm = sessão de ideias"
+    },
+    {
+      "id": 260,
+      "en": "I'll draft up a proposal tonight.",
+      "pt": "Vou rascunhar uma proposta hoje à noite.",
+      "category": "work",
+      "context": "'draft up' = fazer rascunho"
+    },
+    {
+      "id": 261,
+      "en": "Can you proofread this email for me?",
+      "pt": "Você pode revisar esse email pra mim?",
+      "category": "work",
+      "context": "proofread = revisar texto"
+    },
+    {
+      "id": 262,
+      "en": "The boss wants this done yesterday.",
+      "pt": "O chefe queria isso pra ontem.",
+      "category": "work",
+      "context": "expressão sobre urgência"
+    },
+    {
+      "id": 263,
+      "en": "I dropped the ball on that one.",
+      "pt": "Eu pisei na bola nessa.",
+      "category": "work",
+      "context": "'drop the ball' = falhar/esquecer"
+    },
+    {
+      "id": 264,
+      "en": "We're behind schedule on the launch.",
+      "pt": "Estamos atrasados no lançamento.",
+      "category": "work",
+      "context": "'behind schedule' = atrasado no cronograma"
+    },
+    {
+      "id": 265,
+      "en": "Let's get this over the finish line.",
+      "pt": "Vamos finalizar isso de uma vez.",
+      "category": "work",
+      "context": "'over the finish line' = concluir"
+    },
+    {
+      "id": 266,
+      "en": "Can we sync up later this afternoon?",
+      "pt": "Podemos nos alinhar mais tarde hoje?",
+      "category": "work",
+      "context": "'sync up' = alinhar/se reunir"
+    },
+    {
+      "id": 267,
+      "en": "I need to step away for a sec.",
+      "pt": "Preciso me ausentar um segundo.",
+      "category": "work",
+      "context": "'step away' = se afastar brevemente"
+    },
+    {
+      "id": 268,
+      "en": "I'll be back in five.",
+      "pt": "Volto em cinco minutos.",
+      "category": "work",
+      "context": "frase casual de pausa rápida"
+    },
+    {
+      "id": 269,
+      "en": "Did you see the email from Mark?",
+      "pt": "Viu o email do Mark?",
+      "category": "work",
+      "context": "pergunta casual entre colegas"
+    },
+    {
+      "id": 270,
+      "en": "My calendar is packed today.",
+      "pt": "Minha agenda tá lotada hoje.",
+      "category": "work",
+      "context": "'packed' = cheia/lotada"
+    },
+    {
+      "id": 271,
+      "en": "Could you cover for me on Monday?",
+      "pt": "Você pode me cobrir na segunda?",
+      "category": "work",
+      "context": "'cover for' = substituir alguém"
+    },
+    {
+      "id": 272,
+      "en": "I'll forward you the thread.",
+      "pt": "Vou te encaminhar a thread.",
+      "category": "work",
+      "context": "'forward' = encaminhar email"
+    },
+    {
+      "id": 273,
+      "en": "Could you give me a status update?",
+      "pt": "Você poderia me dar um update?",
+      "category": "work",
+      "context": "pedido formal de atualização"
+    },
+    {
+      "id": 274,
+      "en": "Where are we on the proposal?",
+      "pt": "Como estamos com a proposta?",
+      "category": "work",
+      "context": "pergunta sobre andamento"
+    },
+    {
+      "id": 275,
+      "en": "I'm gonna grab a coffee real quick.",
+      "pt": "Vou pegar um café rapidinho.",
+      "category": "work",
+      "context": "'gonna' = forma casual de 'going to'"
+    },
+    {
+      "id": 276,
+      "en": "Want anything from the cafeteria?",
+      "pt": "Quer alguma coisa da cantina?",
+      "category": "work",
+      "context": "pergunta casual entre colegas"
+    },
+    {
+      "id": 277,
+      "en": "Hey, can I ask you something quick?",
+      "pt": "Ei, posso te perguntar uma coisinha?",
+      "category": "work",
+      "context": "abordagem casual"
+    },
+    {
+      "id": 278,
+      "en": "I really need a vacation.",
+      "pt": "Eu realmente preciso de férias.",
+      "category": "work",
+      "context": "reclamação leve sobre cansaço"
+    },
+    {
+      "id": 279,
+      "en": "Mondays are the worst.",
+      "pt": "Segunda-feira é o pior.",
+      "category": "work",
+      "context": "reclamação clássica"
+    },
+    {
+      "id": 280,
+      "en": "TGIF! Any plans for the weekend?",
+      "pt": "Graças a Deus é sexta! Algum plano pro fim de semana?",
+      "category": "work",
+      "context": "TGIF = Thank God It's Friday"
+    },
+    {
+      "id": 281,
+      "en": "Let's table that for next quarter.",
+      "pt": "Vamos deixar isso pro próximo trimestre.",
+      "category": "work",
+      "context": "quarter = trimestre fiscal"
+    },
+    {
+      "id": 282,
+      "en": "I'd like to align on next steps.",
+      "pt": "Gostaria de alinhar os próximos passos.",
+      "category": "work",
+      "context": "frase semi-formal de reunião"
+    },
+    {
+      "id": 283,
+      "en": "Could you ballpark the cost for me?",
+      "pt": "Você consegue me dar uma estimativa de custo?",
+      "category": "work",
+      "context": "'ballpark' = estimativa aproximada"
+    },
+    {
+      "id": 284,
+      "en": "We're on the same page.",
+      "pt": "Estamos alinhados.",
+      "category": "work",
+      "context": "'on the same page' = de acordo"
+    },
+    {
+      "id": 285,
+      "en": "Let me know if you have any questions.",
+      "pt": "Me avisa se tiver alguma dúvida.",
+      "category": "work",
+      "context": "encerramento padrão de email"
+    },
+    {
+      "id": 286,
+      "en": "Thanks in advance for your help.",
+      "pt": "Desde já, obrigado pela ajuda.",
+      "category": "work",
+      "context": "encerramento educado de email"
+    },
+    {
+      "id": 287,
+      "en": "Looking forward to hearing from you.",
+      "pt": "Aguardo seu retorno.",
+      "category": "work",
+      "context": "encerramento clássico de email"
+    },
+    {
+      "id": 288,
+      "en": "Best regards, see you Monday.",
+      "pt": "Atenciosamente, até segunda.",
+      "category": "work",
+      "context": "encerramento formal de email"
+    },
+    {
+      "id": 289,
+      "en": "I'll keep you posted.",
+      "pt": "Vou te manter informado.",
+      "category": "work",
+      "context": "'keep posted' = manter atualizado"
+    },
+    {
+      "id": 290,
+      "en": "Sorry for the delayed response.",
+      "pt": "Desculpa pela demora na resposta.",
+      "category": "work",
+      "context": "frase educada em emails"
+    },
+    {
+      "id": 291,
+      "en": "Apologies, I missed your message.",
+      "pt": "Desculpa, perdi sua mensagem.",
+      "category": "work",
+      "context": "'apologies' = forma educada de pedir desculpa"
+    },
+    {
+      "id": 292,
+      "en": "Could we hop on Zoom in 10?",
+      "pt": "Podemos entrar no Zoom em 10 minutos?",
+      "category": "work",
+      "context": "'hop on Zoom' = entrar no Zoom"
+    },
+    {
+      "id": 293,
+      "en": "My laptop just crashed on me.",
+      "pt": "Meu notebook acabou de travar.",
+      "category": "work",
+      "context": "'crashed' = travou/parou de funcionar"
+    },
+    {
+      "id": 294,
+      "en": "I'm starving — let's grab a bite.",
+      "pt": "Tô morrendo de fome — bora comer alguma coisa.",
+      "category": "food",
+      "context": "'grab a bite' = comer rapidinho"
+    },
+    {
+      "id": 295,
+      "en": "Can I get the check, please?",
+      "pt": "Pode trazer a conta, por favor?",
+      "category": "food",
+      "context": "Pedindo conta no restaurante (US)"
+    },
+    {
+      "id": 296,
+      "en": "What do you guys recommend?",
+      "pt": "O que vocês recomendam?",
+      "category": "food",
+      "context": "Pedindo sugestão ao garçom"
+    },
+    {
+      "id": 297,
+      "en": "I'll have the cheeseburger, please.",
+      "pt": "Vou querer o cheeseburger, por favor.",
+      "category": "food",
+      "context": "Fazendo pedido (uso de 'I'll have')"
+    },
+    {
+      "id": 298,
+      "en": "Is this gonna be for here or to go?",
+      "pt": "Vai ser pra comer aqui ou pra viagem?",
+      "category": "food",
+      "context": "Pergunta clássica em fast food (US)"
+    },
+    {
+      "id": 299,
+      "en": "I'll take it to go, thanks.",
+      "pt": "Vou levar pra viagem, valeu.",
+      "category": "food",
+      "context": "'to go' = pra levar (US)"
+    },
+    {
+      "id": 300,
+      "en": "Could I see the menu, please?",
+      "pt": "Posso ver o cardápio, por favor?",
+      "category": "food",
+      "context": "Pedindo cardápio educadamente"
+    },
+    {
+      "id": 301,
+      "en": "What's the soup of the day?",
+      "pt": "Qual é a sopa do dia?",
+      "category": "food",
+      "context": "Pergunta comum em restaurantes"
+    },
+    {
+      "id": 302,
+      "en": "This pasta is to die for!",
+      "pt": "Essa massa tá sensacional!",
+      "category": "food",
+      "context": "'to die for' = maravilhoso"
+    },
+    {
+      "id": 303,
+      "en": "I'm absolutely stuffed.",
+      "pt": "Tô completamente cheio.",
+      "category": "food",
+      "context": "'stuffed' = muito cheio depois de comer"
+    },
+    {
+      "id": 304,
+      "en": "Wanna order some pizza tonight?",
+      "pt": "Quer pedir uma pizza hoje à noite?",
+      "category": "food",
+      "context": "'wanna' = want to"
+    },
+    {
+      "id": 305,
+      "en": "I'm gonna pig out at the buffet.",
+      "pt": "Vou comer pra caramba no buffet.",
+      "category": "food",
+      "context": "'pig out' = comer demais"
+    },
+    {
+      "id": 306,
+      "en": "Let's eat out tonight.",
+      "pt": "Vamos comer fora hoje à noite.",
+      "category": "food",
+      "context": "'eat out' = comer em restaurante"
+    },
+    {
+      "id": 307,
+      "en": "Could you hold the onions, please?",
+      "pt": "Pode tirar a cebola, por favor?",
+      "category": "food",
+      "context": "'hold' = não colocar (ingrediente)"
+    },
+    {
+      "id": 308,
+      "en": "I'm allergic to peanuts.",
+      "pt": "Sou alérgico a amendoim.",
+      "category": "food",
+      "context": "Avisar sobre alergia"
+    },
+    {
+      "id": 309,
+      "en": "Does this contain any dairy?",
+      "pt": "Isso contém algum laticínio?",
+      "category": "food",
+      "context": "Pergunta para restrição alimentar"
+    },
+    {
+      "id": 310,
+      "en": "I'll have a venti latte, please.",
+      "pt": "Vou querer um latte venti, por favor.",
+      "category": "food",
+      "context": "Pedindo no Starbucks"
+    },
+    {
+      "id": 311,
+      "en": "Can I get that with oat milk?",
+      "pt": "Pode ser com leite de aveia?",
+      "category": "food",
+      "context": "Substituindo o leite no café"
+    },
+    {
+      "id": 312,
+      "en": "Make it a large, please.",
+      "pt": "Pode fazer grande, por favor.",
+      "category": "food",
+      "context": "Aumentando tamanho do pedido"
+    },
+    {
+      "id": 313,
+      "en": "I'd like extra cheese on that.",
+      "pt": "Queria queijo extra nisso.",
+      "category": "food",
+      "context": "Pedindo extra de algo"
+    },
+    {
+      "id": 314,
+      "en": "This food is nasty — I can't eat it.",
+      "pt": "Essa comida tá horrível — não consigo comer.",
+      "category": "food",
+      "context": "'nasty' = ruim, nojento"
+    },
+    {
+      "id": 315,
+      "en": "My order is wrong.",
+      "pt": "Meu pedido veio errado.",
+      "category": "food",
+      "context": "Reclamando de pedido errado"
+    },
+    {
+      "id": 316,
+      "en": "The food's cold — could you heat it up?",
+      "pt": "A comida tá fria — pode esquentar?",
+      "category": "food",
+      "context": "Reclamando de comida fria"
+    },
+    {
+      "id": 317,
+      "en": "Let's split the bill.",
+      "pt": "Bora dividir a conta.",
+      "category": "food",
+      "context": "Dividindo conta entre amigos"
+    },
+    {
+      "id": 318,
+      "en": "I got this — it's on me.",
+      "pt": "Eu pago essa — é por minha conta.",
+      "category": "food",
+      "context": "Oferecendo pagar a conta"
+    },
+    {
+      "id": 319,
+      "en": "How much should I tip?",
+      "pt": "Quanto devo dar de gorjeta?",
+      "category": "food",
+      "context": "Dúvida sobre gorjeta nos EUA"
+    },
+    {
+      "id": 320,
+      "en": "Twenty percent is the standard tip.",
+      "pt": "Vinte por cento é a gorjeta padrão.",
+      "category": "food",
+      "context": "Padrão de gorjeta nos EUA"
+    },
+    {
+      "id": 321,
+      "en": "I'm gonna drop by the coffee shop.",
+      "pt": "Vou passar na cafeteria.",
+      "category": "food",
+      "context": "'drop by' = dar uma passada"
+    },
+    {
+      "id": 322,
+      "en": "Let's hit up that new ramen place.",
+      "pt": "Bora naquele lamen novo.",
+      "category": "food",
+      "context": "'hit up' = ir num lugar"
+    },
+    {
+      "id": 323,
+      "en": "I've got the munchies.",
+      "pt": "Tô com vontade de beliscar.",
+      "category": "food",
+      "context": "'munchies' = vontade de petiscar"
+    },
+    {
+      "id": 324,
+      "en": "This place looks kinda sketchy.",
+      "pt": "Esse lugar parece meio duvidoso.",
+      "category": "food",
+      "context": "'sketchy' = suspeito, duvidoso"
+    },
+    {
+      "id": 325,
+      "en": "I'll just have water, thanks.",
+      "pt": "Vou querer só água, valeu.",
+      "category": "food",
+      "context": "Pedindo bebida simples"
+    },
+    {
+      "id": 326,
+      "en": "Can I get a refill?",
+      "pt": "Posso ganhar mais um (de bebida)?",
+      "category": "food",
+      "context": "'refill' = recarga grátis (comum nos EUA)"
+    },
+    {
+      "id": 327,
+      "en": "I'd like my steak medium rare.",
+      "pt": "Queria meu bife mal passado.",
+      "category": "food",
+      "context": "'medium rare' = mal passado nos EUA (carne bem rosada por dentro)"
+    },
+    {
+      "id": 328,
+      "en": "What comes with that?",
+      "pt": "O que vem junto?",
+      "category": "food",
+      "context": "Perguntando sobre acompanhamentos"
+    },
+    {
+      "id": 329,
+      "en": "I'm vegetarian — any meatless options?",
+      "pt": "Sou vegetariano — tem opção sem carne?",
+      "category": "food",
+      "context": "Perguntando opção vegetariana"
+    },
+    {
+      "id": 330,
+      "en": "Do you have any vegan dishes?",
+      "pt": "Vocês têm pratos veganos?",
+      "category": "food",
+      "context": "Perguntando opção vegana"
+    },
+    {
+      "id": 331,
+      "en": "I'm cutting back on carbs.",
+      "pt": "Tô diminuindo os carboidratos.",
+      "category": "food",
+      "context": "'cut back on' = reduzir consumo"
+    },
+    {
+      "id": 332,
+      "en": "I'm on a diet right now.",
+      "pt": "Tô de dieta agora.",
+      "category": "food",
+      "context": "Falando sobre estar de dieta"
+    },
+    {
+      "id": 333,
+      "en": "Wolf it down — we're late!",
+      "pt": "Come rápido — tamo atrasado!",
+      "category": "food",
+      "context": "'wolf down' = comer rapidamente"
+    },
+    {
+      "id": 334,
+      "en": "I could really go for a burger.",
+      "pt": "Tô morrendo de vontade de um hambúrguer.",
+      "category": "food",
+      "context": "'go for' = ter vontade de"
+    },
+    {
+      "id": 335,
+      "en": "Let's swing by the drive-thru.",
+      "pt": "Bora passar no drive-thru.",
+      "category": "food",
+      "context": "'swing by' = passar rapidinho"
+    },
+    {
+      "id": 336,
+      "en": "I'll take a number three combo.",
+      "pt": "Vou querer o combo número três.",
+      "category": "food",
+      "context": "Pedindo combo no fast food"
+    },
+    {
+      "id": 337,
+      "en": "Can I supersize that?",
+      "pt": "Pode aumentar pro tamanho grande?",
+      "category": "food",
+      "context": "Termo clássico de fast food americano"
+    },
+    {
+      "id": 338,
+      "en": "Hold the mayo, please.",
+      "pt": "Sem maionese, por favor.",
+      "category": "food",
+      "context": "'hold' = não colocar (uso comum)"
+    },
+    {
+      "id": 339,
+      "en": "I'll grab a coffee on the way.",
+      "pt": "Vou pegar um café no caminho.",
+      "category": "food",
+      "context": "'grab' = pegar rapidinho"
+    },
+    {
+      "id": 340,
+      "en": "These cookies are delish!",
+      "pt": "Esses biscoitos tão uma delícia!",
+      "category": "food",
+      "context": "'delish' = abreviação de delicious"
+    },
+    {
+      "id": 341,
+      "en": "This sauce is yummy.",
+      "pt": "Esse molho tá uma delícia.",
+      "category": "food",
+      "context": "'yummy' = gostoso (informal)"
+    },
+    {
+      "id": 342,
+      "en": "What's in this dish?",
+      "pt": "O que tem nesse prato?",
+      "category": "food",
+      "context": "Perguntando ingredientes"
+    },
+    {
+      "id": 343,
+      "en": "Is it spicy?",
+      "pt": "É apimentado?",
+      "category": "food",
+      "context": "Perguntando se é picante"
+    },
+    {
+      "id": 344,
+      "en": "Could I have it on the side?",
+      "pt": "Pode ser à parte?",
+      "category": "food",
+      "context": "'on the side' = à parte (molho, etc.)"
+    },
+    {
+      "id": 345,
+      "en": "I'll have what she's having.",
+      "pt": "Vou querer o mesmo que ela.",
+      "category": "food",
+      "context": "Frase clássica em restaurantes"
+    },
+    {
+      "id": 346,
+      "en": "Can we get separate checks?",
+      "pt": "Podemos pedir contas separadas?",
+      "category": "food",
+      "context": "Pedindo contas individuais"
+    },
+    {
+      "id": 347,
+      "en": "Keep the change.",
+      "pt": "Pode ficar com o troco.",
+      "category": "food",
+      "context": "Frase clássica ao pagar"
+    },
+    {
+      "id": 348,
+      "en": "I'll pick up takeout on my way home.",
+      "pt": "Vou pegar comida pra viagem voltando pra casa.",
+      "category": "food",
+      "context": "'pick up' = pegar (food)"
+    },
+    {
+      "id": 349,
+      "en": "Let's order in tonight.",
+      "pt": "Bora pedir delivery hoje à noite.",
+      "category": "food",
+      "context": "'order in' = pedir comida em casa"
+    },
+    {
+      "id": 350,
+      "en": "DoorDash is gonna take forever.",
+      "pt": "O DoorDash vai demorar uma eternidade.",
+      "category": "food",
+      "context": "App de delivery popular nos EUA"
+    },
+    {
+      "id": 351,
+      "en": "My Uber Eats just got here.",
+      "pt": "Meu Uber Eats acabou de chegar.",
+      "category": "food",
+      "context": "Conversa sobre delivery"
+    },
+    {
+      "id": 352,
+      "en": "I'm whipping up some dinner.",
+      "pt": "Tô preparando um jantar rapidinho.",
+      "category": "food",
+      "context": "'whip up' = preparar rápido"
+    },
+    {
+      "id": 353,
+      "en": "Dinner's ready — come and get it!",
+      "pt": "O jantar tá pronto — vem pegar!",
+      "category": "food",
+      "context": "Chamando pra comer em casa"
+    },
+    {
+      "id": 354,
+      "en": "Can you pass the salt?",
+      "pt": "Pode me passar o sal?",
+      "category": "food",
+      "context": "Pedindo na mesa"
+    },
+    {
+      "id": 355,
+      "en": "This needs a pinch of salt.",
+      "pt": "Tá faltando uma pitada de sal.",
+      "category": "food",
+      "context": "'pinch' = pitada (cozinha)"
+    },
+    {
+      "id": 356,
+      "en": "I burned the toast again.",
+      "pt": "Queimei a torrada de novo.",
+      "category": "food",
+      "context": "Reclamando enquanto cozinha"
+    },
+    {
+      "id": 357,
+      "en": "Dinner's on me tonight.",
+      "pt": "O jantar é por minha conta hoje.",
+      "category": "food",
+      "context": "Pagando o jantar"
+    },
+    {
+      "id": 358,
+      "en": "We should hit that brunch spot.",
+      "pt": "Bora naquele lugar de brunch.",
+      "category": "food",
+      "context": "Brunch é cultura nos EUA"
+    },
+    {
+      "id": 359,
+      "en": "I'll take a slice of cheese pizza.",
+      "pt": "Vou querer uma fatia de pizza de queijo.",
+      "category": "food",
+      "context": "Pedindo fatia (NY style)"
+    },
+    {
+      "id": 360,
+      "en": "These wings are insanely good.",
+      "pt": "Essas asinhas tão absurdamente boas.",
+      "category": "food",
+      "context": "Elogiando comida (informal)"
+    },
+    {
+      "id": 361,
+      "en": "I could eat this every day.",
+      "pt": "Eu comeria isso todo dia.",
+      "category": "food",
+      "context": "Elogiando muito a comida"
+    },
+    {
+      "id": 362,
+      "en": "Mind if I steal a fry?",
+      "pt": "Posso pegar uma batata sua?",
+      "category": "food",
+      "context": "Pedindo um pedacinho da comida"
+    },
+    {
+      "id": 363,
+      "en": "Pass me a napkin, would you?",
+      "pt": "Me passa um guardanapo aí.",
+      "category": "food",
+      "context": "Pedindo na mesa"
+    },
+    {
+      "id": 364,
+      "en": "I'm not really a fan of cilantro.",
+      "pt": "Eu não curto muito coentro.",
+      "category": "food",
+      "context": "Falando de algo que não gosta"
+    },
+    {
+      "id": 365,
+      "en": "Coffee's on me this morning.",
+      "pt": "O café é por minha conta hoje de manhã.",
+      "category": "food",
+      "context": "Oferecendo pagar o café"
+    },
+    {
+      "id": 366,
+      "en": "I'll have a black coffee, no sugar.",
+      "pt": "Vou querer café preto, sem açúcar.",
+      "category": "food",
+      "context": "Pedindo café simples"
+    },
+    {
+      "id": 367,
+      "en": "Could I get that iced?",
+      "pt": "Pode ser gelado?",
+      "category": "food",
+      "context": "Pedindo bebida gelada"
+    },
+    {
+      "id": 368,
+      "en": "Make mine a decaf, please.",
+      "pt": "O meu vai ser descafeinado, por favor.",
+      "category": "food",
+      "context": "Pedindo café sem cafeína"
+    },
+    {
+      "id": 369,
+      "en": "Anything to drink with that?",
+      "pt": "Algo pra beber junto?",
+      "category": "food",
+      "context": "Pergunta padrão do atendente"
+    },
+    {
+      "id": 370,
+      "en": "I'll skip dessert tonight.",
+      "pt": "Vou pular a sobremesa hoje.",
+      "category": "food",
+      "context": "Recusando sobremesa"
+    },
+    {
+      "id": 371,
+      "en": "Save room for dessert!",
+      "pt": "Guarda espaço pra sobremesa!",
+      "category": "food",
+      "context": "Frase comum em refeição"
+    },
+    {
+      "id": 372,
+      "en": "I've gotta watch what I eat.",
+      "pt": "Tenho que cuidar do que eu como.",
+      "category": "food",
+      "context": "'gotta' = have got to"
+    },
+    {
+      "id": 373,
+      "en": "I'm trying to eat clean these days.",
+      "pt": "Tô tentando comer saudável esses dias.",
+      "category": "food",
+      "context": "'eat clean' = comer saudável"
+    },
+    {
+      "id": 374,
+      "en": "Let's order a couple of appetizers.",
+      "pt": "Bora pedir umas entradinhas.",
+      "category": "food",
+      "context": "'appetizers' = entradas"
+    },
+    {
+      "id": 375,
+      "en": "Could we get some bread to start?",
+      "pt": "Pode trazer um pão pra começar?",
+      "category": "food",
+      "context": "Pedindo couvert/entrada"
+    },
+    {
+      "id": 376,
+      "en": "I'll just nibble on this.",
+      "pt": "Vou só beliscar isso.",
+      "category": "food",
+      "context": "'nibble' = comer pouquinho"
+    },
+    {
+      "id": 377,
+      "en": "I'm craving sushi like crazy.",
+      "pt": "Tô com uma vontade louca de sushi.",
+      "category": "food",
+      "context": "'craving' = desejo de comer algo"
+    },
+    {
+      "id": 378,
+      "en": "This place has the best tacos in town.",
+      "pt": "Esse lugar tem os melhores tacos da cidade.",
+      "category": "food",
+      "context": "Recomendando lugar"
+    },
+    {
+      "id": 379,
+      "en": "Let's hit happy hour.",
+      "pt": "Bora pro happy hour.",
+      "category": "food",
+      "context": "Hora de drinks com desconto"
+    },
+    {
+      "id": 380,
+      "en": "Can I get this boxed up?",
+      "pt": "Pode embalar isso pra eu levar?",
+      "category": "food",
+      "context": "Pedindo pra embrulhar a sobra"
+    },
+    {
+      "id": 381,
+      "en": "Reservation for two at seven.",
+      "pt": "Reserva pra dois às sete.",
+      "category": "food",
+      "context": "Confirmando reserva"
+    },
+    {
+      "id": 382,
+      "en": "How long's the wait?",
+      "pt": "Quanto tempo de espera?",
+      "category": "food",
+      "context": "Pergunta na entrada do restaurante"
+    },
+    {
+      "id": 383,
+      "en": "Table for four, please.",
+      "pt": "Mesa pra quatro, por favor.",
+      "category": "food",
+      "context": "Pedindo mesa ao chegar"
+    },
+    {
+      "id": 384,
+      "en": "I'll go halfsies on the appetizer.",
+      "pt": "Bora dividir a entrada meio a meio.",
+      "category": "food",
+      "context": "'go halfsies' = dividir 50/50"
+    },
+    {
+      "id": 385,
+      "en": "Are you done with that?",
+      "pt": "Você já terminou isso?",
+      "category": "food",
+      "context": "Perguntando se já comeu tudo"
+    },
+    {
+      "id": 386,
+      "en": "I'm gluten-free, by the way.",
+      "pt": "Aliás, eu não como glúten.",
+      "category": "food",
+      "context": "Avisando restrição de glúten"
+    },
+    {
+      "id": 387,
+      "en": "This soup is bland — needs seasoning.",
+      "pt": "Essa sopa tá sem graça — precisa de tempero.",
+      "category": "food",
+      "context": "'bland' = sem sabor"
+    },
+    {
+      "id": 388,
+      "en": "It tastes off — send it back.",
+      "pt": "Tá com gosto estranho — manda devolver.",
+      "category": "food",
+      "context": "'tastes off' = gosto estranho/estragado"
+    },
+    {
+      "id": 389,
+      "en": "Compliments to the chef!",
+      "pt": "Parabéns ao chef!",
+      "category": "food",
+      "context": "Elogiando comida formalmente"
+    },
+    {
+      "id": 390,
+      "en": "Let's grub — I'm hangry.",
+      "pt": "Bora comer — tô com fome e raiva.",
+      "category": "food",
+      "context": "'grub' = comer; 'hangry' = hungry+angry"
+    },
+    {
+      "id": 391,
+      "en": "What gate is my flight at?",
+      "pt": "Em qual portão é meu voo?",
+      "category": "travel",
+      "context": "Aeroporto"
+    },
+    {
+      "id": 392,
+      "en": "I'm gonna call an Uber.",
+      "pt": "Vou chamar um Uber.",
+      "category": "travel"
+    },
+    {
+      "id": 393,
+      "en": "I'd like to check in for my flight.",
+      "pt": "Eu gostaria de fazer check-in para meu voo.",
+      "category": "travel",
+      "context": "Aeroporto"
+    },
+    {
+      "id": 394,
+      "en": "Do you have any carry-on luggage?",
+      "pt": "Você tem alguma bagagem de mão?",
+      "category": "travel",
+      "context": "Aeroporto"
+    },
+    {
+      "id": 395,
+      "en": "My flight got delayed by two hours.",
+      "pt": "Meu voo atrasou duas horas.",
+      "category": "travel",
+      "context": "Aeroporto"
+    },
+    {
+      "id": 396,
+      "en": "I've got a layover in Chicago.",
+      "pt": "Tenho uma escala em Chicago.",
+      "category": "travel"
+    },
+    {
+      "id": 397,
+      "en": "Where can I find the TSA line?",
+      "pt": "Onde fica a fila da segurança?",
+      "category": "travel",
+      "context": "Aeroporto"
+    },
+    {
+      "id": 398,
+      "en": "I think I lost my boarding pass.",
+      "pt": "Acho que perdi meu cartão de embarque.",
+      "category": "travel",
+      "context": "Aeroporto"
+    },
+    {
+      "id": 399,
+      "en": "We're about to take off.",
+      "pt": "Estamos prestes a decolar.",
+      "category": "travel"
+    },
+    {
+      "id": 400,
+      "en": "Could you put your seat upright, please?",
+      "pt": "Poderia colocar seu assento na posição vertical, por favor?",
+      "category": "travel",
+      "context": "Avião"
+    },
+    {
+      "id": 401,
+      "en": "I'll have a window seat if possible.",
+      "pt": "Vou querer um assento na janela, se possível.",
+      "category": "travel",
+      "context": "Aeroporto"
+    },
+    {
+      "id": 402,
+      "en": "How long is the layover?",
+      "pt": "Quanto tempo é a escala?",
+      "category": "travel"
+    },
+    {
+      "id": 403,
+      "en": "I booked a red-eye to LA.",
+      "pt": "Reservei um voo noturno para LA.",
+      "category": "travel"
+    },
+    {
+      "id": 404,
+      "en": "My bag didn't make it on the flight.",
+      "pt": "Minha mala não chegou no voo.",
+      "category": "travel",
+      "context": "Aeroporto"
+    },
+    {
+      "id": 405,
+      "en": "Where's the baggage claim?",
+      "pt": "Onde fica a esteira de bagagem?",
+      "category": "travel",
+      "context": "Aeroporto"
+    },
+    {
+      "id": 406,
+      "en": "I've gotta catch my connecting flight.",
+      "pt": "Tenho que pegar meu voo de conexão.",
+      "category": "travel"
+    },
+    {
+      "id": 407,
+      "en": "Can you pick me up at the airport?",
+      "pt": "Pode me buscar no aeroporto?",
+      "category": "travel"
+    },
+    {
+      "id": 408,
+      "en": "I'll drop you off at the terminal.",
+      "pt": "Vou te deixar no terminal.",
+      "category": "travel"
+    },
+    {
+      "id": 409,
+      "en": "There's a lot of turbulence right now.",
+      "pt": "Tem muita turbulência agora.",
+      "category": "travel",
+      "context": "Avião"
+    },
+    {
+      "id": 410,
+      "en": "Could I get another blanket, please?",
+      "pt": "Poderia me dar outro cobertor, por favor?",
+      "category": "travel",
+      "context": "Avião"
+    },
+    {
+      "id": 411,
+      "en": "Excuse me, is this seat taken?",
+      "pt": "Com licença, este assento está ocupado?",
+      "category": "travel"
+    },
+    {
+      "id": 412,
+      "en": "The Uber's two minutes away.",
+      "pt": "O Uber está a dois minutos.",
+      "category": "travel"
+    },
+    {
+      "id": 413,
+      "en": "I'd rather take a Lyft this time.",
+      "pt": "Prefiro pegar um Lyft dessa vez.",
+      "category": "travel"
+    },
+    {
+      "id": 414,
+      "en": "Could you drop me off at the corner?",
+      "pt": "Pode me deixar na esquina?",
+      "category": "travel",
+      "context": "Uber"
+    },
+    {
+      "id": 415,
+      "en": "I'll just take a ride share.",
+      "pt": "Vou pegar um app de transporte mesmo.",
+      "category": "travel",
+      "context": "'ride share' = serviço tipo Uber/Lyft (no Brasil dizemos 'app de transporte')"
+    },
+    {
+      "id": 416,
+      "en": "Which subway line goes downtown?",
+      "pt": "Qual linha do metrô vai para o centro?",
+      "category": "travel",
+      "context": "Metrô"
+    },
+    {
+      "id": 417,
+      "en": "What stop do I get off at?",
+      "pt": "Em qual estação eu desço?",
+      "category": "travel",
+      "context": "Metrô"
+    },
+    {
+      "id": 418,
+      "en": "I think we missed our stop.",
+      "pt": "Acho que perdemos nossa parada.",
+      "category": "travel"
+    },
+    {
+      "id": 419,
+      "en": "Does this train go to Times Square?",
+      "pt": "Esse trem vai para a Times Square?",
+      "category": "travel",
+      "context": "Metrô"
+    },
+    {
+      "id": 420,
+      "en": "I'll get off at the next stop.",
+      "pt": "Vou descer na próxima parada.",
+      "category": "travel",
+      "context": "Ônibus"
+    },
+    {
+      "id": 421,
+      "en": "Where do I buy a metro card?",
+      "pt": "Onde compro o cartão do metrô?",
+      "category": "travel",
+      "context": "Metrô"
+    },
+    {
+      "id": 422,
+      "en": "How much is a one-way ticket?",
+      "pt": "Quanto custa uma passagem só de ida?",
+      "category": "travel"
+    },
+    {
+      "id": 423,
+      "en": "I'd like a round-trip ticket, please.",
+      "pt": "Eu gostaria de uma passagem de ida e volta, por favor.",
+      "category": "travel"
+    },
+    {
+      "id": 424,
+      "en": "When's the next bus coming?",
+      "pt": "Quando vem o próximo ônibus?",
+      "category": "travel",
+      "context": "Ônibus"
+    },
+    {
+      "id": 425,
+      "en": "Does this bus stop at Main Street?",
+      "pt": "Esse ônibus para na Main Street?",
+      "category": "travel",
+      "context": "Ônibus"
+    },
+    {
+      "id": 426,
+      "en": "I'm gonna miss my train.",
+      "pt": "Vou perder meu trem.",
+      "category": "travel"
+    },
+    {
+      "id": 427,
+      "en": "We need to fill up the tank.",
+      "pt": "Precisamos abastecer o tanque.",
+      "category": "travel",
+      "context": "Carro"
+    },
+    {
+      "id": 428,
+      "en": "There's a gas station up the road.",
+      "pt": "Tem um posto de gasolina logo adiante.",
+      "category": "travel",
+      "context": "Carro"
+    },
+    {
+      "id": 429,
+      "en": "The traffic's a nightmare today.",
+      "pt": "O trânsito está um pesadelo hoje.",
+      "category": "travel",
+      "context": "Carro"
+    },
+    {
+      "id": 430,
+      "en": "Let's set off early to beat traffic.",
+      "pt": "Vamos sair cedo para evitar o trânsito.",
+      "category": "travel"
+    },
+    {
+      "id": 431,
+      "en": "My GPS is rerouting us.",
+      "pt": "Meu GPS está nos redirecionando.",
+      "category": "travel",
+      "context": "Carro"
+    },
+    {
+      "id": 432,
+      "en": "Take a left at the next light.",
+      "pt": "Vire à esquerda no próximo semáforo.",
+      "category": "travel",
+      "context": "Carro"
+    },
+    {
+      "id": 433,
+      "en": "We're stuck in bumper-to-bumper traffic.",
+      "pt": "Estamos presos no trânsito parado.",
+      "category": "travel",
+      "context": "Carro"
+    },
+    {
+      "id": 434,
+      "en": "I think we're lost.",
+      "pt": "Acho que estamos perdidos.",
+      "category": "travel"
+    },
+    {
+      "id": 435,
+      "en": "Can you give me directions to the museum?",
+      "pt": "Você pode me dizer como chegar ao museu?",
+      "category": "travel"
+    },
+    {
+      "id": 436,
+      "en": "It's just around the corner.",
+      "pt": "Fica logo na esquina.",
+      "category": "travel"
+    },
+    {
+      "id": 437,
+      "en": "How far is it from here?",
+      "pt": "Quão longe fica daqui?",
+      "category": "travel"
+    },
+    {
+      "id": 438,
+      "en": "You'll wanna take the second exit.",
+      "pt": "Você vai querer pegar a segunda saída.",
+      "category": "travel",
+      "context": "Carro"
+    },
+    {
+      "id": 439,
+      "en": "Is it within walking distance?",
+      "pt": "Dá para ir andando?",
+      "category": "travel"
+    },
+    {
+      "id": 440,
+      "en": "I have a reservation under Smith.",
+      "pt": "Tenho uma reserva no nome Smith.",
+      "category": "travel",
+      "context": "Hotel"
+    },
+    {
+      "id": 441,
+      "en": "What time is check-in?",
+      "pt": "Que horas é o check-in?",
+      "category": "travel",
+      "context": "Hotel"
+    },
+    {
+      "id": 442,
+      "en": "When do we have to check out?",
+      "pt": "Que horas temos que fazer check-out?",
+      "category": "travel",
+      "context": "Hotel"
+    },
+    {
+      "id": 443,
+      "en": "Could I get a wake-up call at seven?",
+      "pt": "Poderia receber uma ligação para acordar às sete?",
+      "category": "travel",
+      "context": "Hotel"
+    },
+    {
+      "id": 444,
+      "en": "I'd like to order room service.",
+      "pt": "Eu gostaria de pedir room service.",
+      "category": "travel",
+      "context": "Hotel"
+    },
+    {
+      "id": 445,
+      "en": "The Wi-Fi in my room isn't working.",
+      "pt": "O Wi-Fi no meu quarto não está funcionando.",
+      "category": "travel",
+      "context": "Hotel"
+    },
+    {
+      "id": 446,
+      "en": "Could you send up some extra towels?",
+      "pt": "Poderia mandar algumas toalhas extras?",
+      "category": "travel",
+      "context": "Hotel"
+    },
+    {
+      "id": 447,
+      "en": "Is breakfast included?",
+      "pt": "O café da manhã está incluso?",
+      "category": "travel",
+      "context": "Hotel"
+    },
+    {
+      "id": 448,
+      "en": "What time does breakfast end?",
+      "pt": "Que horas termina o café da manhã?",
+      "category": "travel",
+      "context": "Hotel"
+    },
+    {
+      "id": 449,
+      "en": "The AC isn't cooling properly.",
+      "pt": "O ar condicionado não está gelando direito.",
+      "category": "travel",
+      "context": "Hotel"
+    },
+    {
+      "id": 450,
+      "en": "I'd like to extend my stay one more night.",
+      "pt": "Eu gostaria de estender minha estadia mais uma noite.",
+      "category": "travel",
+      "context": "Hotel"
+    },
+    {
+      "id": 451,
+      "en": "Do you have a room with a view?",
+      "pt": "Vocês têm um quarto com vista?",
+      "category": "travel",
+      "context": "Hotel"
+    },
+    {
+      "id": 452,
+      "en": "Where can I store my luggage?",
+      "pt": "Onde posso guardar minha bagagem?",
+      "category": "travel",
+      "context": "Hotel"
+    },
+    {
+      "id": 453,
+      "en": "Could you call me a cab?",
+      "pt": "Poderia chamar um táxi pra mim?",
+      "category": "travel",
+      "context": "Hotel"
+    },
+    {
+      "id": 454,
+      "en": "I'm here on vacation.",
+      "pt": "Estou aqui de férias.",
+      "category": "travel"
+    },
+    {
+      "id": 455,
+      "en": "I'm just here for business.",
+      "pt": "Estou aqui só a negócios.",
+      "category": "travel"
+    },
+    {
+      "id": 456,
+      "en": "How long will you be staying?",
+      "pt": "Por quanto tempo você vai ficar?",
+      "category": "travel"
+    },
+    {
+      "id": 457,
+      "en": "Could you take a picture of us?",
+      "pt": "Você poderia tirar uma foto da gente?",
+      "category": "travel",
+      "context": "Turismo"
+    },
+    {
+      "id": 458,
+      "en": "What are the must-see spots around here?",
+      "pt": "Quais são os pontos imperdíveis por aqui?",
+      "category": "travel",
+      "context": "Turismo"
+    },
+    {
+      "id": 459,
+      "en": "Is there a tourist info center nearby?",
+      "pt": "Tem um centro de informações turísticas por perto?",
+      "category": "travel",
+      "context": "Turismo"
+    },
+    {
+      "id": 460,
+      "en": "I'd love to do some sightseeing today.",
+      "pt": "Adoraria fazer um passeio turístico hoje.",
+      "category": "travel",
+      "context": "Turismo"
+    },
+    {
+      "id": 461,
+      "en": "How much is the entrance fee?",
+      "pt": "Quanto custa a entrada?",
+      "category": "travel",
+      "context": "Turismo"
+    },
+    {
+      "id": 462,
+      "en": "Where can I buy tickets?",
+      "pt": "Onde posso comprar ingressos?",
+      "category": "travel"
+    },
+    {
+      "id": 463,
+      "en": "Are there any guided tours?",
+      "pt": "Tem algum tour guiado?",
+      "category": "travel",
+      "context": "Turismo"
+    },
+    {
+      "id": 464,
+      "en": "I'll grab a ticket from the machine.",
+      "pt": "Vou pegar um bilhete na máquina.",
+      "category": "travel"
+    },
+    {
+      "id": 465,
+      "en": "Hop on, the bus is leaving!",
+      "pt": "Sobe, o ônibus vai sair!",
+      "category": "travel",
+      "context": "Ônibus"
+    },
+    {
+      "id": 466,
+      "en": "Mind the gap when you step off.",
+      "pt": "Cuidado com o vão ao descer.",
+      "category": "travel",
+      "context": "Metrô"
+    },
+    {
+      "id": 467,
+      "en": "Excuse me, where's the nearest station?",
+      "pt": "Com licença, onde fica a estação mais próxima?",
+      "category": "travel"
+    },
+    {
+      "id": 468,
+      "en": "Do I need to transfer trains?",
+      "pt": "Preciso trocar de trem?",
+      "category": "travel",
+      "context": "'transfer trains' = trocar de linha/trem (baldeação é termo técnico/regional)"
+    },
+    {
+      "id": 469,
+      "en": "Which platform does the train leave from?",
+      "pt": "De qual plataforma o trem sai?",
+      "category": "travel"
+    },
+    {
+      "id": 470,
+      "en": "I'll just grab an Uber to the hotel.",
+      "pt": "Vou pegar um Uber até o hotel.",
+      "category": "travel"
+    },
+    {
+      "id": 471,
+      "en": "Could you pop the trunk?",
+      "pt": "Pode abrir o porta-malas?",
+      "category": "travel",
+      "context": "Uber"
+    },
+    {
+      "id": 472,
+      "en": "I'm meeting someone at the gate.",
+      "pt": "Vou encontrar alguém no portão.",
+      "category": "travel",
+      "context": "Aeroporto"
+    },
+    {
+      "id": 473,
+      "en": "We're about to start boarding.",
+      "pt": "Estamos prestes a começar o embarque.",
+      "category": "travel",
+      "context": "Aeroporto"
+    },
+    {
+      "id": 474,
+      "en": "Final boarding call for flight 220.",
+      "pt": "Última chamada para o voo 220.",
+      "category": "travel",
+      "context": "Aeroporto"
+    },
+    {
+      "id": 475,
+      "en": "Please fasten your seatbelt.",
+      "pt": "Por favor, aperte o cinto de segurança.",
+      "category": "travel",
+      "context": "Avião"
+    },
+    {
+      "id": 476,
+      "en": "The flight attendant will be right with you.",
+      "pt": "O comissário já vem te atender.",
+      "category": "travel",
+      "context": "Avião"
+    },
+    {
+      "id": 477,
+      "en": "I'd like an aisle seat, please.",
+      "pt": "Eu gostaria de um assento no corredor, por favor.",
+      "category": "travel",
+      "context": "Aeroporto"
+    },
+    {
+      "id": 478,
+      "en": "We're gonna stop over in Tokyo.",
+      "pt": "Vamos fazer escala em Tóquio.",
+      "category": "travel"
+    },
+    {
+      "id": 479,
+      "en": "I'll just lay over for a few hours.",
+      "pt": "Vou ficar só algumas horas na escala.",
+      "category": "travel",
+      "context": "'lay over' = fazer escala curta no aeroporto"
+    },
+    {
+      "id": 480,
+      "en": "Have you got any travel insurance?",
+      "pt": "Você tem seguro viagem?",
+      "category": "travel"
+    },
+    {
+      "id": 481,
+      "en": "Don't forget your passport.",
+      "pt": "Não esqueça seu passaporte.",
+      "category": "travel"
+    },
+    {
+      "id": 482,
+      "en": "I need to exchange some money.",
+      "pt": "Preciso trocar dinheiro.",
+      "category": "travel"
+    },
+    {
+      "id": 483,
+      "en": "Where's the nearest ATM?",
+      "pt": "Onde fica o caixa eletrônico mais próximo?",
+      "category": "travel"
+    },
+    {
+      "id": 484,
+      "en": "Can I pay with a credit card?",
+      "pt": "Posso pagar com cartão de crédito?",
+      "category": "travel"
+    },
+    {
+      "id": 485,
+      "en": "I'm running late for my flight.",
+      "pt": "Estou atrasado para meu voo.",
+      "category": "travel",
+      "context": "Aeroporto"
+    },
+    {
+      "id": 486,
+      "en": "Is this the right way to the beach?",
+      "pt": "É por aqui mesmo para a praia?",
+      "category": "travel"
+    },
+    {
+      "id": 487,
+      "en": "I'll just walk it from here.",
+      "pt": "Vou só andando a partir daqui.",
+      "category": "travel"
+    },
+    {
+      "id": 488,
+      "en": "Where do I catch the shuttle?",
+      "pt": "Onde pego o ônibus de transfer?",
+      "category": "travel",
+      "context": "Aeroporto"
+    },
+    {
+      "id": 489,
+      "en": "Have a safe trip!",
+      "pt": "Faça uma boa viagem!",
+      "category": "travel"
+    },
+    {
+      "id": 490,
+      "en": "Welcome aboard!",
+      "pt": "Bem-vindo a bordo!",
+      "category": "travel",
+      "context": "Avião"
+    },
+    {
+      "id": 491,
+      "en": "Can I try this on?",
+      "pt": "Posso experimentar isso?",
+      "category": "shopping",
+      "context": "Em loja de roupa"
+    },
+    {
+      "id": 492,
+      "en": "Do you take Apple Pay?",
+      "pt": "Vocês aceitam Apple Pay?",
+      "category": "shopping"
+    },
+    {
+      "id": 493,
+      "en": "How much is this?",
+      "pt": "Quanto custa isso?",
+      "category": "shopping"
+    },
+    {
+      "id": 494,
+      "en": "Is this on sale?",
+      "pt": "Isso está em promoção?",
+      "category": "shopping"
+    },
+    {
+      "id": 495,
+      "en": "Where's the fitting room?",
+      "pt": "Onde fica o provador?",
+      "category": "shopping",
+      "context": "Loja de roupas"
+    },
+    {
+      "id": 496,
+      "en": "Do you have this in a medium?",
+      "pt": "Vocês têm isso em tamanho médio?",
+      "category": "shopping"
+    },
+    {
+      "id": 497,
+      "en": "I'll just take this one.",
+      "pt": "Vou levar só esse.",
+      "category": "shopping"
+    },
+    {
+      "id": 498,
+      "en": "Can you ring this up for me?",
+      "pt": "Pode passar isso no caixa pra mim?",
+      "category": "shopping"
+    },
+    {
+      "id": 499,
+      "en": "I'm just browsing, thanks.",
+      "pt": "Só estou olhando, obrigado.",
+      "category": "shopping",
+      "context": "Quando o atendente oferece ajuda"
+    },
+    {
+      "id": 500,
+      "en": "Do you have this in another color?",
+      "pt": "Vocês têm isso em outra cor?",
+      "category": "shopping"
+    },
+    {
+      "id": 501,
+      "en": "Is there a discount on this?",
+      "pt": "Tem algum desconto nisso?",
+      "category": "shopping"
+    },
+    {
+      "id": 502,
+      "en": "Can I get a receipt, please?",
+      "pt": "Posso pegar o recibo, por favor?",
+      "category": "shopping"
+    },
+    {
+      "id": 503,
+      "en": "I'd like to return this.",
+      "pt": "Gostaria de devolver isso.",
+      "category": "shopping"
+    },
+    {
+      "id": 504,
+      "en": "Do you have any coupons I can use?",
+      "pt": "Vocês têm algum cupom que eu possa usar?",
+      "category": "shopping"
+    },
+    {
+      "id": 505,
+      "en": "It's buy one get one free, right?",
+      "pt": "É pague um leve dois, certo?",
+      "category": "shopping",
+      "context": "BOGO"
+    },
+    {
+      "id": 506,
+      "en": "Where can I find the self-checkout?",
+      "pt": "Onde fica o caixa de autoatendimento?",
+      "category": "shopping",
+      "context": "Supermercado"
+    },
+    {
+      "id": 507,
+      "en": "Do you guys deliver?",
+      "pt": "Vocês fazem entrega?",
+      "category": "shopping"
+    },
+    {
+      "id": 508,
+      "en": "How much is shipping?",
+      "pt": "Quanto custa o frete?",
+      "category": "shopping"
+    },
+    {
+      "id": 509,
+      "en": "Can I pay in installments?",
+      "pt": "Posso parcelar?",
+      "category": "shopping"
+    },
+    {
+      "id": 510,
+      "en": "I'll pay with cash.",
+      "pt": "Vou pagar em dinheiro.",
+      "category": "shopping"
+    },
+    {
+      "id": 511,
+      "en": "Can I just tap my card?",
+      "pt": "Posso só aproximar o cartão?",
+      "category": "shopping",
+      "context": "Pagamento contactless"
+    },
+    {
+      "id": 512,
+      "en": "Do you have a loyalty program?",
+      "pt": "Vocês têm programa de fidelidade?",
+      "category": "shopping"
+    },
+    {
+      "id": 513,
+      "en": "Is this in stock?",
+      "pt": "Isso está em estoque?",
+      "category": "shopping"
+    },
+    {
+      "id": 514,
+      "en": "Sorry, we're out of stock.",
+      "pt": "Desculpe, está fora de estoque.",
+      "category": "shopping"
+    },
+    {
+      "id": 515,
+      "en": "When will it be back in stock?",
+      "pt": "Quando vai voltar pro estoque?",
+      "category": "shopping"
+    },
+    {
+      "id": 516,
+      "en": "It's back-ordered for two weeks.",
+      "pt": "Está com entrega atrasada por duas semanas.",
+      "category": "shopping"
+    },
+    {
+      "id": 517,
+      "en": "Can you knock a few bucks off?",
+      "pt": "Dá pra abaixar uns trocados?",
+      "category": "shopping",
+      "context": "Pechinchando"
+    },
+    {
+      "id": 518,
+      "en": "What's your best price?",
+      "pt": "Qual é o melhor preço?",
+      "category": "shopping",
+      "context": "Pechinchando"
+    },
+    {
+      "id": 519,
+      "en": "I'm gonna stock up on these.",
+      "pt": "Vou estocar essas coisas.",
+      "category": "shopping"
+    },
+    {
+      "id": 520,
+      "en": "We ran out of milk again.",
+      "pt": "Acabou o leite de novo.",
+      "category": "shopping"
+    },
+    {
+      "id": 521,
+      "en": "Can you grab me a cart?",
+      "pt": "Pode pegar um carrinho pra mim?",
+      "category": "shopping",
+      "context": "Supermercado"
+    },
+    {
+      "id": 522,
+      "en": "I left my cart over there.",
+      "pt": "Deixei meu carrinho ali.",
+      "category": "shopping"
+    },
+    {
+      "id": 523,
+      "en": "Can I check out here?",
+      "pt": "Posso pagar aqui?",
+      "category": "shopping",
+      "context": "Caixa"
+    },
+    {
+      "id": 524,
+      "en": "Paper or plastic?",
+      "pt": "Saco de papel ou plástico?",
+      "category": "shopping",
+      "context": "Pergunta clássica do supermercado"
+    },
+    {
+      "id": 525,
+      "en": "I brought my own bags.",
+      "pt": "Trouxe minhas próprias sacolas.",
+      "category": "shopping"
+    },
+    {
+      "id": 526,
+      "en": "Did you find everything okay?",
+      "pt": "Encontrou tudo que precisava?",
+      "category": "shopping",
+      "context": "Pergunta padrão do caixa"
+    },
+    {
+      "id": 527,
+      "en": "I think you charged me twice.",
+      "pt": "Acho que você cobrou duas vezes.",
+      "category": "shopping"
+    },
+    {
+      "id": 528,
+      "en": "Can I speak to a manager?",
+      "pt": "Posso falar com o gerente?",
+      "category": "shopping",
+      "context": "Reclamação"
+    },
+    {
+      "id": 529,
+      "en": "This came up wrong on the receipt.",
+      "pt": "Isso saiu errado no recibo.",
+      "category": "shopping"
+    },
+    {
+      "id": 530,
+      "en": "Can you scan this again?",
+      "pt": "Pode escanear isso de novo?",
+      "category": "shopping",
+      "context": "Pedindo pra passar item no leitor do caixa"
+    },
+    {
+      "id": 531,
+      "en": "It rang up at the wrong price.",
+      "pt": "Foi cobrado pelo preço errado.",
+      "category": "shopping"
+    },
+    {
+      "id": 532,
+      "en": "I'd like to exchange this for a smaller size.",
+      "pt": "Gostaria de trocar isso por um tamanho menor.",
+      "category": "shopping"
+    },
+    {
+      "id": 533,
+      "en": "Do you offer a warranty?",
+      "pt": "Vocês oferecem garantia?",
+      "category": "shopping"
+    },
+    {
+      "id": 534,
+      "en": "Is this covered under warranty?",
+      "pt": "Isso está coberto pela garantia?",
+      "category": "shopping"
+    },
+    {
+      "id": 535,
+      "en": "I wanna check out as a guest.",
+      "pt": "Quero finalizar a compra como visitante.",
+      "category": "shopping",
+      "context": "Compra online"
+    },
+    {
+      "id": 536,
+      "en": "My order hasn't arrived yet.",
+      "pt": "Meu pedido ainda não chegou.",
+      "category": "shopping"
+    },
+    {
+      "id": 537,
+      "en": "Can I track my package?",
+      "pt": "Posso rastrear meu pacote?",
+      "category": "shopping"
+    },
+    {
+      "id": 538,
+      "en": "Amazon delivers it tomorrow.",
+      "pt": "A Amazon entrega amanhã.",
+      "category": "shopping"
+    },
+    {
+      "id": 539,
+      "en": "I added it to my cart.",
+      "pt": "Coloquei no carrinho.",
+      "category": "shopping",
+      "context": "Compra online"
+    },
+    {
+      "id": 540,
+      "en": "Let me read the reviews first.",
+      "pt": "Deixa eu ler as avaliações primeiro.",
+      "category": "shopping"
+    },
+    {
+      "id": 541,
+      "en": "It got really good reviews.",
+      "pt": "Recebeu avaliações muito boas.",
+      "category": "shopping"
+    },
+    {
+      "id": 542,
+      "en": "I picked out a nice gift for her.",
+      "pt": "Escolhi um belo presente pra ela.",
+      "category": "shopping"
+    },
+    {
+      "id": 543,
+      "en": "These jeans don't fit right.",
+      "pt": "Esse jeans não serviu direito.",
+      "category": "shopping"
+    },
+    {
+      "id": 544,
+      "en": "Do you have anything cheaper?",
+      "pt": "Vocês têm algo mais barato?",
+      "category": "shopping"
+    },
+    {
+      "id": 545,
+      "en": "That's a rip-off.",
+      "pt": "Isso é um roubo.",
+      "category": "shopping"
+    },
+    {
+      "id": 546,
+      "en": "What a steal!",
+      "pt": "Que pechincha!",
+      "category": "shopping"
+    },
+    {
+      "id": 547,
+      "en": "I got it for half off.",
+      "pt": "Comprei pela metade do preço.",
+      "category": "shopping"
+    },
+    {
+      "id": 548,
+      "en": "Everything's 30% off today.",
+      "pt": "Tudo com 30% de desconto hoje.",
+      "category": "shopping"
+    },
+    {
+      "id": 549,
+      "en": "Black Friday deals are insane.",
+      "pt": "As ofertas de Black Friday são absurdas.",
+      "category": "shopping"
+    },
+    {
+      "id": 550,
+      "en": "Can I use a gift card?",
+      "pt": "Posso usar um vale-presente?",
+      "category": "shopping"
+    },
+    {
+      "id": 551,
+      "en": "How do I redeem this code?",
+      "pt": "Como eu uso esse código?",
+      "category": "shopping",
+      "context": "Cupom online"
+    },
+    {
+      "id": 552,
+      "en": "The promo code isn't working.",
+      "pt": "O código promocional não está funcionando.",
+      "category": "shopping"
+    },
+    {
+      "id": 553,
+      "en": "I'd like to apply this coupon.",
+      "pt": "Gostaria de aplicar esse cupom.",
+      "category": "shopping"
+    },
+    {
+      "id": 554,
+      "en": "Just swipe your card here.",
+      "pt": "Só passa seu cartão aqui.",
+      "category": "shopping"
+    },
+    {
+      "id": 555,
+      "en": "Insert your chip, please.",
+      "pt": "Insira o chip, por favor.",
+      "category": "shopping"
+    },
+    {
+      "id": 556,
+      "en": "Would you like to round up for charity?",
+      "pt": "Gostaria de arredondar para caridade?",
+      "category": "shopping"
+    },
+    {
+      "id": 557,
+      "en": "Email or print receipt?",
+      "pt": "Recibo por e-mail ou impresso?",
+      "category": "shopping"
+    },
+    {
+      "id": 558,
+      "en": "I'll take two of these.",
+      "pt": "Vou levar dois desses.",
+      "category": "shopping"
+    },
+    {
+      "id": 559,
+      "en": "These shoes are killing me.",
+      "pt": "Esses sapatos estão me matando.",
+      "category": "shopping",
+      "context": "Sapato apertado"
+    },
+    {
+      "id": 560,
+      "en": "Do they have it in my size?",
+      "pt": "Eles têm no meu tamanho?",
+      "category": "shopping"
+    },
+    {
+      "id": 561,
+      "en": "Can you hold this for me?",
+      "pt": "Pode reservar isso pra mim?",
+      "category": "shopping"
+    },
+    {
+      "id": 562,
+      "en": "I'm gonna sleep on it.",
+      "pt": "Vou pensar a respeito.",
+      "category": "shopping",
+      "context": "Decisão de compra"
+    },
+    {
+      "id": 563,
+      "en": "I can't decide between these two.",
+      "pt": "Não consigo decidir entre esses dois.",
+      "category": "shopping"
+    },
+    {
+      "id": 564,
+      "en": "Which one would you recommend?",
+      "pt": "Qual você recomendaria?",
+      "category": "shopping"
+    },
+    {
+      "id": 565,
+      "en": "What's the difference between these?",
+      "pt": "Qual a diferença entre esses?",
+      "category": "shopping"
+    },
+    {
+      "id": 566,
+      "en": "Is this any good?",
+      "pt": "Isso presta?",
+      "category": "shopping"
+    },
+    {
+      "id": 567,
+      "en": "I love this — I gotta have it.",
+      "pt": "Adorei isso — tenho que ter.",
+      "category": "shopping"
+    },
+    {
+      "id": 568,
+      "en": "It's a little out of my budget.",
+      "pt": "Está um pouco fora do meu orçamento.",
+      "category": "shopping"
+    },
+    {
+      "id": 569,
+      "en": "I'm trying to stick to a budget.",
+      "pt": "Estou tentando manter o orçamento.",
+      "category": "shopping"
+    },
+    {
+      "id": 570,
+      "en": "I need to pick up a few things.",
+      "pt": "Preciso pegar algumas coisinhas.",
+      "category": "shopping"
+    },
+    {
+      "id": 571,
+      "en": "Let's hit up the mall later.",
+      "pt": "Vamos passar no shopping mais tarde.",
+      "category": "shopping"
+    },
+    {
+      "id": 572,
+      "en": "Do you have a bigger size in the back?",
+      "pt": "Tem um tamanho maior no estoque?",
+      "category": "shopping"
+    },
+    {
+      "id": 573,
+      "en": "Can I get a price check on this?",
+      "pt": "Pode verificar o preço disso?",
+      "category": "shopping"
+    },
+    {
+      "id": 574,
+      "en": "It's on clearance.",
+      "pt": "Está em liquidação.",
+      "category": "shopping"
+    },
+    {
+      "id": 575,
+      "en": "Final sale, no returns.",
+      "pt": "Venda final, sem devolução.",
+      "category": "shopping"
+    },
+    {
+      "id": 576,
+      "en": "Within 30 days with the receipt.",
+      "pt": "Dentro de 30 dias com o recibo.",
+      "category": "shopping",
+      "context": "Política de devolução"
+    },
+    {
+      "id": 577,
+      "en": "Free shipping on orders over fifty bucks.",
+      "pt": "Frete grátis em compras acima de cinquenta dólares.",
+      "category": "shopping"
+    },
+    {
+      "id": 578,
+      "en": "I wanna show off my new jacket.",
+      "pt": "Quero mostrar minha jaqueta nova.",
+      "category": "shopping"
+    },
+    {
+      "id": 579,
+      "en": "My credit card got declined.",
+      "pt": "Meu cartão de crédito foi recusado.",
+      "category": "shopping"
+    },
+    {
+      "id": 580,
+      "en": "Try a different card.",
+      "pt": "Tenta outro cartão.",
+      "category": "shopping"
+    },
+    {
+      "id": 581,
+      "en": "Do you split the bill?",
+      "pt": "Vocês dividem a conta?",
+      "category": "shopping"
+    },
+    {
+      "id": 582,
+      "en": "Can I pay half now and half later?",
+      "pt": "Posso pagar metade agora e metade depois?",
+      "category": "shopping"
+    },
+    {
+      "id": 583,
+      "en": "I'd like to open a store credit card.",
+      "pt": "Gostaria de abrir um cartão da loja.",
+      "category": "shopping"
+    },
+    {
+      "id": 584,
+      "en": "What's your return policy?",
+      "pt": "Qual é a política de devolução?",
+      "category": "shopping"
+    },
+    {
+      "id": 585,
+      "en": "Can I get store credit instead?",
+      "pt": "Posso ficar com crédito na loja?",
+      "category": "shopping"
+    },
+    {
+      "id": 586,
+      "en": "It came damaged in the box.",
+      "pt": "Veio danificado na caixa.",
+      "category": "shopping"
+    },
+    {
+      "id": 587,
+      "en": "I wanna file a complaint.",
+      "pt": "Quero registrar uma reclamação.",
+      "category": "shopping"
+    },
+    {
+      "id": 588,
+      "en": "Customer service was super helpful.",
+      "pt": "O atendimento foi super prestativo.",
+      "category": "shopping"
+    },
+    {
+      "id": 589,
+      "en": "Let's check out — the line's getting long.",
+      "pt": "Vamos pagar — a fila está aumentando.",
+      "category": "shopping"
+    },
+    {
+      "id": 590,
+      "en": "I'm so stoked for the trip.",
+      "pt": "Tô super animado pra viagem.",
+      "category": "feelings",
+      "context": "'stoked' = muito animado, empolgado"
+    },
+    {
+      "id": 591,
+      "en": "That's a total bummer.",
+      "pt": "Que furada.",
+      "category": "feelings",
+      "context": "'bummer' = decepção, situação chata"
+    },
+    {
+      "id": 592,
+      "en": "No way, you're kidding!",
+      "pt": "Sem chance, tá brincando!",
+      "category": "feelings",
+      "context": "Expressão de surpresa total"
+    },
+    {
+      "id": 593,
+      "en": "Are you serious right now?",
+      "pt": "Tá falando sério?",
+      "category": "feelings",
+      "context": "Surpresa ou indignação"
+    },
+    {
+      "id": 594,
+      "en": "Shut up, that's amazing!",
+      "pt": "Que isso, que demais!",
+      "category": "feelings",
+      "context": "'shut up' aqui = 'que isso!', não é grosseiro"
+    },
+    {
+      "id": 595,
+      "en": "Honestly, I'm fed up.",
+      "pt": "Sinceramente, tô de saco cheio.",
+      "category": "feelings",
+      "context": "'fed up' = cansado, saco cheio"
+    },
+    {
+      "id": 596,
+      "en": "I'm so pissed off right now.",
+      "pt": "Tô puto da vida agora.",
+      "category": "feelings",
+      "context": "'pissed off' = irritado, com raiva"
+    },
+    {
+      "id": 597,
+      "en": "Fair enough, I get it.",
+      "pt": "Justo, entendi.",
+      "category": "feelings",
+      "context": "'fair enough' = aceitando o ponto do outro"
+    },
+    {
+      "id": 598,
+      "en": "Makes sense to me.",
+      "pt": "Faz sentido pra mim.",
+      "category": "feelings",
+      "context": "Concordando com algo lógico"
+    },
+    {
+      "id": 599,
+      "en": "I feel you, man.",
+      "pt": "Te entendo, cara.",
+      "category": "feelings",
+      "context": "'I feel you' = empatia, entendo o que sente"
+    },
+    {
+      "id": 600,
+      "en": "Totally, I agree.",
+      "pt": "Total, concordo.",
+      "category": "feelings",
+      "context": "'totally' = concordância forte"
+    },
+    {
+      "id": 601,
+      "en": "Exactly, that's what I mean.",
+      "pt": "Exato, é isso que eu quero dizer.",
+      "category": "feelings",
+      "context": "Concordando enfaticamente"
+    },
+    {
+      "id": 602,
+      "en": "Preach! You're so right.",
+      "pt": "Falou tudo! Cê tá certíssimo.",
+      "category": "feelings",
+      "context": "'preach' = concordo totalmente, é exatamente isso"
+    },
+    {
+      "id": 603,
+      "en": "Facts, no cap.",
+      "pt": "Verdade, sem mentira.",
+      "category": "feelings",
+      "context": "'facts' = isso é verdade; 'no cap' = sem mentira"
+    },
+    {
+      "id": 604,
+      "en": "I'm down for that.",
+      "pt": "Tô dentro.",
+      "category": "feelings",
+      "context": "'I'm down' = topo, tô a fim"
+    },
+    {
+      "id": 605,
+      "en": "Nah, I'm out.",
+      "pt": "Nem, tô fora.",
+      "category": "feelings",
+      "context": "'I'm out' = não tô a fim, fora dessa"
+    },
+    {
+      "id": 606,
+      "en": "OMG, that's hilarious!",
+      "pt": "Meu Deus, que hilário!",
+      "category": "feelings",
+      "context": "Reação de diversão e surpresa"
+    },
+    {
+      "id": 607,
+      "en": "Holy crap, did you see that?",
+      "pt": "Caraca, viu aquilo?",
+      "category": "feelings",
+      "context": "'holy crap' = expressão de espanto"
+    },
+    {
+      "id": 608,
+      "en": "For real? That happened?",
+      "pt": "Sério? Isso aconteceu?",
+      "category": "feelings",
+      "context": "'for real' = pedindo confirmação"
+    },
+    {
+      "id": 609,
+      "en": "Get out of here!",
+      "pt": "Sai daí, vai!",
+      "category": "feelings",
+      "context": "Expressão de descrença, não literal"
+    },
+    {
+      "id": 610,
+      "en": "Get out of here!",
+      "pt": "Fala sério!",
+      "category": "feelings",
+      "context": "Expressão de descrença, NÃO é literal — equivale a 'fala sério!' / 'tá brincando!'"
+    },
+    {
+      "id": 611,
+      "en": "I'm hyped, can't wait!",
+      "pt": "Tô animadão, mal posso esperar!",
+      "category": "feelings",
+      "context": "'hyped' = muito animado"
+    },
+    {
+      "id": 612,
+      "en": "That's awesome, dude!",
+      "pt": "Isso é demais, cara!",
+      "category": "feelings",
+      "context": "Elogio casual"
+    },
+    {
+      "id": 613,
+      "en": "I'm gonna lose it.",
+      "pt": "Vou pirar.",
+      "category": "feelings",
+      "context": "Frustração ou empolgação extrema"
+    },
+    {
+      "id": 614,
+      "en": "I wanna scream right now.",
+      "pt": "Tô com vontade de gritar agora.",
+      "category": "feelings",
+      "context": "Frustração intensa"
+    },
+    {
+      "id": 615,
+      "en": "I'm head over heels.",
+      "pt": "Tô apaixonadinho.",
+      "category": "feelings",
+      "context": "'head over heels' = apaixonado"
+    },
+    {
+      "id": 616,
+      "en": "I'm crazy about her.",
+      "pt": "Sou louco por ela.",
+      "category": "feelings",
+      "context": "Expressando paixão"
+    },
+    {
+      "id": 617,
+      "en": "That sucks, I'm sorry.",
+      "pt": "Que ruim, sinto muito.",
+      "category": "feelings",
+      "context": "'that sucks' = isso é péssimo"
+    },
+    {
+      "id": 618,
+      "en": "I'm not gonna lie, I'm worried.",
+      "pt": "Não vou mentir, tô preocupado.",
+      "category": "feelings",
+      "context": "'not gonna lie' = honestamente"
+    },
+    {
+      "id": 619,
+      "en": "Honestly, I'm exhausted.",
+      "pt": "Sinceramente, tô esgotado.",
+      "category": "feelings",
+      "context": "Cansaço extremo"
+    },
+    {
+      "id": 620,
+      "en": "I'm beat, gotta crash.",
+      "pt": "Tô morto, preciso dormir.",
+      "category": "feelings",
+      "context": "'beat' = exausto; 'crash' = dormir"
+    },
+    {
+      "id": 621,
+      "en": "I'm so over it.",
+      "pt": "Já cansei disso.",
+      "category": "feelings",
+      "context": "'over it' = farto, cansado"
+    },
+    {
+      "id": 622,
+      "en": "That's so cringe.",
+      "pt": "Que vergonha alheia.",
+      "category": "feelings",
+      "context": "'cringe' = constrangedor"
+    },
+    {
+      "id": 623,
+      "en": "I can't even, it's too much.",
+      "pt": "Não consigo nem, é demais.",
+      "category": "feelings",
+      "context": "'I can't even' = sem palavras"
+    },
+    {
+      "id": 624,
+      "en": "I'm freaking out.",
+      "pt": "Tô surtando.",
+      "category": "feelings",
+      "context": "'freaking out' = pirando, surtando"
+    },
+    {
+      "id": 625,
+      "en": "Chill out, it's fine.",
+      "pt": "Relaxa, tá tudo bem.",
+      "category": "feelings",
+      "context": "Acalmando alguém"
+    },
+    {
+      "id": 626,
+      "en": "I'm low-key happy about it.",
+      "pt": "Tô meio feliz com isso.",
+      "category": "feelings",
+      "context": "'low-key' = sutilmente, discretamente"
+    },
+    {
+      "id": 627,
+      "en": "I'm high-key obsessed.",
+      "pt": "Tô totalmente obcecado.",
+      "category": "feelings",
+      "context": "'high-key' = abertamente, intensamente"
+    },
+    {
+      "id": 628,
+      "en": "That's so dope!",
+      "pt": "Isso é massa demais!",
+      "category": "feelings",
+      "context": "'dope' = incrível, maneiro"
+    },
+    {
+      "id": 629,
+      "en": "Sick, I love it!",
+      "pt": "Irado, adorei!",
+      "category": "feelings",
+      "context": "'sick' = ótimo, irado (gíria)"
+    },
+    {
+      "id": 630,
+      "en": "Nah, not really.",
+      "pt": "Nem, na real não.",
+      "category": "feelings",
+      "context": "Discordância suave"
+    },
+    {
+      "id": 631,
+      "en": "I beg to differ.",
+      "pt": "Discordo, com licença.",
+      "category": "feelings",
+      "context": "Discordando educadamente"
+    },
+    {
+      "id": 632,
+      "en": "For sure, count me in.",
+      "pt": "Com certeza, pode contar comigo.",
+      "category": "feelings",
+      "context": "'for sure' = concordância plena"
+    },
+    {
+      "id": 633,
+      "en": "Hell yeah, let's do it!",
+      "pt": "Claro que sim, bora!",
+      "category": "feelings",
+      "context": "Empolgação para topar algo"
+    },
+    {
+      "id": 634,
+      "en": "Hell no, I ain't doing that.",
+      "pt": "De jeito nenhum, não vou fazer isso.",
+      "category": "feelings",
+      "context": "Recusa enfática"
+    },
+    {
+      "id": 635,
+      "en": "I'm so done with this.",
+      "pt": "Tô de saco cheio disso.",
+      "category": "feelings",
+      "context": "'so done' = cansado, sem paciência"
+    },
+    {
+      "id": 636,
+      "en": "That blew my mind!",
+      "pt": "Isso me deixou de queixo caído!",
+      "category": "feelings",
+      "context": "'blew my mind' = me surpreendeu muito"
+    },
+    {
+      "id": 637,
+      "en": "I'm shook, no joke.",
+      "pt": "Tô chocado, sem brincadeira.",
+      "category": "feelings",
+      "context": "'shook' = chocado, abalado"
+    },
+    {
+      "id": 638,
+      "en": "That's lit, fam!",
+      "pt": "Tá insano, mano!",
+      "category": "feelings",
+      "context": "'lit' = sensacional, animado; 'fam' = parça, mano (de 'family')"
+    },
+    {
+      "id": 639,
+      "en": "I'm proud of you, seriously.",
+      "pt": "Tô orgulhoso de você, sério.",
+      "category": "feelings",
+      "context": "Demonstração de orgulho"
+    },
+    {
+      "id": 640,
+      "en": "I'm so embarrassed right now.",
+      "pt": "Que vergonha agora.",
+      "category": "feelings",
+      "context": "Constrangimento"
+    },
+    {
+      "id": 641,
+      "en": "I wanna cry, honestly.",
+      "pt": "Tô com vontade de chorar, sério.",
+      "category": "feelings",
+      "context": "Tristeza emocional"
+    },
+    {
+      "id": 642,
+      "en": "I'm bored to death.",
+      "pt": "Tô morrendo de tédio.",
+      "category": "feelings",
+      "context": "Tédio extremo"
+    },
+    {
+      "id": 643,
+      "en": "I'm confused as heck.",
+      "pt": "Tô confuso pra caramba.",
+      "category": "feelings",
+      "context": "'as heck' = pra caramba"
+    },
+    {
+      "id": 644,
+      "en": "I have no clue, dude.",
+      "pt": "Não faço ideia, cara.",
+      "category": "feelings",
+      "context": "Sem entender nada"
+    },
+    {
+      "id": 645,
+      "en": "That's freaking awesome!",
+      "pt": "Isso é maneiro pra caramba!",
+      "category": "feelings",
+      "context": "'freaking' = forma suavizada de palavrão"
+    },
+    {
+      "id": 646,
+      "en": "I'm scared out of my mind.",
+      "pt": "Tô morrendo de medo.",
+      "category": "feelings",
+      "context": "Medo extremo"
+    },
+    {
+      "id": 647,
+      "en": "That creeps me out.",
+      "pt": "Isso me dá arrepio.",
+      "category": "feelings",
+      "context": "'creeps me out' = me dá arrepio, medo"
+    },
+    {
+      "id": 648,
+      "en": "I'm jealous, not gonna lie.",
+      "pt": "Tô com inveja, vou falar a verdade.",
+      "category": "feelings",
+      "context": "Admitindo ciúme/inveja"
+    },
+    {
+      "id": 649,
+      "en": "I'm bitter about it.",
+      "pt": "Tô amargurado com isso.",
+      "category": "feelings",
+      "context": "Ressentimento"
+    },
+    {
+      "id": 650,
+      "en": "That's so unfair.",
+      "pt": "Que injusto.",
+      "category": "feelings",
+      "context": "Reclamação de injustiça"
+    },
+    {
+      "id": 651,
+      "en": "I've had it up to here.",
+      "pt": "Cheguei no meu limite.",
+      "category": "feelings",
+      "context": "'had it up to here' = saco cheio"
+    },
+    {
+      "id": 652,
+      "en": "I'm grateful, truly.",
+      "pt": "Tô grato, de verdade.",
+      "category": "feelings",
+      "context": "Gratidão sincera"
+    },
+    {
+      "id": 653,
+      "en": "I'm blessed, honestly.",
+      "pt": "Tô abençoado, sinceramente.",
+      "category": "feelings",
+      "context": "Sentindo-se bem com a vida"
+    },
+    {
+      "id": 654,
+      "en": "I'm in love, dude.",
+      "pt": "Tô apaixonado, cara.",
+      "category": "feelings",
+      "context": "Confissão de amor"
+    },
+    {
+      "id": 655,
+      "en": "I miss you so bad.",
+      "pt": "Tô com tanta saudade.",
+      "category": "feelings",
+      "context": "'so bad' = pra caramba"
+    },
+    {
+      "id": 656,
+      "en": "I'm bummed I missed it.",
+      "pt": "Que pena que perdi.",
+      "category": "feelings",
+      "context": "Decepção por perder algo"
+    },
+    {
+      "id": 657,
+      "en": "Ugh, that's annoying.",
+      "pt": "Ai, que chato.",
+      "category": "feelings",
+      "context": "Irritação leve"
+    },
+    {
+      "id": 658,
+      "en": "It is what it is.",
+      "pt": "É o que é.",
+      "category": "feelings",
+      "context": "Aceitação resignada"
+    },
+    {
+      "id": 659,
+      "en": "Whatever, I don't care.",
+      "pt": "Tanto faz, não tô nem aí.",
+      "category": "feelings",
+      "context": "Indiferença"
+    },
+    {
+      "id": 660,
+      "en": "I couldn't care less.",
+      "pt": "Não dou a mínima.",
+      "category": "feelings",
+      "context": "Total falta de interesse"
+    },
+    {
+      "id": 661,
+      "en": "I'm all in, let's go.",
+      "pt": "Tô totalmente dentro, bora.",
+      "category": "feelings",
+      "context": "'all in' = comprometido, dentro"
+    },
+    {
+      "id": 662,
+      "en": "I'm not feeling it today.",
+      "pt": "Não tô a fim hoje.",
+      "category": "feelings",
+      "context": "Sem disposição"
+    },
+    {
+      "id": 663,
+      "en": "I've got mixed feelings.",
+      "pt": "Tô com sentimentos mistos.",
+      "category": "feelings",
+      "context": "Sentimentos contraditórios"
+    },
+    {
+      "id": 664,
+      "en": "That hit me hard.",
+      "pt": "Isso me pegou pesado.",
+      "category": "feelings",
+      "context": "Impacto emocional forte"
+    },
+    {
+      "id": 665,
+      "en": "I'm flattered, really.",
+      "pt": "Tô lisonjeado, de verdade.",
+      "category": "feelings",
+      "context": "Recebendo elogio"
+    },
+    {
+      "id": 666,
+      "en": "Honestly, I'm impressed.",
+      "pt": "Sinceramente, tô impressionado.",
+      "category": "feelings",
+      "context": "Admiração genuína"
+    },
+    {
+      "id": 667,
+      "en": "I'm gutted about the news.",
+      "pt": "Tô arrasado com a notícia.",
+      "category": "feelings",
+      "context": "'gutted' = devastado"
+    },
+    {
+      "id": 668,
+      "en": "I'm thrilled for you!",
+      "pt": "Tô super feliz por você!",
+      "category": "feelings",
+      "context": "'thrilled' = empolgado, feliz"
+    },
+    {
+      "id": 669,
+      "en": "That's the worst, ugh.",
+      "pt": "Isso é o pior, eca.",
+      "category": "feelings",
+      "context": "Reclamação"
+    },
+    {
+      "id": 670,
+      "en": "I'm in a funk lately.",
+      "pt": "Tô meio pra baixo ultimamente.",
+      "category": "feelings",
+      "context": "'in a funk' = desanimado"
+    },
+    {
+      "id": 671,
+      "en": "I'm on cloud nine.",
+      "pt": "Tô nas nuvens.",
+      "category": "feelings",
+      "context": "'on cloud nine' = super feliz"
+    },
+    {
+      "id": 672,
+      "en": "I've got butterflies.",
+      "pt": "Tô com frio na barriga.",
+      "category": "feelings",
+      "context": "Nervosismo ou paixão"
+    },
+    {
+      "id": 673,
+      "en": "I'm a nervous wreck.",
+      "pt": "Tô um caco de nervoso.",
+      "category": "feelings",
+      "context": "Nervosismo extremo"
+    },
+    {
+      "id": 674,
+      "en": "I'm chillin', no worries.",
+      "pt": "Tô de boa, relaxa.",
+      "category": "feelings",
+      "context": "'chillin'' = relaxando"
+    },
+    {
+      "id": 675,
+      "en": "Dude, that's whack.",
+      "pt": "Cara, isso é zoado.",
+      "category": "feelings",
+      "context": "'whack' = ruim, zoado"
+    },
+    {
+      "id": 676,
+      "en": "I ain't mad about it.",
+      "pt": "Tô tranquilo com isso.",
+      "category": "feelings",
+      "context": "Aceitação positiva"
+    },
+    {
+      "id": 677,
+      "en": "I'm starting to lose hope.",
+      "pt": "Tô começando a perder a esperança.",
+      "category": "feelings",
+      "context": "Desânimo crescente"
+    },
+    {
+      "id": 678,
+      "en": "I'm rooting for you.",
+      "pt": "Tô torcendo por você.",
+      "category": "feelings",
+      "context": "Apoio e torcida"
+    },
+    {
+      "id": 679,
+      "en": "Spot on, you nailed it.",
+      "pt": "Na mosca, acertou em cheio.",
+      "category": "feelings",
+      "context": "'spot on' = exato, perfeito"
+    },
+    {
+      "id": 680,
+      "en": "Eh, I'm not convinced.",
+      "pt": "Hmm, não tô convencido.",
+      "category": "feelings",
+      "context": "Discordância hesitante"
+    },
+    {
+      "id": 681,
+      "en": "I'm lit, this party rocks!",
+      "pt": "Tô animadão, essa festa tá bombando!",
+      "category": "feelings",
+      "context": "'lit' = animado, em alto astral"
+    },
+    {
+      "id": 682,
+      "en": "I'm sick of waiting.",
+      "pt": "Tô cansado de esperar.",
+      "category": "feelings",
+      "context": "'sick of' = farto de"
+    },
+    {
+      "id": 683,
+      "en": "Wow, that's a relief!",
+      "pt": "Nossa, que alívio!",
+      "category": "feelings",
+      "context": "Alívio após preocupação"
+    },
+    {
+      "id": 684,
+      "en": "I'm speechless, wow.",
+      "pt": "Tô sem palavras, uau.",
+      "category": "feelings",
+      "context": "Surpresa ou choque"
+    },
+    {
+      "id": 685,
+      "en": "Could you do me a favor?",
+      "pt": "Você pode me fazer um favor?",
+      "category": "help"
+    },
+    {
+      "id": 686,
+      "en": "Sorry to bother you, but I'm lost.",
+      "pt": "Desculpe incomodar, mas estou perdido.",
+      "category": "help",
+      "context": "Forma educada de pedir ajuda a estranho"
+    },
+    {
+      "id": 687,
+      "en": "Excuse me, do you know where the bathroom is?",
+      "pt": "Com licença, você sabe onde fica o banheiro?",
+      "category": "help"
+    },
+    {
+      "id": 688,
+      "en": "Can you help me out for a second?",
+      "pt": "Você pode me ajudar um segundo?",
+      "category": "help"
+    },
+    {
+      "id": 689,
+      "en": "Could you possibly give me a hand with this?",
+      "pt": "Você poderia me dar uma mão com isso?",
+      "category": "help",
+      "context": "Pedido bem educado"
+    },
+    {
+      "id": 690,
+      "en": "Would you mind helping me out?",
+      "pt": "Você se importaria de me ajudar?",
+      "category": "help"
+    },
+    {
+      "id": 691,
+      "en": "Do you happen to know what time it is?",
+      "pt": "Por acaso você sabe que horas são?",
+      "category": "help"
+    },
+    {
+      "id": 692,
+      "en": "I was wondering if you could help me.",
+      "pt": "Eu estava me perguntando se você poderia me ajudar.",
+      "category": "help"
+    },
+    {
+      "id": 693,
+      "en": "How do I get to Times Square?",
+      "pt": "Como eu chego na Times Square?",
+      "category": "help"
+    },
+    {
+      "id": 694,
+      "en": "Which way is the subway station?",
+      "pt": "Para que lado fica a estação de metrô?",
+      "category": "help"
+    },
+    {
+      "id": 695,
+      "en": "I'm trying to find Main Street.",
+      "pt": "Estou tentando achar a Main Street.",
+      "category": "help"
+    },
+    {
+      "id": 696,
+      "en": "Can you point me in the right direction?",
+      "pt": "Você pode me apontar a direção certa?",
+      "category": "help"
+    },
+    {
+      "id": 697,
+      "en": "I think I'm lost. Can you help?",
+      "pt": "Acho que estou perdido. Você pode ajudar?",
+      "category": "help"
+    },
+    {
+      "id": 698,
+      "en": "Is the bus stop nearby?",
+      "pt": "O ponto de ônibus fica perto?",
+      "category": "help"
+    },
+    {
+      "id": 699,
+      "en": "Could you walk me through it?",
+      "pt": "Você poderia me explicar passo a passo?",
+      "category": "help"
+    },
+    {
+      "id": 700,
+      "en": "I need a hand with these bags.",
+      "pt": "Preciso de uma mão com essas sacolas.",
+      "category": "help"
+    },
+    {
+      "id": 701,
+      "en": "Need a hand?",
+      "pt": "Precisa de ajuda?",
+      "category": "help",
+      "context": "Oferecendo ajuda casualmente"
+    },
+    {
+      "id": 702,
+      "en": "Got it, or do you need help?",
+      "pt": "Conseguiu, ou precisa de ajuda?",
+      "category": "help"
+    },
+    {
+      "id": 703,
+      "en": "I've got it, thanks.",
+      "pt": "Eu dou conta, obrigado.",
+      "category": "help",
+      "context": "Recusando ajuda educadamente"
+    },
+    {
+      "id": 704,
+      "en": "No, I'm good, but thanks anyway.",
+      "pt": "Não, tô bem, mas obrigado mesmo assim.",
+      "category": "help"
+    },
+    {
+      "id": 705,
+      "en": "Thanks a million!",
+      "pt": "Muito obrigado mesmo!",
+      "category": "help",
+      "context": "Agradecimento informal e enfático"
+    },
+    {
+      "id": 706,
+      "en": "I owe you one.",
+      "pt": "Te devo essa.",
+      "category": "help",
+      "context": "Agradecimento por favor recebido"
+    },
+    {
+      "id": 707,
+      "en": "I really appreciate it.",
+      "pt": "Eu agradeço muito.",
+      "category": "help"
+    },
+    {
+      "id": 708,
+      "en": "You're a lifesaver!",
+      "pt": "Você é um anjo!",
+      "category": "help",
+      "context": "Agradecimento exagerado e caloroso"
+    },
+    {
+      "id": 709,
+      "en": "Thanks so much for your help.",
+      "pt": "Muito obrigado pela sua ajuda.",
+      "category": "help"
+    },
+    {
+      "id": 710,
+      "en": "Could you look up the address for me?",
+      "pt": "Você poderia procurar o endereço pra mim?",
+      "category": "help"
+    },
+    {
+      "id": 711,
+      "en": "Can you help me figure this out?",
+      "pt": "Você pode me ajudar a entender isso?",
+      "category": "help"
+    },
+    {
+      "id": 712,
+      "en": "I can't work out how this thing works.",
+      "pt": "Não consigo resolver como essa coisa funciona.",
+      "category": "help"
+    },
+    {
+      "id": 713,
+      "en": "Watch out, there's a car coming!",
+      "pt": "Cuidado, vem um carro!",
+      "category": "help"
+    },
+    {
+      "id": 714,
+      "en": "Look out behind you!",
+      "pt": "Cuidado atrás de você!",
+      "category": "help"
+    },
+    {
+      "id": 715,
+      "en": "Can you back me up on this?",
+      "pt": "Você pode me apoiar nisso?",
+      "category": "help"
+    },
+    {
+      "id": 716,
+      "en": "Don't give up, I'll help you.",
+      "pt": "Não desista, eu vou te ajudar.",
+      "category": "help"
+    },
+    {
+      "id": 717,
+      "en": "I'll look into it for you.",
+      "pt": "Vou dar uma olhada nisso pra você.",
+      "category": "help"
+    },
+    {
+      "id": 718,
+      "en": "I'll get back to you on that.",
+      "pt": "Te dou um retorno sobre isso.",
+      "category": "help"
+    },
+    {
+      "id": 719,
+      "en": "Could I borrow your phone real quick?",
+      "pt": "Posso pegar seu celular emprestado rapidinho?",
+      "category": "help"
+    },
+    {
+      "id": 720,
+      "en": "Can I borrow a pen?",
+      "pt": "Posso pegar uma caneta emprestada?",
+      "category": "help"
+    },
+    {
+      "id": 721,
+      "en": "Hey, can you spot me twenty bucks?",
+      "pt": "Ei, você pode me emprestar vinte dólares?",
+      "category": "help",
+      "context": "Pedindo dinheiro emprestado entre amigos"
+    },
+    {
+      "id": 722,
+      "en": "Could you watch my stuff for a minute?",
+      "pt": "Você poderia ficar de olho nas minhas coisas um minuto?",
+      "category": "help"
+    },
+    {
+      "id": 723,
+      "en": "Mind keeping an eye on my bag?",
+      "pt": "Se importa de ficar de olho na minha bolsa?",
+      "category": "help"
+    },
+    {
+      "id": 724,
+      "en": "Can you take care of the dog this weekend?",
+      "pt": "Você pode cuidar do cachorro esse fim de semana?",
+      "category": "help"
+    },
+    {
+      "id": 725,
+      "en": "Would you mind giving me a ride home?",
+      "pt": "Você se importaria de me dar uma carona pra casa?",
+      "category": "help"
+    },
+    {
+      "id": 726,
+      "en": "Any chance I could borrow your car tonight?",
+      "pt": "Tem chance de eu pegar seu carro emprestado hoje à noite?",
+      "category": "help"
+    },
+    {
+      "id": 727,
+      "en": "What's the Wi-Fi password?",
+      "pt": "Qual a senha do Wi-Fi?",
+      "category": "help"
+    },
+    {
+      "id": 728,
+      "en": "Do you guys have Wi-Fi here?",
+      "pt": "Vocês têm Wi-Fi aqui?",
+      "category": "help"
+    },
+    {
+      "id": 729,
+      "en": "Is there a charger I could use?",
+      "pt": "Tem um carregador que eu possa usar?",
+      "category": "help"
+    },
+    {
+      "id": 730,
+      "en": "My phone died, can I use yours?",
+      "pt": "Meu celular descarregou, posso usar o seu?",
+      "category": "help"
+    },
+    {
+      "id": 731,
+      "en": "Call 911, this is an emergency!",
+      "pt": "Liga pro 911, é uma emergência!",
+      "category": "help"
+    },
+    {
+      "id": 732,
+      "en": "I need help, please!",
+      "pt": "Preciso de ajuda, por favor!",
+      "category": "help"
+    },
+    {
+      "id": 733,
+      "en": "Somebody call an ambulance!",
+      "pt": "Alguém chame uma ambulância!",
+      "category": "help"
+    },
+    {
+      "id": 734,
+      "en": "Is there a doctor here?",
+      "pt": "Tem um médico aqui?",
+      "category": "help"
+    },
+    {
+      "id": 735,
+      "en": "I think I need to go to the hospital.",
+      "pt": "Acho que preciso ir pro hospital.",
+      "category": "help"
+    },
+    {
+      "id": 736,
+      "en": "Help! I can't find my kid!",
+      "pt": "Socorro! Não acho meu filho!",
+      "category": "help"
+    },
+    {
+      "id": 737,
+      "en": "Can you call the police?",
+      "pt": "Você pode chamar a polícia?",
+      "category": "help"
+    },
+    {
+      "id": 738,
+      "en": "I'm not feeling well, can you help me?",
+      "pt": "Não estou me sentindo bem, você pode me ajudar?",
+      "category": "help"
+    },
+    {
+      "id": 739,
+      "en": "Excuse me, I think I dropped my wallet.",
+      "pt": "Com licença, acho que deixei cair minha carteira.",
+      "category": "help"
+    },
+    {
+      "id": 740,
+      "en": "Pardon me, are you in line?",
+      "pt": "Perdão, você está na fila?",
+      "category": "help"
+    },
+    {
+      "id": 741,
+      "en": "Excuse me, you dropped something.",
+      "pt": "Com licença, você deixou cair uma coisa.",
+      "category": "help"
+    },
+    {
+      "id": 742,
+      "en": "Can you recommend a good restaurant nearby?",
+      "pt": "Você pode recomendar um bom restaurante por perto?",
+      "category": "help"
+    },
+    {
+      "id": 743,
+      "en": "Got any recommendations for coffee around here?",
+      "pt": "Tem alguma recomendação de café por aqui?",
+      "category": "help"
+    },
+    {
+      "id": 744,
+      "en": "Where's a good place to eat?",
+      "pt": "Onde tem um bom lugar pra comer?",
+      "category": "help"
+    },
+    {
+      "id": 745,
+      "en": "Any tips for visiting this city?",
+      "pt": "Alguma dica pra visitar essa cidade?",
+      "category": "help"
+    },
+    {
+      "id": 746,
+      "en": "What would you suggest I order?",
+      "pt": "O que você sugere que eu peça?",
+      "category": "help"
+    },
+    {
+      "id": 747,
+      "en": "Could you spell that for me?",
+      "pt": "Você poderia soletrar isso pra mim?",
+      "category": "help"
+    },
+    {
+      "id": 748,
+      "en": "How do you say this in English?",
+      "pt": "Como você fala isso em inglês?",
+      "category": "help"
+    },
+    {
+      "id": 749,
+      "en": "Could you speak a little slower, please?",
+      "pt": "Você poderia falar um pouco mais devagar, por favor?",
+      "category": "help"
+    },
+    {
+      "id": 750,
+      "en": "I don't understand, could you explain?",
+      "pt": "Não entendi, você pode explicar?",
+      "category": "help"
+    },
+    {
+      "id": 751,
+      "en": "Mind if I ask you a quick question?",
+      "pt": "Se importa se eu te fizer uma pergunta rápida?",
+      "category": "help"
+    },
+    {
+      "id": 752,
+      "en": "I'm gonna need some help with this.",
+      "pt": "Vou precisar de ajuda com isso.",
+      "category": "help"
+    },
+    {
+      "id": 753,
+      "en": "Wanna help me move this couch?",
+      "pt": "Quer me ajudar a mover esse sofá?",
+      "category": "help"
+    },
+    {
+      "id": 754,
+      "en": "I gotta ask you something real quick.",
+      "pt": "Preciso te perguntar uma coisa rapidinho.",
+      "category": "help"
+    },
+    {
+      "id": 755,
+      "en": "Let's figure this out together.",
+      "pt": "Vamos resolver isso juntos.",
+      "category": "help"
+    },
+    {
+      "id": 756,
+      "en": "Hey, could you hold the door?",
+      "pt": "Ei, você pode segurar a porta?",
+      "category": "help"
+    },
+    {
+      "id": 757,
+      "en": "Mind passing me the salt?",
+      "pt": "Se importa de me passar o sal?",
+      "category": "help"
+    },
+    {
+      "id": 758,
+      "en": "Could you grab that for me?",
+      "pt": "Você poderia pegar aquilo pra mim?",
+      "category": "help"
+    },
+    {
+      "id": 759,
+      "en": "Can you reach that top shelf?",
+      "pt": "Você consegue alcançar a prateleira de cima?",
+      "category": "help"
+    },
+    {
+      "id": 760,
+      "en": "Do you mind if I sit here?",
+      "pt": "Você se importa se eu sentar aqui?",
+      "category": "help"
+    },
+    {
+      "id": 761,
+      "en": "Would you mind taking our photo?",
+      "pt": "Você se importaria de tirar nossa foto?",
+      "category": "help"
+    },
+    {
+      "id": 762,
+      "en": "I'd really appreciate your help.",
+      "pt": "Eu agradeceria muito sua ajuda.",
+      "category": "help"
+    },
+    {
+      "id": 763,
+      "en": "If it's not too much trouble, could you call them?",
+      "pt": "Se não for muito incômodo, você poderia ligar pra eles?",
+      "category": "help"
+    },
+    {
+      "id": 764,
+      "en": "Sorry to ask, but do you have a minute?",
+      "pt": "Desculpa pedir, mas você tem um minuto?",
+      "category": "help"
+    },
+    {
+      "id": 765,
+      "en": "Could you recommend a good hotel?",
+      "pt": "Você poderia recomendar um bom hotel?",
+      "category": "help"
+    },
+    {
+      "id": 766,
+      "en": "Where can I find a pharmacy?",
+      "pt": "Onde posso encontrar uma farmácia?",
+      "category": "help"
+    },
+    {
+      "id": 767,
+      "en": "Excuse me, where's the nearest gas station?",
+      "pt": "Com licença, onde fica o posto mais próximo?",
+      "category": "help"
+    },
+    {
+      "id": 768,
+      "en": "How much further to the airport?",
+      "pt": "Quanto falta pro aeroporto?",
+      "category": "help"
+    },
+    {
+      "id": 769,
+      "en": "Do you know if this train goes downtown?",
+      "pt": "Você sabe se esse trem vai pro centro?",
+      "category": "help"
+    },
+    {
+      "id": 770,
+      "en": "Could you let me know when we get there?",
+      "pt": "Você pode me avisar quando a gente chegar?",
+      "category": "help"
+    },
+    {
+      "id": 771,
+      "en": "Can someone help me out over here?",
+      "pt": "Alguém pode me ajudar aqui?",
+      "category": "help"
+    },
+    {
+      "id": 772,
+      "en": "I'd love some help if you've got time.",
+      "pt": "Eu adoraria uma ajuda se você tiver tempo.",
+      "category": "help"
+    },
+    {
+      "id": 773,
+      "en": "Anything I can do to help?",
+      "pt": "Tem alguma coisa que eu possa fazer pra ajudar?",
+      "category": "help"
+    },
+    {
+      "id": 774,
+      "en": "Just let me know if you need anything.",
+      "pt": "Só me avise se precisar de alguma coisa.",
+      "category": "help"
+    },
+    {
+      "id": 775,
+      "en": "Don't worry, I've got your back.",
+      "pt": "Não se preocupa, eu te apoio.",
+      "category": "help",
+      "context": "Frase comum de apoio entre amigos"
+    },
+    {
+      "id": 776,
+      "en": "You really saved my day, thanks!",
+      "pt": "Você salvou meu dia mesmo, obrigado!",
+      "category": "help"
+    },
+    {
+      "id": 777,
+      "en": "Sorry, I left you on read.",
+      "pt": "Desculpa, te deixei no vácuo.",
+      "category": "phone",
+      "context": "'left on read' = visualizou e não respondeu"
+    },
+    {
+      "id": 778,
+      "en": "Hey, can you hear me?",
+      "pt": "Ei, consegue me ouvir?",
+      "category": "phone",
+      "context": "checar áudio em ligação"
+    },
+    {
+      "id": 779,
+      "en": "You're breaking up.",
+      "pt": "Tá cortando.",
+      "category": "phone",
+      "context": "ligação com sinal ruim"
+    },
+    {
+      "id": 780,
+      "en": "I'll call you right back.",
+      "pt": "Já te ligo de volta.",
+      "category": "phone",
+      "context": "promessa de retornar ligação"
+    },
+    {
+      "id": 781,
+      "en": "Who's this?",
+      "pt": "Quem é?",
+      "category": "phone",
+      "context": "atender número desconhecido"
+    },
+    {
+      "id": 782,
+      "en": "BRB, my mom's calling.",
+      "pt": "Já volto, minha mãe tá ligando.",
+      "category": "phone",
+      "context": "BRB = be right back"
+    },
+    {
+      "id": 783,
+      "en": "TTYL, gotta run.",
+      "pt": "Falo com você depois, preciso ir.",
+      "category": "phone",
+      "context": "TTYL = talk to you later"
+    },
+    {
+      "id": 784,
+      "en": "IDK, let me check.",
+      "pt": "Sei lá, deixa eu ver.",
+      "category": "phone",
+      "context": "IDK = I don't know"
+    },
+    {
+      "id": 785,
+      "en": "LMK when you're free.",
+      "pt": "Me avisa quando estiver livre.",
+      "category": "phone",
+      "context": "LMK = let me know"
+    },
+    {
+      "id": 786,
+      "en": "OMW, be there in five.",
+      "pt": "Tô a caminho, chego em cinco.",
+      "category": "phone",
+      "context": "OMW = on my way"
+    },
+    {
+      "id": 787,
+      "en": "NVM, I figured it out.",
+      "pt": "Deixa, já resolvi.",
+      "category": "phone",
+      "context": "NVM = nevermind"
+    },
+    {
+      "id": 788,
+      "en": "GTG, talk later.",
+      "pt": "Tenho que ir, falo depois.",
+      "category": "phone",
+      "context": "GTG = got to go"
+    },
+    {
+      "id": 789,
+      "en": "TBH, I don't even use that app.",
+      "pt": "Sinceramente, eu nem uso esse app.",
+      "category": "phone",
+      "context": "TBH = to be honest"
+    },
+    {
+      "id": 790,
+      "en": "NGL, her story was cute.",
+      "pt": "Não vou mentir, o story dela tava fofo.",
+      "category": "phone",
+      "context": "NGL = not gonna lie"
+    },
+    {
+      "id": 791,
+      "en": "FYI, my phone's about to die.",
+      "pt": "Só pra você saber, meu celular tá quase descarregando.",
+      "category": "phone",
+      "context": "FYI = for your information"
+    },
+    {
+      "id": 792,
+      "en": "I think he's ghosting me.",
+      "pt": "Acho que ele tá me dando bolo.",
+      "category": "phone",
+      "context": "'ghost' = sumir sem responder"
+    },
+    {
+      "id": 793,
+      "en": "Did you see my DM?",
+      "pt": "Viu minha DM?",
+      "category": "phone",
+      "context": "DM = direct message"
+    },
+    {
+      "id": 794,
+      "en": "He slid into my DMs.",
+      "pt": "Ele me chamou na DM.",
+      "category": "phone",
+      "context": "'slide into DMs' = chamar na DM com interesse"
+    },
+    {
+      "id": 795,
+      "en": "The Wi-Fi sucks here.",
+      "pt": "O Wi-Fi aqui é horrível.",
+      "category": "phone",
+      "context": "reclamação comum"
+    },
+    {
+      "id": 796,
+      "en": "I have no signal.",
+      "pt": "Tô sem sinal.",
+      "category": "phone",
+      "context": "no service"
+    },
+    {
+      "id": 797,
+      "en": "My battery's dying.",
+      "pt": "Meu celular tá descarregando.",
+      "category": "phone",
+      "context": "bateria acabando"
+    },
+    {
+      "id": 798,
+      "en": "Do you have a charger I can borrow?",
+      "pt": "Você tem um carregador que eu possa usar?",
+      "category": "phone",
+      "context": "pedir carregador emprestado"
+    },
+    {
+      "id": 799,
+      "en": "My phone's at 3%.",
+      "pt": "Meu celular tá em 3%.",
+      "category": "phone",
+      "context": "bateria crítica"
+    },
+    {
+      "id": 800,
+      "en": "I cracked my screen again.",
+      "pt": "Quebrei a tela de novo.",
+      "category": "phone",
+      "context": "tela trincada"
+    },
+    {
+      "id": 801,
+      "en": "The video keeps buffering.",
+      "pt": "O vídeo fica travando pra carregar.",
+      "category": "phone",
+      "context": "buffering = carregando"
+    },
+    {
+      "id": 802,
+      "en": "My internet is super lagging.",
+      "pt": "Minha internet tá lenta demais.",
+      "category": "phone",
+      "context": "lag = lentidão"
+    },
+    {
+      "id": 803,
+      "en": "Can you FaceTime me later?",
+      "pt": "Dá pra você me chamar no FaceTime depois?",
+      "category": "phone",
+      "context": "FaceTime = videochamada Apple"
+    },
+    {
+      "id": 804,
+      "en": "I'm hopping on the Zoom now.",
+      "pt": "Tô entrando no Zoom agora.",
+      "category": "phone",
+      "context": "entrar em videochamada"
+    },
+    {
+      "id": 805,
+      "en": "You're on mute.",
+      "pt": "Você tá no mudo.",
+      "category": "phone",
+      "context": "clássico do Zoom"
+    },
+    {
+      "id": 806,
+      "en": "Sorry, I was on mute.",
+      "pt": "Foi mal, eu tava no mudo.",
+      "category": "phone",
+      "context": "se desculpar pelo mute"
+    },
+    {
+      "id": 807,
+      "en": "Can you turn your camera on?",
+      "pt": "Dá pra ligar a câmera?",
+      "category": "phone",
+      "context": "pedir pra ligar câmera"
+    },
+    {
+      "id": 808,
+      "en": "I'll send you the link.",
+      "pt": "Te mando o link.",
+      "category": "phone",
+      "context": "compartilhar link"
+    },
+    {
+      "id": 809,
+      "en": "Did you get my email?",
+      "pt": "Recebeu meu e-mail?",
+      "category": "phone",
+      "context": "confirmar e-mail"
+    },
+    {
+      "id": 810,
+      "en": "It went to my spam folder.",
+      "pt": "Foi pro lixo eletrônico.",
+      "category": "phone",
+      "context": "spam folder"
+    },
+    {
+      "id": 811,
+      "en": "Hello? Is anyone there?",
+      "pt": "Alô? Tem alguém aí?",
+      "category": "phone",
+      "context": "atender ligação"
+    },
+    {
+      "id": 812,
+      "en": "Hold on, let me put you on speaker.",
+      "pt": "Espera, vou colocar no viva-voz.",
+      "category": "phone",
+      "context": "'speaker' = viva-voz"
+    },
+    {
+      "id": 813,
+      "en": "I'm gonna have to call you back.",
+      "pt": "Vou ter que te ligar de volta.",
+      "category": "phone",
+      "context": "interromper ligação"
+    },
+    {
+      "id": 814,
+      "en": "Sorry, wrong number.",
+      "pt": "Desculpa, número errado.",
+      "category": "phone",
+      "context": "discou errado"
+    },
+    {
+      "id": 815,
+      "en": "I'll leave you a voicemail.",
+      "pt": "Vou te deixar uma mensagem de voz.",
+      "category": "phone",
+      "context": "voicemail = caixa postal"
+    },
+    {
+      "id": 816,
+      "en": "Check your voicemail.",
+      "pt": "Vê sua caixa postal.",
+      "category": "phone",
+      "context": "lembrete de voicemail"
+    },
+    {
+      "id": 817,
+      "en": "I missed your call.",
+      "pt": "Perdi sua ligação.",
+      "category": "phone",
+      "context": "missed call"
+    },
+    {
+      "id": 818,
+      "en": "Don't text and drive.",
+      "pt": "Não fica mexendo no celular dirigindo.",
+      "category": "phone",
+      "context": "campanha de segurança"
+    },
+    {
+      "id": 819,
+      "en": "I'm gonna text her real quick.",
+      "pt": "Vou mandar uma mensagem rapidinho pra ela.",
+      "category": "phone",
+      "context": "texto rápido"
+    },
+    {
+      "id": 820,
+      "en": "She liked my post!",
+      "pt": "Ela curtiu meu post!",
+      "category": "phone",
+      "context": "like em post"
+    },
+    {
+      "id": 821,
+      "en": "Did you see her story?",
+      "pt": "Viu o story dela?",
+      "category": "phone",
+      "context": "Instagram story"
+    },
+    {
+      "id": 822,
+      "en": "Tag me in the photo.",
+      "pt": "Me marca na foto.",
+      "category": "phone",
+      "context": "tag = marcar"
+    },
+    {
+      "id": 823,
+      "en": "I just unfollowed him.",
+      "pt": "Acabei de deixar de seguir ele.",
+      "category": "phone",
+      "context": "unfollow"
+    },
+    {
+      "id": 824,
+      "en": "I had to block her.",
+      "pt": "Tive que bloquear ela.",
+      "category": "phone",
+      "context": "block contato"
+    },
+    {
+      "id": 825,
+      "en": "How many followers do you have?",
+      "pt": "Quantos seguidores você tem?",
+      "category": "phone",
+      "context": "social media metric"
+    },
+    {
+      "id": 826,
+      "en": "That post went viral.",
+      "pt": "Esse post bombou.",
+      "category": "phone",
+      "context": "go viral"
+    },
+    {
+      "id": 827,
+      "en": "I'm taking a break from social media.",
+      "pt": "Tô dando uma pausa nas redes sociais.",
+      "category": "phone",
+      "context": "detox digital"
+    },
+    {
+      "id": 828,
+      "en": "Can you AirDrop me that pic?",
+      "pt": "Dá pra você me mandar essa foto pelo AirDrop?",
+      "category": "phone",
+      "context": "AirDrop = transferência Apple"
+    },
+    {
+      "id": 829,
+      "en": "Send it to my WhatsApp.",
+      "pt": "Manda no meu WhatsApp.",
+      "category": "phone",
+      "context": "WhatsApp"
+    },
+    {
+      "id": 830,
+      "en": "What's your number?",
+      "pt": "Qual seu número?",
+      "category": "phone",
+      "context": "pegar contato"
+    },
+    {
+      "id": 831,
+      "en": "I'll save your contact.",
+      "pt": "Vou salvar seu contato.",
+      "category": "phone",
+      "context": "salvar número"
+    },
+    {
+      "id": 832,
+      "en": "Drop your Insta.",
+      "pt": "Me passa seu Insta.",
+      "category": "phone",
+      "context": "pedir Instagram"
+    },
+    {
+      "id": 833,
+      "en": "I'll follow you back.",
+      "pt": "Vou te seguir de volta.",
+      "category": "phone",
+      "context": "follow back"
+    },
+    {
+      "id": 834,
+      "en": "My data ran out.",
+      "pt": "Acabaram meus dados móveis.",
+      "category": "phone",
+      "context": "'data' = pacote de dados móveis"
+    },
+    {
+      "id": 835,
+      "en": "Connect to the Wi-Fi.",
+      "pt": "Conecta no Wi-Fi.",
+      "category": "phone",
+      "context": "connect Wi-Fi"
+    },
+    {
+      "id": 836,
+      "en": "Try turning it off and on again.",
+      "pt": "Tenta desligar e ligar de novo.",
+      "category": "phone",
+      "context": "tech support clássico"
+    },
+    {
+      "id": 837,
+      "en": "My phone's frozen.",
+      "pt": "Meu celular travou.",
+      "category": "phone",
+      "context": "frozen = travado"
+    },
+    {
+      "id": 838,
+      "en": "I need to update my phone.",
+      "pt": "Preciso atualizar o celular.",
+      "category": "phone",
+      "context": "system update"
+    },
+    {
+      "id": 839,
+      "en": "I dropped my phone in water.",
+      "pt": "Deixei meu celular cair na água.",
+      "category": "phone",
+      "context": "acidente comum"
+    },
+    {
+      "id": 840,
+      "en": "I lost my phone.",
+      "pt": "Perdi meu celular.",
+      "category": "phone",
+      "context": "perda do celular"
+    },
+    {
+      "id": 841,
+      "en": "Can you call my phone real quick?",
+      "pt": "Pode ligar pro meu celular rapidinho?",
+      "category": "phone",
+      "context": "achar celular perdido"
+    },
+    {
+      "id": 842,
+      "en": "Put it on silent.",
+      "pt": "Coloca no silencioso.",
+      "category": "phone",
+      "context": "silent mode"
+    },
+    {
+      "id": 843,
+      "en": "My phone's on do not disturb.",
+      "pt": "Meu celular tá no não perturbe.",
+      "category": "phone",
+      "context": "DND mode"
+    },
+    {
+      "id": 844,
+      "en": "I'll DM you the address.",
+      "pt": "Te mando o endereço na DM.",
+      "category": "phone",
+      "context": "DM info"
+    },
+    {
+      "id": 845,
+      "en": "She's been online all day.",
+      "pt": "Ela tá online o dia todo.",
+      "category": "phone",
+      "context": "status online"
+    },
+    {
+      "id": 846,
+      "en": "Stop double texting me.",
+      "pt": "Para de mandar mensagem em cima de mensagem.",
+      "category": "phone",
+      "context": "double text"
+    },
+    {
+      "id": 847,
+      "en": "I'll ping you on Slack.",
+      "pt": "Te chamo no Slack.",
+      "category": "phone",
+      "context": "ping at work"
+    },
+    {
+      "id": 848,
+      "en": "Did you reply all by accident?",
+      "pt": "Você respondeu pra todos sem querer?",
+      "category": "phone",
+      "context": "reply all fail"
+    },
+    {
+      "id": 849,
+      "en": "Forward me that email.",
+      "pt": "Encaminha esse e-mail pra mim.",
+      "category": "phone",
+      "context": "forward = encaminhar"
+    },
+    {
+      "id": 850,
+      "en": "My inbox is a mess.",
+      "pt": "Minha caixa de entrada tá uma bagunça.",
+      "category": "phone",
+      "context": "inbox lotado"
+    },
+    {
+      "id": 851,
+      "en": "I haven't checked my email yet.",
+      "pt": "Ainda não vi meu e-mail.",
+      "category": "phone",
+      "context": "email pendente"
+    },
+    {
+      "id": 852,
+      "en": "The app keeps crashing.",
+      "pt": "O app fica fechando sozinho.",
+      "category": "phone",
+      "context": "app crash"
+    },
+    {
+      "id": 853,
+      "en": "I gotta delete some apps.",
+      "pt": "Tenho que apagar uns apps.",
+      "category": "phone",
+      "context": "free up space"
+    },
+    {
+      "id": 854,
+      "en": "My storage is full.",
+      "pt": "Meu armazenamento tá cheio.",
+      "category": "phone",
+      "context": "storage full"
+    },
+    {
+      "id": 855,
+      "en": "Screenshot it and send it to me.",
+      "pt": "Tira print e me manda.",
+      "category": "phone",
+      "context": "screenshot"
+    },
+    {
+      "id": 856,
+      "en": "Did you see the meme I sent?",
+      "pt": "Viu o meme que eu mandei?",
+      "category": "phone",
+      "context": "meme sharing"
+    },
+    {
+      "id": 857,
+      "en": "He's blowing up my phone.",
+      "pt": "Ele tá enchendo meu celular de mensagem.",
+      "category": "phone",
+      "context": "blowing up = bombardear"
+    },
+    {
+      "id": 858,
+      "en": "She's always on her phone.",
+      "pt": "Ela vive grudada no celular.",
+      "category": "phone",
+      "context": "phone addiction"
+    },
+    {
+      "id": 859,
+      "en": "I'm gonna unplug for the weekend.",
+      "pt": "Vou ficar offline o fim de semana.",
+      "category": "phone",
+      "context": "unplug = desconectar"
+    },
+    {
+      "id": 860,
+      "en": "Add me on Snap.",
+      "pt": "Me adiciona no Snap.",
+      "category": "phone",
+      "context": "Snapchat"
+    },
+    {
+      "id": 861,
+      "en": "I swiped right on him.",
+      "pt": "Dei match nele.",
+      "category": "phone",
+      "context": "Tinder swipe"
+    },
+    {
+      "id": 862,
+      "en": "We matched on Tinder.",
+      "pt": "A gente deu match no Tinder.",
+      "category": "phone",
+      "context": "match dating app"
+    },
+    {
+      "id": 863,
+      "en": "I'm putting my phone away.",
+      "pt": "Vou guardar o celular.",
+      "category": "phone",
+      "context": "guardar pra focar"
+    },
+    {
+      "id": 864,
+      "en": "Are you free for a quick call?",
+      "pt": "Tá livre pra uma ligação rápida?",
+      "category": "phone",
+      "context": "convite pra call"
+    },
+    {
+      "id": 865,
+      "en": "Hang on, my other line's ringing.",
+      "pt": "Espera, tá chamando na outra linha.",
+      "category": "phone",
+      "context": "outra ligação chegando"
+    },
+    {
+      "id": 866,
+      "en": "I'll just hang up and call again.",
+      "pt": "Vou desligar e ligar de novo.",
+      "category": "phone",
+      "context": "hang up = desligar"
+    },
+    {
+      "id": 867,
+      "en": "Don't hang up on me.",
+      "pt": "Não desliga na minha cara.",
+      "category": "phone",
+      "context": "hang up on someone"
+    },
+    {
+      "id": 868,
+      "en": "She just hung up on me.",
+      "pt": "Ela desligou na minha cara.",
+      "category": "phone",
+      "context": "desligar sem aviso"
+    },
+    {
+      "id": 869,
+      "en": "I think the call dropped.",
+      "pt": "Acho que a ligação caiu.",
+      "category": "phone",
+      "context": "call dropped"
+    },
+    {
+      "id": 870,
+      "en": "Reception is terrible in here.",
+      "pt": "A recepção aqui dentro é péssima.",
+      "category": "phone",
+      "context": "reception = sinal"
+    },
+    {
+      "id": 871,
+      "en": "I'll text you the deets.",
+      "pt": "Te mando os detalhes por mensagem.",
+      "category": "phone",
+      "context": "deets = details"
+    },
+    {
+      "id": 872,
+      "en": "Just slide into her DMs already.",
+      "pt": "Só chama ela na DM logo de uma vez.",
+      "category": "phone",
+      "context": "encorajamento DM"
+    },
+    {
+      "id": 873,
+      "en": "I'm gonna hit the gym later.",
+      "pt": "Vou pra academia mais tarde.",
+      "category": "leisure",
+      "context": "'hit the gym' = ir pra academia"
+    },
+    {
+      "id": 874,
+      "en": "Wanna binge-watch something tonight?",
+      "pt": "Quer maratonar alguma coisa hoje?",
+      "category": "leisure",
+      "context": "'binge-watch' = assistir vários episódios em sequência"
+    },
+    {
+      "id": 875,
+      "en": "Let's work out together tomorrow.",
+      "pt": "Vamos malhar juntos amanhã.",
+      "category": "leisure",
+      "context": "'work out' = malhar, fazer exercício"
+    },
+    {
+      "id": 876,
+      "en": "I'm low-key obsessed with this show.",
+      "pt": "Tô meio que obcecado com essa série.",
+      "category": "leisure",
+      "context": "'low-key obsessed' = discretamente obcecado"
+    },
+    {
+      "id": 877,
+      "en": "What are your weekend plans?",
+      "pt": "Quais são seus planos pro fim de semana?",
+      "category": "leisure",
+      "context": "pergunta clássica de sexta-feira"
+    },
+    {
+      "id": 878,
+      "en": "This song absolutely slaps.",
+      "pt": "Essa música é simplesmente foda.",
+      "category": "leisure",
+      "context": "'slaps' = é muito boa (gíria pra música)"
+    },
+    {
+      "id": 879,
+      "en": "He's the GOAT of basketball.",
+      "pt": "Ele é o maior de todos do basquete.",
+      "category": "leisure",
+      "context": "'GOAT' = greatest of all time"
+    },
+    {
+      "id": 880,
+      "en": "Don't spoil the ending for me.",
+      "pt": "Não estraga o final pra mim.",
+      "category": "leisure",
+      "context": "'spoil' = dar spoiler"
+    },
+    {
+      "id": 881,
+      "en": "Let's hang out at the park.",
+      "pt": "Vamos sair pro parque.",
+      "category": "leisure",
+      "context": "'hang out' = passar tempo, sair"
+    },
+    {
+      "id": 882,
+      "en": "I gotta warm up before running.",
+      "pt": "Preciso aquecer antes de correr.",
+      "category": "leisure",
+      "context": "'warm up' = aquecer"
+    },
+    {
+      "id": 883,
+      "en": "I'm picking up photography as a hobby.",
+      "pt": "Tô começando fotografia como hobby.",
+      "category": "leisure",
+      "context": "'pick up' = começar a praticar algo novo"
+    },
+    {
+      "id": 884,
+      "en": "What's this movie about?",
+      "pt": "Sobre o que é esse filme?",
+      "category": "leisure",
+      "context": "pergunta padrão pra saber a sinopse"
+    },
+    {
+      "id": 885,
+      "en": "I'm a huge stan of Taylor Swift.",
+      "pt": "Sou superfã da Taylor Swift.",
+      "category": "leisure",
+      "context": "'stan' = fã obcecado"
+    },
+    {
+      "id": 886,
+      "en": "Let's chill out at my place.",
+      "pt": "Vamos relaxar lá em casa.",
+      "category": "leisure",
+      "context": "'chill out' = relaxar"
+    },
+    {
+      "id": 887,
+      "en": "I'll lift weights after work.",
+      "pt": "Vou pegar peso depois do trabalho.",
+      "category": "leisure",
+      "context": "'lift weights' = levantar peso, musculação"
+    },
+    {
+      "id": 888,
+      "en": "Wanna grab a beer and watch the game?",
+      "pt": "Quer tomar uma cerveja e ver o jogo?",
+      "category": "leisure",
+      "context": "convite clássico de fim de semana"
+    },
+    {
+      "id": 889,
+      "en": "I'd rather stay in tonight.",
+      "pt": "Eu preferia ficar em casa hoje.",
+      "category": "leisure",
+      "context": "'stay in' = ficar em casa"
+    },
+    {
+      "id": 890,
+      "en": "He's the MVP of the team.",
+      "pt": "Ele é o cara do time.",
+      "category": "leisure",
+      "context": "'MVP' = most valuable player"
+    },
+    {
+      "id": 891,
+      "en": "I'm gonna sign up for yoga classes.",
+      "pt": "Vou me inscrever em aulas de yoga.",
+      "category": "leisure",
+      "context": "'sign up' = se inscrever"
+    },
+    {
+      "id": 892,
+      "en": "Let's queue up another episode.",
+      "pt": "Bora colocar mais um episódio.",
+      "category": "leisure",
+      "context": "'queue up' = colocar na fila pra assistir"
+    },
+    {
+      "id": 893,
+      "en": "I can't put this book down.",
+      "pt": "Não consigo largar esse livro.",
+      "category": "leisure",
+      "context": "'put down' = largar (algo que está lendo)"
+    },
+    {
+      "id": 894,
+      "en": "Wanna play some video games?",
+      "pt": "Quer jogar videogame?",
+      "category": "leisure",
+      "context": "convite casual"
+    },
+    {
+      "id": 895,
+      "en": "I'm down for a beach day.",
+      "pt": "Tô dentro pra um dia de praia.",
+      "category": "leisure",
+      "context": "'I'm down' = tô dentro, topo"
+    },
+    {
+      "id": 896,
+      "en": "Let's just Netflix and chill.",
+      "pt": "Vamos só ficar de boa vendo Netflix.",
+      "category": "leisure",
+      "context": "'Netflix and chill' = relaxar com filme/série"
+    },
+    {
+      "id": 897,
+      "en": "I gotta cool down after that run.",
+      "pt": "Preciso desacelerar depois dessa corrida.",
+      "category": "leisure",
+      "context": "'cool down' = desacelerar após exercício"
+    },
+    {
+      "id": 898,
+      "en": "Show up early to grab good seats.",
+      "pt": "Chega cedo pra pegar lugar bom.",
+      "category": "leisure",
+      "context": "'show up' = aparecer, chegar"
+    },
+    {
+      "id": 899,
+      "en": "Don't give up on the workout.",
+      "pt": "Não desiste do treino.",
+      "category": "leisure",
+      "context": "'give up' = desistir"
+    },
+    {
+      "id": 900,
+      "en": "What's on your playlist these days?",
+      "pt": "O que tem na sua playlist ultimamente?",
+      "category": "leisure",
+      "context": "conversa sobre música atual"
+    },
+    {
+      "id": 901,
+      "en": "I'm hooked on this new series.",
+      "pt": "Tô viciado nessa série nova.",
+      "category": "leisure",
+      "context": "'hooked' = viciado, fisgado"
+    },
+    {
+      "id": 902,
+      "en": "Let's catch a movie this weekend.",
+      "pt": "Vamos ver um filme nesse fim de semana.",
+      "category": "leisure",
+      "context": "'catch a movie' = ir ao cinema"
+    },
+    {
+      "id": 903,
+      "en": "I'm wiped out from leg day.",
+      "pt": "Tô acabado do dia de perna.",
+      "category": "leisure",
+      "context": "'wiped out' = exausto"
+    },
+    {
+      "id": 904,
+      "en": "He totally crushed that workout.",
+      "pt": "Ele arrasou nesse treino.",
+      "category": "leisure",
+      "context": "'crushed' = arrasou, mandou bem"
+    },
+    {
+      "id": 905,
+      "en": "Wanna hit the trails on Saturday?",
+      "pt": "Quer fazer uma trilha sábado?",
+      "category": "leisure",
+      "context": "'hit the trails' = ir fazer trilha"
+    },
+    {
+      "id": 906,
+      "en": "I'm planning a quick getaway.",
+      "pt": "Tô planejando uma escapadinha.",
+      "category": "leisure",
+      "context": "'getaway' = viagem curta de fuga"
+    },
+    {
+      "id": 907,
+      "en": "That concert was epic.",
+      "pt": "Aquele show foi épico.",
+      "category": "leisure",
+      "context": "'epic' = sensacional"
+    },
+    {
+      "id": 908,
+      "en": "Let's grab tickets before they sell out.",
+      "pt": "Vamos pegar ingresso antes de esgotar.",
+      "category": "leisure",
+      "context": "'sell out' = esgotar"
+    },
+    {
+      "id": 909,
+      "en": "I'm into rock climbing now.",
+      "pt": "Agora curto escalada.",
+      "category": "leisure",
+      "context": "'into' = gostar de, curtir"
+    },
+    {
+      "id": 910,
+      "en": "You should totally check out this band.",
+      "pt": "Você tem que conhecer essa banda.",
+      "category": "leisure",
+      "context": "'check out' = dar uma olhada, conhecer"
+    },
+    {
+      "id": 911,
+      "en": "I'm just gonna veg out on the couch.",
+      "pt": "Vou só ficar de boa no sofá.",
+      "category": "leisure",
+      "context": "'veg out' = não fazer nada, relaxar"
+    },
+    {
+      "id": 912,
+      "en": "He plays guitar in a band.",
+      "pt": "Ele toca guitarra numa banda.",
+      "category": "leisure",
+      "context": "frase comum sobre hobby musical"
+    },
+    {
+      "id": 913,
+      "en": "I'd love to learn how to surf.",
+      "pt": "Adoraria aprender a surfar.",
+      "category": "leisure",
+      "context": "uso de 'I'd love to'"
+    },
+    {
+      "id": 914,
+      "en": "We're throwing a party Friday night.",
+      "pt": "Vamos dar uma festa sexta à noite.",
+      "category": "leisure",
+      "context": "'throw a party' = dar uma festa"
+    },
+    {
+      "id": 915,
+      "en": "Let's pregame at my place.",
+      "pt": "Vamos esquentar lá em casa antes.",
+      "category": "leisure",
+      "context": "'pregame' = beber antes da balada"
+    },
+    {
+      "id": 916,
+      "en": "I'm pulling an all-nighter gaming.",
+      "pt": "Vou virar a noite jogando.",
+      "category": "leisure",
+      "context": "'pull an all-nighter' = virar a noite"
+    },
+    {
+      "id": 917,
+      "en": "Watch out for the goalie.",
+      "pt": "Cuidado com o goleiro.",
+      "category": "leisure",
+      "context": "'watch out' = cuidado, atenção"
+    },
+    {
+      "id": 918,
+      "en": "I'm trying to run a 5K.",
+      "pt": "Tô tentando correr cinco quilômetros.",
+      "category": "leisure",
+      "context": "'5K' = corrida de 5 quilômetros"
+    },
+    {
+      "id": 919,
+      "en": "That plot twist was insane.",
+      "pt": "Aquela reviravolta foi insana.",
+      "category": "leisure",
+      "context": "'plot twist' = reviravolta na trama"
+    },
+    {
+      "id": 920,
+      "en": "I can't stop listening to this album.",
+      "pt": "Não consigo parar de ouvir esse álbum.",
+      "category": "leisure",
+      "context": "expressa obsessão musical"
+    },
+    {
+      "id": 921,
+      "en": "Let's grab a bite after the gym.",
+      "pt": "Vamos comer algo depois da academia.",
+      "category": "leisure",
+      "context": "'grab a bite' = comer rapidinho"
+    },
+    {
+      "id": 922,
+      "en": "I'm gonna crash after this match.",
+      "pt": "Vou apagar depois dessa partida.",
+      "category": "leisure",
+      "context": "'crash' = apagar, dormir"
+    },
+    {
+      "id": 923,
+      "en": "He scored the winning goal.",
+      "pt": "Ele fez o gol da vitória.",
+      "category": "leisure",
+      "context": "'winning goal' = gol decisivo"
+    },
+    {
+      "id": 924,
+      "en": "I'm down to play some pickup basketball.",
+      "pt": "Tô afim de jogar uma pelada de basquete.",
+      "category": "leisure",
+      "context": "'pickup' = jogo informal, sem time"
+    },
+    {
+      "id": 925,
+      "en": "Wanna join my fantasy league?",
+      "pt": "Quer entrar na minha liga de fantasy?",
+      "category": "leisure",
+      "context": "'fantasy league' = liga de jogo virtual"
+    },
+    {
+      "id": 926,
+      "en": "I'm streaming the game on my phone.",
+      "pt": "Tô assistindo o jogo ao vivo no celular.",
+      "category": "leisure",
+      "context": "'streaming' = transmitindo ao vivo"
+    },
+    {
+      "id": 927,
+      "en": "Let's hit the slopes this winter.",
+      "pt": "Vamos pra neve esse inverno.",
+      "category": "leisure",
+      "context": "'hit the slopes' = ir esquiar"
+    },
+    {
+      "id": 928,
+      "en": "I'm taking up painting again.",
+      "pt": "Tô voltando a pintar.",
+      "category": "leisure",
+      "context": "'take up' = começar/retomar atividade"
+    },
+    {
+      "id": 929,
+      "en": "That movie had me dead.",
+      "pt": "Esse filme me matou de rir.",
+      "category": "leisure",
+      "context": "'had me dead' = me fez rir muito"
+    },
+    {
+      "id": 930,
+      "en": "I'm hyped for the new Marvel movie.",
+      "pt": "Tô animadão pro novo filme da Marvel.",
+      "category": "leisure",
+      "context": "'hyped' = empolgado"
+    },
+    {
+      "id": 931,
+      "en": "Let's split a pizza after the game.",
+      "pt": "Vamos dividir uma pizza depois do jogo.",
+      "category": "leisure",
+      "context": "'split' = dividir"
+    },
+    {
+      "id": 932,
+      "en": "I'm down to try that new bar.",
+      "pt": "Topo conhecer aquele bar novo.",
+      "category": "leisure",
+      "context": "'I'm down to' = tô afim de"
+    },
+    {
+      "id": 933,
+      "en": "He's been ghosting the gym lately.",
+      "pt": "Ele tá sumindo da academia ultimamente.",
+      "category": "leisure",
+      "context": "'ghosting' = sumindo sem avisar"
+    },
+    {
+      "id": 934,
+      "en": "I'll meet you at the trailhead.",
+      "pt": "Te encontro na entrada da trilha.",
+      "category": "leisure",
+      "context": "'trailhead' = início da trilha"
+    },
+    {
+      "id": 935,
+      "en": "She's killing it at CrossFit.",
+      "pt": "Ela tá arrasando no CrossFit.",
+      "category": "leisure",
+      "context": "'killing it' = mandando muito bem"
+    },
+    {
+      "id": 936,
+      "en": "Let's swing by the record store.",
+      "pt": "Vamos passar na loja de discos.",
+      "category": "leisure",
+      "context": "'swing by' = passar rápido em algum lugar"
+    },
+    {
+      "id": 937,
+      "en": "I'm vibing with this playlist.",
+      "pt": "Tô curtindo essa playlist.",
+      "category": "leisure",
+      "context": "'vibing' = curtindo, sintonizado"
+    },
+    {
+      "id": 938,
+      "en": "Wanna shoot some hoops?",
+      "pt": "Quer jogar uma de basquete?",
+      "category": "leisure",
+      "context": "'shoot hoops' = jogar basquete"
+    },
+    {
+      "id": 939,
+      "en": "I'm calling it a night.",
+      "pt": "Vou encerrar a noite por aqui.",
+      "category": "leisure",
+      "context": "'call it a night' = ir dormir"
+    },
+    {
+      "id": 940,
+      "en": "Let's hit up that new sushi spot.",
+      "pt": "Vamos naquele sushi novo.",
+      "category": "leisure",
+      "context": "'hit up' = ir conhecer um lugar"
+    },
+    {
+      "id": 941,
+      "en": "I'm pumped for leg day.",
+      "pt": "Tô animado pro dia de perna.",
+      "category": "leisure",
+      "context": "'pumped' = empolgado, na adrenalina"
+    },
+    {
+      "id": 942,
+      "en": "He totally bailed on movie night.",
+      "pt": "Ele furou a noite de filme.",
+      "category": "leisure",
+      "context": "'bail' = furar, cancelar"
+    },
+    {
+      "id": 943,
+      "en": "I'm into indie films lately.",
+      "pt": "Tô curtindo filme indie ultimamente.",
+      "category": "leisure",
+      "context": "'indie' = independente"
+    },
+    {
+      "id": 944,
+      "en": "Let's plan a road trip soon.",
+      "pt": "Vamos planejar uma viagem de carro logo.",
+      "category": "leisure",
+      "context": "'road trip' = viagem de carro"
+    },
+    {
+      "id": 945,
+      "en": "I'm gonna chill at the pool.",
+      "pt": "Vou relaxar na piscina.",
+      "category": "leisure",
+      "context": "'chill' = relaxar"
+    },
+    {
+      "id": 946,
+      "en": "She's training for a marathon.",
+      "pt": "Ela tá treinando pra uma maratona.",
+      "category": "leisure",
+      "context": "uso comum em conversa fitness"
+    },
+    {
+      "id": 947,
+      "en": "Wanna catch up over coffee?",
+      "pt": "Quer conversar tomando um café?",
+      "category": "leisure",
+      "context": "'catch up' = colocar a conversa em dia"
+    },
+    {
+      "id": 948,
+      "en": "I'm trying to cut down on screen time.",
+      "pt": "Tô tentando diminuir o tempo de tela.",
+      "category": "leisure",
+      "context": "'cut down on' = diminuir"
+    },
+    {
+      "id": 949,
+      "en": "Let's go camping next weekend.",
+      "pt": "Vamos acampar no próximo fim de semana.",
+      "category": "leisure",
+      "context": "'go camping' = acampar"
+    },
+    {
+      "id": 950,
+      "en": "I'm into board games big time.",
+      "pt": "Curto pra caramba jogo de tabuleiro.",
+      "category": "leisure",
+      "context": "'big time' = bastante, muito"
+    },
+    {
+      "id": 951,
+      "en": "That referee is so biased.",
+      "pt": "Esse juiz é tão tendencioso.",
+      "category": "leisure",
+      "context": "reclamação clássica de jogo"
+    },
+    {
+      "id": 952,
+      "en": "I'm down for whatever tonight.",
+      "pt": "Tô dentro de qualquer parada hoje.",
+      "category": "leisure",
+      "context": "'down for whatever' = topo qualquer coisa"
+    },
+    {
+      "id": 953,
+      "en": "I binged the whole season last night.",
+      "pt": "Maratonei a temporada inteira ontem.",
+      "category": "leisure",
+      "context": "'binged' = maratonou"
+    },
+    {
+      "id": 954,
+      "en": "She's got mad skills at tennis.",
+      "pt": "Ela é absurda no tênis.",
+      "category": "leisure",
+      "context": "'mad skills' = habilidade fora do comum"
+    },
+    {
+      "id": 955,
+      "en": "I'm gonna stretch before the workout.",
+      "pt": "Vou alongar antes do treino.",
+      "category": "leisure",
+      "context": "'stretch' = alongar"
+    },
+    {
+      "id": 956,
+      "en": "Let's pencil in dinner Saturday.",
+      "pt": "Vamos marcar jantar pra sábado.",
+      "category": "leisure",
+      "context": "'pencil in' = agendar provisoriamente"
+    },
+    {
+      "id": 957,
+      "en": "He's a total film buff.",
+      "pt": "Ele é um cinéfilo total.",
+      "category": "leisure",
+      "context": "'film buff' = cinéfilo"
+    },
+    {
+      "id": 958,
+      "en": "I'm crashing at her place tonight.",
+      "pt": "Vou dormir na casa dela hoje.",
+      "category": "leisure",
+      "context": "'crash at' = dormir na casa de alguém"
+    },
+    {
+      "id": 959,
+      "en": "Wanna jam later?",
+      "pt": "Quer tocar junto mais tarde?",
+      "category": "leisure",
+      "context": "'jam' = tocar música informalmente"
+    },
+    {
+      "id": 960,
+      "en": "I'm rooting for the underdogs.",
+      "pt": "Tô torcendo pelo azarão.",
+      "category": "leisure",
+      "context": "'underdog' = azarão"
+    },
+    {
+      "id": 961,
+      "en": "Let's stream the playoffs at my place.",
+      "pt": "Vamos ver os playoffs lá em casa.",
+      "category": "leisure",
+      "context": "'playoffs' = mata-mata"
+    },
+    {
+      "id": 962,
+      "en": "I'm beat after that hike.",
+      "pt": "Tô moído depois daquela trilha.",
+      "category": "leisure",
+      "context": "'beat' = exausto"
+    },
+    {
+      "id": 963,
+      "en": "She slid into my DMs about the show.",
+      "pt": "Ela me chamou no privado sobre a série.",
+      "category": "leisure",
+      "context": "'slid into DMs' = chamou no direct"
+    },
+    {
+      "id": 964,
+      "en": "Let's just wing it on Saturday.",
+      "pt": "Vamos só improvisar no sábado.",
+      "category": "leisure",
+      "context": "'wing it' = improvisar"
+    },
+    {
+      "id": 965,
+      "en": "I'm hitting up a yoga class tonight.",
+      "pt": "Vou fazer uma aula de yoga hoje.",
+      "category": "leisure",
+      "context": "'hit up a class' = ir numa aula"
+    },
+    {
+      "id": 966,
+      "en": "That was a banger of a song.",
+      "pt": "Que música foda essa.",
+      "category": "leisure",
+      "context": "'a banger of a song' = uma música SENSACIONAL ('banger' = música muito boa, geralmente animada)"
+    },
+    {
+      "id": 967,
+      "en": "I gotta hydrate after this run.",
+      "pt": "Preciso me hidratar depois dessa corrida.",
+      "category": "leisure",
+      "context": "'hydrate' = hidratar"
+    },
+    {
+      "id": 968,
+      "en": "Let's grab brunch on Sunday.",
+      "pt": "Vamos brunchear no domingo.",
+      "category": "leisure",
+      "context": "'brunch' = café da manhã tardio"
+    },
+    {
+      "id": 969,
+      "en": "I'm not feeling the vibe tonight.",
+      "pt": "Não tô na vibe hoje à noite.",
+      "category": "leisure",
+      "context": "'not feeling the vibe' = sem clima"
+    },
+    {
+      "id": 970,
+      "en": "He's got serious gains lately.",
+      "pt": "Ele tá com músculo sério ultimamente.",
+      "category": "leisure",
+      "context": "'gains' = ganhos de músculo"
+    },
+    {
+      "id": 971,
+      "en": "I'm gonna cozy up with a good book.",
+      "pt": "Vou me aconchegar com um bom livro.",
+      "category": "leisure",
+      "context": "'cozy up' = se aconchegar"
+    },
+    {
+      "id": 972,
+      "en": "That was the best concert ever.",
+      "pt": "Foi o melhor show de todos.",
+      "category": "leisure",
+      "context": "elogio comum pós-show"
+    },
+    {
+      "id": 973,
+      "en": "I'm just gonna wing it.",
+      "pt": "Vou improvisar mesmo.",
+      "category": "casual",
+      "context": "'wing it' = improvisar, fazer sem planejar"
+    },
+    {
+      "id": 974,
+      "en": "Long story short, we missed the flight.",
+      "pt": "Resumindo a história, perdemos o voo.",
+      "category": "travel",
+      "context": "'long story short' = pra encurtar/resumir a história"
+    },
+    {
+      "id": 975,
+      "en": "I'll take a rain check.",
+      "pt": "Fica pra próxima.",
+      "category": "leisure",
+      "context": "'take a rain check' = adiar um convite pra outra hora"
+    },
+    {
+      "id": 976,
+      "en": "It's on me tonight.",
+      "pt": "Hoje eu pago.",
+      "category": "food",
+      "context": "'it's on me' = eu pago, é por minha conta"
+    },
+    {
+      "id": 977,
+      "en": "Hold your horses, I'm coming.",
+      "pt": "Calma aí, já tô indo.",
+      "category": "casual",
+      "context": "'hold your horses' = ter paciência, esperar"
+    },
+    {
+      "id": 978,
+      "en": "My bad, I totally forgot.",
+      "pt": "Foi mal, esqueci completamente.",
+      "category": "casual",
+      "context": "'my bad' = foi mal, mea culpa (admitir erro casualmente)"
+    },
+    {
+      "id": 979,
+      "en": "You bet I'm in.",
+      "pt": "Pode apostar que tô dentro.",
+      "category": "casual",
+      "context": "'you bet' = com certeza, pode apostar"
+    },
+    {
+      "id": 980,
+      "en": "Go figure, the bus is late again.",
+      "pt": "Vai entender, o ônibus tá atrasado de novo.",
+      "category": "travel",
+      "context": "'go figure' = vai entender, expressando ironia/surpresa"
+    },
+    {
+      "id": 981,
+      "en": "No biggie, I'll handle it.",
+      "pt": "Tranquilo, eu cuido disso.",
+      "category": "work",
+      "context": "'no biggie' = sem problema, não é grande coisa"
+    },
+    {
+      "id": 982,
+      "en": "Good call on bringing umbrellas.",
+      "pt": "Boa ideia trazer guarda-chuvas.",
+      "category": "casual",
+      "context": "'good call' = boa decisão, boa sacada"
+    },
+    {
+      "id": 983,
+      "en": "Fair enough, I'll let it slide.",
+      "pt": "Justo, vou deixar passar.",
+      "category": "feelings",
+      "context": "'fair enough' = é justo, faz sentido; 'let it slide' = deixar passar"
+    },
+    {
+      "id": 984,
+      "en": "Lemme think about it.",
+      "pt": "Deixa eu pensar nisso.",
+      "category": "casual",
+      "context": "'lemme' = let me (forma falada bem comum)"
+    },
+    {
+      "id": 985,
+      "en": "Gimme a sec, I'm almost done.",
+      "pt": "Me dá um segundo, tô quase terminando.",
+      "category": "help",
+      "context": "'gimme' = give me; 'a sec' = a second"
+    },
+    {
+      "id": 986,
+      "en": "I could go for a burger right now.",
+      "pt": "Eu encararia um hambúrguer agora.",
+      "category": "food",
+      "context": "'could go for' = estar a fim de comer/beber algo"
+    },
+    {
+      "id": 987,
+      "en": "That rings a bell, but I can't place it.",
+      "pt": "Isso me soa familiar, mas não lembro direito.",
+      "category": "casual",
+      "context": "'rings a bell' = soa familiar; 'can't place it' = não consigo lembrar exatamente"
+    },
+    {
+      "id": 988,
+      "en": "Y'all wanna split the check?",
+      "pt": "Vocês querem dividir a conta?",
+      "category": "food",
+      "context": "'y'all' = you all (sulista mas usado em todo lugar); 'split the check' = dividir a conta"
+    },
+    {
+      "id": 989,
+      "en": "I'd kill for some sleep right now.",
+      "pt": "Mataria por um sono agora.",
+      "category": "feelings",
+      "context": "'I'd kill for' = expressão exagerada pra dizer que quer muito algo"
+    },
+    {
+      "id": 990,
+      "en": "Cut to the chase, what do you need?",
+      "pt": "Vai direto ao ponto, do que você precisa?",
+      "category": "work",
+      "context": "'cut to the chase' = ir direto ao ponto, sem rodeios"
+    },
+    {
+      "id": 991,
+      "en": "I'll catch you on the flip side.",
+      "pt": "A gente se vê depois.",
+      "category": "greetings",
+      "context": "'on the flip side' = mais tarde, do outro lado (gíria de despedida)"
+    },
+    {
+      "id": 992,
+      "en": "What've you been up to?",
+      "pt": "O que tu andou aprontando?",
+      "category": "greetings",
+      "context": "Pergunta casual pra saber o que a pessoa tem feito"
+    },
+    {
+      "id": 993,
+      "en": "I'm beat — gonna crash early.",
+      "pt": "Tô acabado — vou dormir cedo.",
+      "category": "casual",
+      "context": "'beat' = exausto; 'crash' = ir dormir"
+    },
+    {
+      "id": 994,
+      "en": "Quit pulling my leg!",
+      "pt": "Para de me zoar!",
+      "category": "casual",
+      "context": "'pull someone's leg' = enganar/zoar de brincadeira"
+    },
+    {
+      "id": 995,
+      "en": "I'm swamped right now.",
+      "pt": "Tô atolado de coisa agora.",
+      "category": "work",
+      "context": "'swamped' = sobrecarregado de trabalho"
+    },
+    {
+      "id": 996,
+      "en": "Let me sleep on it.",
+      "pt": "Deixa eu pensar até amanhã.",
+      "category": "work",
+      "context": "'sleep on it' = pensar com calma antes de decidir"
+    },
+    {
+      "id": 997,
+      "en": "Could I get a refill?",
+      "pt": "Pode encher de novo?",
+      "category": "food",
+      "context": "Pedindo pra repor bebida (geralmente grátis nos EUA)"
+    },
+    {
+      "id": 998,
+      "en": "Easy on the salt, please.",
+      "pt": "Vai com calma no sal, por favor.",
+      "category": "food",
+      "context": "'easy on X' = pouco de X"
+    },
+    {
+      "id": 999,
+      "en": "I missed my connection.",
+      "pt": "Perdi minha conexão.",
+      "category": "travel",
+      "context": "Conexão de voo ou ônibus"
+    },
+    {
+      "id": 1000,
+      "en": "I'm low-key obsessed.",
+      "pt": "Tô meio que viciado.",
+      "category": "feelings",
+      "context": "'low-key' = meio que, sutilmente"
+    },
+    {
+      "id": 1001,
+      "en": "Can you walk me through it?",
+      "pt": "Pode me explicar passo a passo?",
+      "category": "help",
+      "context": "'walk through' = explicar detalhadamente, etapa por etapa"
+    },
+    {
+      "id": 1002,
+      "en": "My phone died on me.",
+      "pt": "Meu celular descarregou do nada.",
+      "category": "phone",
+      "context": "'died' = descarregou; 'on me' = me deixou na mão"
+    },
+    {
+      "id": 1003,
+      "en": "Wanna grab a beer later?",
+      "pt": "Bora tomar uma cerveja depois?",
+      "category": "leisure",
+      "context": "'grab a beer' = ir tomar uma cerveja"
+    }
+  ],
+  "categories": [
+    {
+      "id": "greetings",
+      "name": "Saudações",
+      "color": "#22c55e"
+    },
+    {
+      "id": "casual",
+      "name": "Casual",
+      "color": "#ec4899"
+    },
+    {
+      "id": "work",
+      "name": "Trabalho",
+      "color": "#6366f1"
+    },
+    {
+      "id": "food",
+      "name": "Comida",
+      "color": "#f97316"
+    },
+    {
+      "id": "travel",
+      "name": "Viagem",
+      "color": "#06b6d4"
+    },
+    {
+      "id": "shopping",
+      "name": "Compras",
+      "color": "#84cc16"
+    },
+    {
+      "id": "feelings",
+      "name": "Sentimentos",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "help",
+      "name": "Ajuda",
+      "color": "#8b5cf6"
+    },
+    {
+      "id": "phone",
+      "name": "Telefone",
+      "color": "#14b8a6"
+    },
+    {
+      "id": "leisure",
+      "name": "Lazer",
+      "color": "#d946ef"
+    }
+  ]
+}

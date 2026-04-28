@@ -1,0 +1,604 @@
+{
+  "phrases": [
+    {
+      "en": "I'm so stoked for the trip.",
+      "pt": "Tô super animado pra viagem.",
+      "category": "feelings",
+      "context": "'stoked' = muito animado, empolgado"
+    },
+    {
+      "en": "That's a total bummer.",
+      "pt": "Que furada.",
+      "category": "feelings",
+      "context": "'bummer' = decepção, situação chata"
+    },
+    {
+      "en": "No way, you're kidding!",
+      "pt": "Sem chance, tá brincando!",
+      "category": "feelings",
+      "context": "Expressão de surpresa total"
+    },
+    {
+      "en": "Are you serious right now?",
+      "pt": "Tá falando sério?",
+      "category": "feelings",
+      "context": "Surpresa ou indignação"
+    },
+    {
+      "en": "Shut up, that's amazing!",
+      "pt": "Que isso, que demais!",
+      "category": "feelings",
+      "context": "'shut up' aqui = 'que isso!', não é grosseiro"
+    },
+    {
+      "en": "I'm pumped about this.",
+      "pt": "Tô empolgado com isso.",
+      "category": "feelings",
+      "context": "'pumped' = animado, com energia"
+    },
+    {
+      "en": "Honestly, I'm fed up.",
+      "pt": "Sinceramente, tô de saco cheio.",
+      "category": "feelings",
+      "context": "'fed up' = cansado, saco cheio"
+    },
+    {
+      "en": "I'm so pissed off right now.",
+      "pt": "Tô puto da vida agora.",
+      "category": "feelings",
+      "context": "'pissed off' = irritado, com raiva"
+    },
+    {
+      "en": "Fair enough, I get it.",
+      "pt": "Justo, entendi.",
+      "category": "feelings",
+      "context": "'fair enough' = aceitando o ponto do outro"
+    },
+    {
+      "en": "Makes sense to me.",
+      "pt": "Faz sentido pra mim.",
+      "category": "feelings",
+      "context": "Concordando com algo lógico"
+    },
+    {
+      "en": "I feel you, man.",
+      "pt": "Te entendo, cara.",
+      "category": "feelings",
+      "context": "'I feel you' = empatia, entendo o que sente"
+    },
+    {
+      "en": "Totally, I agree.",
+      "pt": "Total, concordo.",
+      "category": "feelings",
+      "context": "'totally' = concordância forte"
+    },
+    {
+      "en": "Exactly, that's what I mean.",
+      "pt": "Exato, é isso que eu quero dizer.",
+      "category": "feelings",
+      "context": "Concordando enfaticamente"
+    },
+    {
+      "en": "Preach! You're so right.",
+      "pt": "Tá falado! Cê tá certíssimo.",
+      "category": "feelings",
+      "context": "'preach' = concordo e apoio totalmente"
+    },
+    {
+      "en": "Facts, no cap.",
+      "pt": "Verdade, sem mentira.",
+      "category": "feelings",
+      "context": "'facts' = isso é verdade; 'no cap' = sem mentira"
+    },
+    {
+      "en": "I'm down for that.",
+      "pt": "Tô dentro.",
+      "category": "feelings",
+      "context": "'I'm down' = topo, tô a fim"
+    },
+    {
+      "en": "Nah, I'm out.",
+      "pt": "Nem, tô fora.",
+      "category": "feelings",
+      "context": "'I'm out' = não tô a fim, fora dessa"
+    },
+    {
+      "en": "OMG, that's hilarious!",
+      "pt": "Meu Deus, que hilário!",
+      "category": "feelings",
+      "context": "Reação de diversão e surpresa"
+    },
+    {
+      "en": "Holy crap, did you see that?",
+      "pt": "Caraca, viu aquilo?",
+      "category": "feelings",
+      "context": "'holy crap' = expressão de espanto"
+    },
+    {
+      "en": "For real? That happened?",
+      "pt": "Sério? Isso aconteceu?",
+      "category": "feelings",
+      "context": "'for real' = pedindo confirmação"
+    },
+    {
+      "en": "Get out of here!",
+      "pt": "Sai daí, vai!",
+      "category": "feelings",
+      "context": "Expressão de descrença, não literal"
+    },
+    {
+      "en": "I'm so bummed out about it.",
+      "pt": "Tô bem pra baixo com isso.",
+      "category": "feelings",
+      "context": "'bummed out' = triste, decepcionado"
+    },
+    {
+      "en": "I'm hyped, can't wait!",
+      "pt": "Tô animadão, mal posso esperar!",
+      "category": "feelings",
+      "context": "'hyped' = muito animado"
+    },
+    {
+      "en": "I'm psyched about the show.",
+      "pt": "Tô doidão pelo show.",
+      "category": "feelings",
+      "context": "'psyched' = empolgado, ansioso"
+    },
+    {
+      "en": "That's awesome, dude!",
+      "pt": "Isso é demais, cara!",
+      "category": "feelings",
+      "context": "Elogio casual"
+    },
+    {
+      "en": "I'm gonna lose it.",
+      "pt": "Vou pirar.",
+      "category": "feelings",
+      "context": "Frustração ou empolgação extrema"
+    },
+    {
+      "en": "I wanna scream right now.",
+      "pt": "Tô com vontade de gritar agora.",
+      "category": "feelings",
+      "context": "Frustração intensa"
+    },
+    {
+      "en": "I'm head over heels.",
+      "pt": "Tô apaixonadinho.",
+      "category": "feelings",
+      "context": "'head over heels' = apaixonado"
+    },
+    {
+      "en": "I'm crazy about her.",
+      "pt": "Sou louco por ela.",
+      "category": "feelings",
+      "context": "Expressando paixão"
+    },
+    {
+      "en": "That sucks, I'm sorry.",
+      "pt": "Que ruim, sinto muito.",
+      "category": "feelings",
+      "context": "'that sucks' = isso é péssimo"
+    },
+    {
+      "en": "I'm not gonna lie, I'm worried.",
+      "pt": "Não vou mentir, tô preocupado.",
+      "category": "feelings",
+      "context": "'not gonna lie' = honestamente"
+    },
+    {
+      "en": "Honestly, I'm exhausted.",
+      "pt": "Sinceramente, tô esgotado.",
+      "category": "feelings",
+      "context": "Cansaço extremo"
+    },
+    {
+      "en": "I'm beat, gotta crash.",
+      "pt": "Tô morto, preciso dormir.",
+      "category": "feelings",
+      "context": "'beat' = exausto; 'crash' = dormir"
+    },
+    {
+      "en": "I'm so over it.",
+      "pt": "Já cansei disso.",
+      "category": "feelings",
+      "context": "'over it' = farto, cansado"
+    },
+    {
+      "en": "That's so cringe.",
+      "pt": "Que vergonha alheia.",
+      "category": "feelings",
+      "context": "'cringe' = constrangedor"
+    },
+    {
+      "en": "I can't even, it's too much.",
+      "pt": "Não consigo nem, é demais.",
+      "category": "feelings",
+      "context": "'I can't even' = sem palavras"
+    },
+    {
+      "en": "I'm freaking out.",
+      "pt": "Tô surtando.",
+      "category": "feelings",
+      "context": "'freaking out' = pirando, surtando"
+    },
+    {
+      "en": "Chill out, it's fine.",
+      "pt": "Relaxa, tá tudo bem.",
+      "category": "feelings",
+      "context": "Acalmando alguém"
+    },
+    {
+      "en": "I'm low-key happy about it.",
+      "pt": "Tô meio feliz com isso.",
+      "category": "feelings",
+      "context": "'low-key' = sutilmente, discretamente"
+    },
+    {
+      "en": "I'm high-key obsessed.",
+      "pt": "Tô totalmente obcecado.",
+      "category": "feelings",
+      "context": "'high-key' = abertamente, intensamente"
+    },
+    {
+      "en": "That's so dope!",
+      "pt": "Isso é massa demais!",
+      "category": "feelings",
+      "context": "'dope' = incrível, maneiro"
+    },
+    {
+      "en": "Sick, I love it!",
+      "pt": "Irado, adorei!",
+      "category": "feelings",
+      "context": "'sick' = ótimo, irado (gíria)"
+    },
+    {
+      "en": "Nah, not really.",
+      "pt": "Nem, na real não.",
+      "category": "feelings",
+      "context": "Discordância suave"
+    },
+    {
+      "en": "I beg to differ.",
+      "pt": "Discordo, com licença.",
+      "category": "feelings",
+      "context": "Discordando educadamente"
+    },
+    {
+      "en": "For sure, count me in.",
+      "pt": "Com certeza, pode contar comigo.",
+      "category": "feelings",
+      "context": "'for sure' = concordância plena"
+    },
+    {
+      "en": "Hell yeah, let's do it!",
+      "pt": "Claro que sim, bora!",
+      "category": "feelings",
+      "context": "Empolgação para topar algo"
+    },
+    {
+      "en": "Hell no, I ain't doing that.",
+      "pt": "De jeito nenhum, não vou fazer isso.",
+      "category": "feelings",
+      "context": "Recusa enfática"
+    },
+    {
+      "en": "I'm so done with this.",
+      "pt": "Tô de saco cheio disso.",
+      "category": "feelings",
+      "context": "'so done' = cansado, sem paciência"
+    },
+    {
+      "en": "That blew my mind!",
+      "pt": "Isso me deixou de queixo caído!",
+      "category": "feelings",
+      "context": "'blew my mind' = me surpreendeu muito"
+    },
+    {
+      "en": "I'm shook, no joke.",
+      "pt": "Tô chocado, sem brincadeira.",
+      "category": "feelings",
+      "context": "'shook' = chocado, abalado"
+    },
+    {
+      "en": "That's lit, fam!",
+      "pt": "Tá brabo, mano!",
+      "category": "feelings",
+      "context": "'lit' = ótimo; 'fam' = mano, parça"
+    },
+    {
+      "en": "I'm vibing with this song.",
+      "pt": "Tô curtindo essa música.",
+      "category": "feelings",
+      "context": "'vibing' = curtindo, sentindo a vibe"
+    },
+    {
+      "en": "I'm proud of you, seriously.",
+      "pt": "Tô orgulhoso de você, sério.",
+      "category": "feelings",
+      "context": "Demonstração de orgulho"
+    },
+    {
+      "en": "I'm so embarrassed right now.",
+      "pt": "Que vergonha agora.",
+      "category": "feelings",
+      "context": "Constrangimento"
+    },
+    {
+      "en": "I wanna cry, honestly.",
+      "pt": "Tô com vontade de chorar, sério.",
+      "category": "feelings",
+      "context": "Tristeza emocional"
+    },
+    {
+      "en": "I'm bored to death.",
+      "pt": "Tô morrendo de tédio.",
+      "category": "feelings",
+      "context": "Tédio extremo"
+    },
+    {
+      "en": "I'm confused as heck.",
+      "pt": "Tô confuso pra caramba.",
+      "category": "feelings",
+      "context": "'as heck' = pra caramba"
+    },
+    {
+      "en": "I have no clue, dude.",
+      "pt": "Não faço ideia, cara.",
+      "category": "feelings",
+      "context": "Sem entender nada"
+    },
+    {
+      "en": "That's freaking awesome!",
+      "pt": "Isso é maneiro pra caramba!",
+      "category": "feelings",
+      "context": "'freaking' = forma suavizada de palavrão"
+    },
+    {
+      "en": "I'm scared out of my mind.",
+      "pt": "Tô morrendo de medo.",
+      "category": "feelings",
+      "context": "Medo extremo"
+    },
+    {
+      "en": "That creeps me out.",
+      "pt": "Isso me dá arrepio.",
+      "category": "feelings",
+      "context": "'creeps me out' = me dá arrepio, medo"
+    },
+    {
+      "en": "I'm jealous, not gonna lie.",
+      "pt": "Tô com inveja, vou falar a verdade.",
+      "category": "feelings",
+      "context": "Admitindo ciúme/inveja"
+    },
+    {
+      "en": "I'm bitter about it.",
+      "pt": "Tô amargurado com isso.",
+      "category": "feelings",
+      "context": "Ressentimento"
+    },
+    {
+      "en": "That's so unfair.",
+      "pt": "Que injusto.",
+      "category": "feelings",
+      "context": "Reclamação de injustiça"
+    },
+    {
+      "en": "I've had it up to here.",
+      "pt": "Cheguei no meu limite.",
+      "category": "feelings",
+      "context": "'had it up to here' = saco cheio"
+    },
+    {
+      "en": "I'm losing my mind.",
+      "pt": "Tô perdendo a cabeça.",
+      "category": "feelings",
+      "context": "Stress ou frustração"
+    },
+    {
+      "en": "I'm grateful, truly.",
+      "pt": "Tô grato, de verdade.",
+      "category": "feelings",
+      "context": "Gratidão sincera"
+    },
+    {
+      "en": "I'm blessed, honestly.",
+      "pt": "Tô abençoado, sinceramente.",
+      "category": "feelings",
+      "context": "Sentindo-se bem com a vida"
+    },
+    {
+      "en": "I'm in love, dude.",
+      "pt": "Tô apaixonado, cara.",
+      "category": "feelings",
+      "context": "Confissão de amor"
+    },
+    {
+      "en": "I miss you so bad.",
+      "pt": "Tô com tanta saudade.",
+      "category": "feelings",
+      "context": "'so bad' = pra caramba"
+    },
+    {
+      "en": "I'm bummed I missed it.",
+      "pt": "Que pena que perdi.",
+      "category": "feelings",
+      "context": "Decepção por perder algo"
+    },
+    {
+      "en": "Ugh, that's annoying.",
+      "pt": "Ai, que chato.",
+      "category": "feelings",
+      "context": "Irritação leve"
+    },
+    {
+      "en": "It is what it is.",
+      "pt": "É o que é.",
+      "category": "feelings",
+      "context": "Aceitação resignada"
+    },
+    {
+      "en": "Whatever, I don't care.",
+      "pt": "Tanto faz, não tô nem aí.",
+      "category": "feelings",
+      "context": "Indiferença"
+    },
+    {
+      "en": "I couldn't care less.",
+      "pt": "Não dou a mínima.",
+      "category": "feelings",
+      "context": "Total falta de interesse"
+    },
+    {
+      "en": "I'm all in, let's go.",
+      "pt": "Tô totalmente dentro, bora.",
+      "category": "feelings",
+      "context": "'all in' = comprometido, dentro"
+    },
+    {
+      "en": "I'm not feeling it today.",
+      "pt": "Não tô a fim hoje.",
+      "category": "feelings",
+      "context": "Sem disposição"
+    },
+    {
+      "en": "I've got mixed feelings.",
+      "pt": "Tô com sentimentos mistos.",
+      "category": "feelings",
+      "context": "Sentimentos contraditórios"
+    },
+    {
+      "en": "That hit me hard.",
+      "pt": "Isso me pegou pesado.",
+      "category": "feelings",
+      "context": "Impacto emocional forte"
+    },
+    {
+      "en": "I'm flattered, really.",
+      "pt": "Tô lisonjeado, de verdade.",
+      "category": "feelings",
+      "context": "Recebendo elogio"
+    },
+    {
+      "en": "Honestly, I'm impressed.",
+      "pt": "Sinceramente, tô impressionado.",
+      "category": "feelings",
+      "context": "Admiração genuína"
+    },
+    {
+      "en": "I'm gutted about the news.",
+      "pt": "Tô arrasado com a notícia.",
+      "category": "feelings",
+      "context": "'gutted' = devastado"
+    },
+    {
+      "en": "I'm thrilled for you!",
+      "pt": "Tô super feliz por você!",
+      "category": "feelings",
+      "context": "'thrilled' = empolgado, feliz"
+    },
+    {
+      "en": "That's the worst, ugh.",
+      "pt": "Isso é o pior, eca.",
+      "category": "feelings",
+      "context": "Reclamação"
+    },
+    {
+      "en": "I'm in a funk lately.",
+      "pt": "Tô meio pra baixo ultimamente.",
+      "category": "feelings",
+      "context": "'in a funk' = desanimado"
+    },
+    {
+      "en": "I'm on cloud nine.",
+      "pt": "Tô nas nuvens.",
+      "category": "feelings",
+      "context": "'on cloud nine' = super feliz"
+    },
+    {
+      "en": "I've got butterflies.",
+      "pt": "Tô com frio na barriga.",
+      "category": "feelings",
+      "context": "Nervosismo ou paixão"
+    },
+    {
+      "en": "I'm a nervous wreck.",
+      "pt": "Tô um caco de nervoso.",
+      "category": "feelings",
+      "context": "Nervosismo extremo"
+    },
+    {
+      "en": "I'm chillin', no worries.",
+      "pt": "Tô de boa, relaxa.",
+      "category": "feelings",
+      "context": "'chillin'' = relaxando"
+    },
+    {
+      "en": "Dude, that's whack.",
+      "pt": "Cara, isso é zoado.",
+      "category": "feelings",
+      "context": "'whack' = ruim, zoado"
+    },
+    {
+      "en": "I ain't mad about it.",
+      "pt": "Tô tranquilo com isso.",
+      "category": "feelings",
+      "context": "Aceitação positiva"
+    },
+    {
+      "en": "I'm starting to lose hope.",
+      "pt": "Tô começando a perder a esperança.",
+      "category": "feelings",
+      "context": "Desânimo crescente"
+    },
+    {
+      "en": "I'm rooting for you.",
+      "pt": "Tô torcendo por você.",
+      "category": "feelings",
+      "context": "Apoio e torcida"
+    },
+    {
+      "en": "Spot on, you nailed it.",
+      "pt": "Na mosca, acertou em cheio.",
+      "category": "feelings",
+      "context": "'spot on' = exato, perfeito"
+    },
+    {
+      "en": "Eh, I'm not convinced.",
+      "pt": "Hmm, não tô convencido.",
+      "category": "feelings",
+      "context": "Discordância hesitante"
+    },
+    {
+      "en": "I'm lit, this party rocks!",
+      "pt": "Tô animadão, essa festa é bombando!",
+      "category": "feelings",
+      "context": "'lit' = animado, em alto astral"
+    },
+    {
+      "en": "I'm dying, that's so funny!",
+      "pt": "Tô morrendo, que engraçado!",
+      "category": "feelings",
+      "context": "'dying' = rindo muito"
+    },
+    {
+      "en": "I'm sick of waiting.",
+      "pt": "Tô cansado de esperar.",
+      "category": "feelings",
+      "context": "'sick of' = farto de"
+    },
+    {
+      "en": "Wow, that's a relief!",
+      "pt": "Nossa, que alívio!",
+      "category": "feelings",
+      "context": "Alívio após preocupação"
+    },
+    {
+      "en": "I'm speechless, wow.",
+      "pt": "Tô sem palavras, uau.",
+      "category": "feelings",
+      "context": "Surpresa ou choque"
+    }
+  ]
+}

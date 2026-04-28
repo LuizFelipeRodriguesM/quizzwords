@@ -1,0 +1,204 @@
+{
+  "fixes": [
+    {
+      "id": 17,
+      "current_en": "I gotta run.",
+      "current_pt": "Tenho que correr.",
+      "current_context": "'Gotta' = 'got to'",
+      "suggested_en": "I gotta run.",
+      "suggested_pt": "Tenho que correr (sair).",
+      "suggested_context": "'Gotta run' = preciso ir embora (apressado), não correr literalmente",
+      "reason": "Tradução literal e enganosa — 'I gotta run' é despedida ('preciso ir'), não significa correr"
+    },
+    {
+      "id": 130,
+      "current_en": "Don't be such a flake.",
+      "current_pt": "Não dá pra bolo desse jeito.",
+      "current_context": "'flake' = pessoa que dá bolo",
+      "suggested_en": "Don't be such a flake.",
+      "suggested_pt": "Não seja de dar bolo assim.",
+      "suggested_context": "'flake' = pessoa que sempre cancela compromissos / dá bolo",
+      "reason": "Português está agramatical — 'Não dá pra bolo' não faz sentido sintático"
+    },
+    {
+      "id": 137,
+      "current_en": "We had a whole vibe going.",
+      "current_pt": "A gente tava num clima muito bom.",
+      "current_context": null,
+      "suggested_en": "We had a whole vibe going.",
+      "suggested_pt": "A gente tava num clima muito bom.",
+      "suggested_context": "'a whole vibe going' = um climão rolando entre o casal/grupo",
+      "reason": "Falta context — gíria 'a whole vibe' precisa de explicação"
+    },
+    {
+      "id": 148,
+      "current_en": "That party was a whole mood.",
+      "current_pt": "Essa festa foi um clima total.",
+      "current_context": "'a whole mood' = totalmente uma vibe",
+      "suggested_en": "That party was a whole mood.",
+      "suggested_pt": "Essa festa foi a vibe perfeita.",
+      "suggested_context": "'a whole mood' = era exatamente o clima/vibe que a gente queria",
+      "reason": "Tradução literal soa estranho — 'um clima total' não é português natural"
+    },
+    {
+      "id": 178,
+      "current_en": "Sis is throwing major shade.",
+      "current_pt": "Ela tá soltando indiretas pesadas.",
+      "current_context": "'shade' = indireta, ironia",
+      "suggested_en": "Sis is throwing major shade.",
+      "suggested_pt": "A mina tá soltando umas indiretas pesadas.",
+      "suggested_context": "'sis' = forma carinhosa pra amiga/mulher; 'shade' = indireta, desdém",
+      "reason": "Termo 'sis' (gíria importante) não foi traduzido com cor equivalente nem explicado"
+    },
+    {
+      "id": 184,
+      "current_en": "I be doing the most.",
+      "current_pt": "Eu sempre faço demais.",
+      "current_context": "'doing the most' = exagerando",
+      "suggested_en": "I be doing the most.",
+      "suggested_pt": "Eu vivo exagerando.",
+      "suggested_context": "'I be' = AAVE pra ação habitual; 'doing the most' = exagerando, indo além",
+      "reason": "Falta explicar o 'I be' (AAVE habitual) — sem isso, aprendiz não entende a estrutura"
+    },
+    {
+      "id": 238,
+      "current_en": "Could we push the meeting to 4?",
+      "current_pt": "Podemos empurrar a reunião pras 4?",
+      "current_context": "'push' = adiar/remarcar para mais tarde",
+      "suggested_en": "Could we push the meeting to 4?",
+      "suggested_pt": "Podemos remarcar a reunião pras 4?",
+      "suggested_context": "'push' = adiar/remarcar para mais tarde",
+      "reason": "'Empurrar reunião' não soa natural em PT-BR — usa-se 'remarcar' ou 'adiar'"
+    },
+    {
+      "id": 334,
+      "current_en": "I'd like my steak medium rare.",
+      "current_pt": "Quero o bife ao ponto pra mal passado.",
+      "current_context": "Pedindo ponto da carne",
+      "suggested_en": "I'd like my steak medium rare.",
+      "suggested_pt": "Queria meu bife mal passado.",
+      "suggested_context": "'medium rare' = mal passado nos EUA (carne bem rosada por dentro)",
+      "reason": "Tradução confusa — 'medium rare' equivale a 'mal passado' no Brasil; 'ao ponto pra mal passado' é descrição estranha"
+    },
+    {
+      "id": 349,
+      "current_en": "I'm famished — feed me!",
+      "current_pt": "Tô faminto — me alimenta!",
+      "current_context": "'famished' = morto de fome (formal)",
+      "suggested_en": "I'm famished — feed me!",
+      "suggested_pt": "Tô morrendo de fome — me dá comida!",
+      "suggested_context": "'famished' = faminto, morto de fome (mais formal)",
+      "reason": "'Me alimenta' soa robótico em PT-BR — ninguém fala assim casualmente"
+    },
+    {
+      "id": 425,
+      "current_en": "I'll just take a ride share.",
+      "current_pt": "Vou pegar um aplicativo de carona.",
+      "current_context": null,
+      "suggested_en": "I'll just take a ride share.",
+      "suggested_pt": "Vou pegar um app de transporte mesmo.",
+      "suggested_context": "'ride share' = serviço tipo Uber/Lyft (no Brasil dizemos 'app de transporte')",
+      "reason": "'Aplicativo de carona' é tradução literal estranha — 'carona' implica gratuita; brasileiro fala 'app de transporte'"
+    },
+    {
+      "id": 478,
+      "current_en": "Do I need to transfer trains?",
+      "current_pt": "Preciso fazer baldeação?",
+      "current_context": "Metrô",
+      "suggested_en": "Do I need to transfer trains?",
+      "suggested_pt": "Preciso trocar de trem?",
+      "suggested_context": "'transfer trains' = trocar de linha/trem (baldeação é termo técnico/regional)",
+      "reason": "'Baldeação' é termo técnico pouco usado no dia a dia — 'trocar de trem' é mais natural"
+    },
+    {
+      "id": 540,
+      "current_en": "Can you scan this again?",
+      "current_pt": "Pode passar isso de novo?",
+      "current_context": null,
+      "suggested_en": "Can you scan this again?",
+      "suggested_pt": "Pode escanear isso de novo?",
+      "suggested_context": "Pedindo pra passar item no leitor do caixa",
+      "reason": "'Passar' é ambíguo em PT — pode significar 'me dar'; 'escanear' é mais claro no contexto"
+    },
+    {
+      "id": 614,
+      "current_en": "Preach! You're so right.",
+      "current_pt": "Tá falado! Cê tá certíssimo.",
+      "current_context": "'preach' = concordo e apoio totalmente",
+      "suggested_en": "Preach! You're so right.",
+      "suggested_pt": "Falou tudo! Cê tá certíssimo.",
+      "suggested_context": "'preach' = concordo totalmente, é exatamente isso",
+      "reason": "'Tá falado' é regionalismo/expressão antiga — 'Falou tudo!' é mais universal e atual"
+    },
+    {
+      "id": 622,
+      "current_en": "Get out of here!",
+      "current_pt": "Sai daí, vai!",
+      "current_context": "Expressão de descrença, não literal",
+      "suggested_en": "Get out of here!",
+      "suggested_pt": "Fala sério!",
+      "suggested_context": "Expressão de descrença, NÃO é literal — equivale a 'fala sério!' / 'tá brincando!'",
+      "reason": "Tradução enganosa — 'Sai daí' soa como ordem literal; 'Get out of here!' é exclamação de descrença"
+    },
+    {
+      "id": 651,
+      "current_en": "That's lit, fam!",
+      "current_pt": "Tá brabo, mano!",
+      "current_context": "'lit' = ótimo; 'fam' = mano, parça",
+      "suggested_en": "That's lit, fam!",
+      "suggested_pt": "Tá insano, mano!",
+      "suggested_context": "'lit' = sensacional, animado; 'fam' = parça, mano (de 'family')",
+      "reason": "'Brabo' é gíria muito regional (carioca) — 'insano' / 'sensacional' funciona melhor pra todo Brasil"
+    },
+    {
+      "id": 696,
+      "current_en": "I'm lit, this party rocks!",
+      "current_pt": "Tô animadão, essa festa é bombando!",
+      "current_context": "'lit' = animado, em alto astral",
+      "suggested_en": "I'm lit, this party rocks!",
+      "suggested_pt": "Tô animadão, essa festa tá bombando!",
+      "suggested_context": "'lit' = animado, em alto astral",
+      "reason": "Erro gramatical em PT — 'é bombando' está errado, o correto é 'tá bombando'"
+    },
+    {
+      "id": 856,
+      "current_en": "My data ran out.",
+      "current_pt": "Acabou meus dados móveis.",
+      "current_context": "mobile data",
+      "suggested_en": "My data ran out.",
+      "suggested_pt": "Acabaram meus dados móveis.",
+      "suggested_context": "'data' = pacote de dados móveis",
+      "reason": "Erro de concordância verbal — 'dados' é plural, então 'acabaram' (não 'acabou')"
+    },
+    {
+      "id": 489,
+      "current_en": "I'll just lay over for a few hours.",
+      "current_pt": "Vou ficar só algumas horas na escala.",
+      "current_context": null,
+      "suggested_en": "I'll just lay over for a few hours.",
+      "suggested_pt": "Vou ficar só algumas horas na escala.",
+      "suggested_context": "'lay over' = fazer escala curta no aeroporto",
+      "reason": "Falta context — 'lay over' (verbo phrasal) precisa explicação para aprendiz"
+    },
+    {
+      "id": 977,
+      "current_en": "She's got mad skills at tennis.",
+      "current_pt": "Ela tem skill absurdo no tênis.",
+      "current_context": "'mad skills' = habilidade absurda",
+      "suggested_en": "She's got mad skills at tennis.",
+      "suggested_pt": "Ela é absurda no tênis.",
+      "suggested_context": "'mad skills' = habilidade fora do comum",
+      "reason": "Tradução estranha mistura inglês ('skill') sem necessidade — 'ela é absurda' é PT-BR mais fluente"
+    },
+    {
+      "id": 989,
+      "current_en": "That was a banger of a song.",
+      "current_pt": "Essa música foi um hit.",
+      "current_context": "'banger' = música muito boa",
+      "suggested_en": "That was a banger of a song.",
+      "suggested_pt": "Que música foda essa.",
+      "suggested_context": "'a banger of a song' = uma música SENSACIONAL ('banger' = música muito boa, geralmente animada)",
+      "reason": "'Hit' não captura o sentido — 'banger' implica música muito energética/boa, não necessariamente popular como 'hit'"
+    }
+  ]
+}
