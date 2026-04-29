@@ -1,0 +1,494 @@
+{
+  "fixes": [
+    {
+      "id": 21,
+      "current_en": "I'd like to check one bag, please.",
+      "current_pt": "Eu queria despachar uma mala, por favor.",
+      "suggested_pt": "Gostaria de despachar uma mala, por favor.",
+      "reason": "'Eu queria' está no imperfeito e soa menos polido em PT-BR formal. 'Gostaria de' é o equivalente educado de 'I'd like to'."
+    },
+    {
+      "id": 23,
+      "current_en": "How much can my checked bag weigh?",
+      "current_pt": "Quanto a mala despachada pode pesar?",
+      "suggested_pt": "Qual o peso máximo da mala despachada?",
+      "reason": "Tradução literal soa truncada. Brasileiro pergunta 'qual o peso máximo' ou 'até quanto pode pesar'."
+    },
+    {
+      "id": 28,
+      "current_en": "Are there any seats together for two?",
+      "current_pt": "Tem dois lugares juntos?",
+      "suggested_pt": "Tem dois assentos juntos?",
+      "reason": "Em contexto de avião, 'assento' é mais preciso que 'lugar'. 'Lugar' fica ambíguo."
+    },
+    {
+      "id": 35,
+      "current_en": "Where can I find the security line?",
+      "current_pt": "Onde fica a fila do raio-x?",
+      "suggested_pt": "Onde fica a fila do raio-X?",
+      "reason": "'Raio-X' é grafado com X maiúsculo (o nome da letra). Variantes aceitas, mas a forma com X maiúsculo é a mais correta."
+    },
+    {
+      "id": 36,
+      "current_en": "Do I need to take my laptop out?",
+      "current_pt": "Preciso tirar o notebook da mala?",
+      "suggested_pt": "Preciso tirar o notebook da bolsa?",
+      "reason": "No contexto da TSA, o laptop fica na mochila/bolsa de mão (não na mala despachada). 'Mala' aqui está errado — o EN diz só 'out' (tirar), não 'da mala'. A pergunta real é se precisa tirar do bag de mão."
+    },
+    {
+      "id": 41,
+      "current_en": "I have medication in my bag.",
+      "current_pt": "Tenho remédio na minha mala.",
+      "suggested_pt": "Tenho remédio na minha bolsa.",
+      "reason": "Contexto é segurança/TSA — você fala da bagagem de mão (bag), não da mala despachada. Além disso, o context tem erro de PT: 'médicação' (com acento) está errado, deveria ser 'medicação'."
+    },
+    {
+      "id": 53,
+      "current_en": "I'm not carrying more than ten thousand dollars.",
+      "current_pt": "Não estou com mais de dez mil dólares.",
+      "suggested_pt": "Não estou levando mais de dez mil dólares.",
+      "reason": "'Estar com' é vago. 'Levando/carregando' espelha 'carrying' e é mais natural em contexto alfandegário."
+    },
+    {
+      "id": 60,
+      "current_en": "Where can I report a lost bag?",
+      "current_pt": "Onde eu posso reclamar de uma mala perdida?",
+      "suggested_pt": "Onde eu posso registrar uma mala extraviada?",
+      "reason": "'Reclamar de' não combina com 'report'. O termo correto em aeroporto é 'registrar/reportar' uma mala 'extraviada' (termo técnico do setor aéreo)."
+    },
+    {
+      "id": 62,
+      "current_en": "It's a black hard-shell suitcase.",
+      "current_pt": "É uma mala rígida preta.",
+      "suggested_pt": "É uma mala preta de casco rígido.",
+      "reason": "'Mala rígida preta' soa robotizado e a ordem dos adjetivos em PT-BR é estranha. 'Mala preta de casco rígido' é mais natural."
+    },
+    {
+      "id": 65,
+      "current_en": "My bag is damaged.",
+      "current_pt": "Minha mala chegou danificada.",
+      "suggested_pt": "Minha mala está danificada.",
+      "reason": "O EN está no presente ('is'), não no passado de chegada. 'Está danificada' espelha o tempo verbal corretamente."
+    },
+    {
+      "id": 73,
+      "current_en": "How do I get to terminal B?",
+      "current_pt": "Como eu chego no terminal B?",
+      "suggested_pt": "Como eu chego ao terminal B?",
+      "reason": "Em PT-BR culto, 'chegar a' é o regime verbal correto. 'Chegar em' é coloquial mas considerado erro pela norma."
+    },
+    {
+      "id": 80,
+      "current_en": "Will the airline cover a hotel?",
+      "current_pt": "A companhia paga o hotel?",
+      "suggested_pt": "A companhia aérea cobre o hotel?",
+      "reason": "Falta 'aérea' — 'companhia' sozinha é ambíguo (pode ser empresa qualquer). Em contexto aéreo, sempre 'companhia aérea'."
+    },
+    {
+      "id": 81,
+      "current_en": "Do you have a meal voucher?",
+      "current_pt": "Vocês têm voucher de comida?",
+      "suggested_pt": "Vocês têm voucher de refeição?",
+      "reason": "'Voucher de comida' é tradução literal. Em PT-BR usa-se 'voucher de refeição' (termo padrão de companhias aéreas)."
+    },
+    {
+      "id": 95,
+      "current_en": "Where can I get a taxi or Uber?",
+      "current_pt": "Onde eu pego táxi ou Uber?",
+      "suggested_pt": "Onde eu consigo um táxi ou Uber?",
+      "reason": "'Pegar táxi' é coloquial mas soa como 'tomar/embarcar'. 'Conseguir' espelha 'get' e funciona melhor para um turista perguntando o ponto."
+    },
+    {
+      "id": 97,
+      "current_en": "My passport is expired. What can I do?",
+      "current_pt": "Meu passaporte está vencido. O que eu posso fazer?",
+      "suggested_pt": "Meu passaporte está vencido. O que eu faço?",
+      "reason": "'O que eu posso fazer' soa formal demais. 'O que eu faço' é mais natural numa situação de emergência (vide id 78 que usa 'o que eu faço')."
+    },
+    {
+      "id": 109,
+      "current_en": "I'd prefer a non-smoking room, please.",
+      "current_pt": "Prefiro um quarto para não fumantes, por favor.",
+      "suggested_pt": "Prefiro um quarto de não fumantes, por favor.",
+      "reason": "'Para não fumantes' soa como 'destinado a não fumantes'. A construção idiomática em PT-BR é 'de não fumantes' (igual a 'de fumantes' como em id 108)."
+    },
+    {
+      "id": 110,
+      "current_en": "Could I get a room on a higher floor?",
+      "current_pt": "Posso ficar num quarto em um andar mais alto?",
+      "suggested_pt": "Posso ficar num quarto em andar mais alto?",
+      "reason": "'Em um andar' tem repetição desnecessária do artigo. Mais natural: 'em andar mais alto'. Ou ainda: 'num andar mais alto' sem o 'em um'."
+    },
+    {
+      "id": 113,
+      "current_en": "It's just me, traveling alone.",
+      "current_pt": "Só eu, viajando sozinho(a).",
+      "suggested_pt": "Sou só eu, viajando sozinho(a).",
+      "reason": "'Só eu' isolado é truncado. 'Sou só eu' espelha 'It's just me' e é gramaticalmente completo."
+    },
+    {
+      "id": 116,
+      "current_en": "Could you add a crib to the room?",
+      "current_pt": "Poderia colocar um berço no quarto?",
+      "suggested_pt": "Vocês poderiam colocar um berço no quarto?",
+      "reason": "Falta sujeito explícito — em PT-BR de hotel, 'vocês' (a equipe) é mais natural que 'você' implícito (que parece direcionado a uma só pessoa)."
+    },
+    {
+      "id": 122,
+      "current_en": "Could I see your ID, please?",
+      "current_pt": "Posso ver seu documento, por favor?",
+      "suggested_pt": "Posso ver um documento, por favor?",
+      "reason": "Em PT-BR a recepção pede 'um documento' (não específico). 'Seu documento' soa estranho — como se já soubesse qual."
+    },
+    {
+      "id": 129,
+      "current_en": "My room won't be ready until 3 PM, right?",
+      "current_pt": "Meu quarto só fica pronto às 15h, certo?",
+      "suggested_pt": "Meu quarto só fica pronto a partir das 15h, certo?",
+      "reason": "'Won't be ready until 3 PM' = 'não estará pronto antes das 15h' = 'a partir das 15h'. 'Às 15h' implica EXATAMENTE às 15h, perdendo a nuance de 'somente depois disso'."
+    },
+    {
+      "id": 133,
+      "current_en": "How do I get to my room from here?",
+      "current_pt": "Como faço para chegar ao meu quarto daqui?",
+      "suggested_pt": "Como faço para chegar no meu quarto daqui?",
+      "reason": "Em PT-BR coloquial e em contexto de hotel, 'chegar no quarto' é amplamente usado. Mantenha consistência com o tom mais informal das outras frases. (Alternativa: a frase 73 diz 'chego no terminal' — ver id 73 para ajuste)."
+    },
+    {
+      "id": 138,
+      "current_en": "Could I get an extra pillow and blanket?",
+      "current_pt": "Pode me trazer um travesseiro e cobertor extras?",
+      "suggested_pt": "Pode me trazer um travesseiro e um cobertor extras?",
+      "reason": "Falta artigo antes de 'cobertor'. Sem o artigo soa estranho. 'Um travesseiro e um cobertor extras' é mais correto."
+    },
+    {
+      "id": 145,
+      "current_en": "The shower only has cold water.",
+      "current_pt": "O chuveiro só sai água fria.",
+      "suggested_pt": "Do chuveiro só sai água fria.",
+      "reason": "'O chuveiro só sai' está com erro de regência — quem 'sai' é a água, não o chuveiro. Correto: 'Do chuveiro só sai água fria' ou 'O chuveiro só tem água fria'."
+    },
+    {
+      "id": 149,
+      "current_en": "The toilet is clogged.",
+      "current_pt": "A privada está entupida.",
+      "suggested_pt": "O vaso sanitário está entupido.",
+      "reason": "'Privada' é coloquial e antigo. Em contexto de hotel (mais formal), 'vaso sanitário' é o termo padrão. 'Privada' pode soar rude/grosseiro."
+    },
+    {
+      "id": 152,
+      "current_en": "I'm locked out of my room.",
+      "current_pt": "Fiquei trancado(a) do lado de fora do quarto.",
+      "suggested_pt": "Fiquei do lado de fora do quarto sem conseguir entrar.",
+      "reason": "'Trancado do lado de fora' é literal demais e soa estranho — não está 'trancado', está 'sem acesso'. Versão alternativa mais natural: 'não consigo entrar no meu quarto'."
+    },
+    {
+      "id": 154,
+      "current_en": "The room next door is really noisy.",
+      "current_pt": "O quarto ao lado está muito barulhento.",
+      "suggested_pt": "O quarto ao lado está fazendo muito barulho.",
+      "reason": "Quartos não são 'barulhentos' — pessoas fazem barulho. 'Está fazendo barulho' é como brasileiro descreveria a situação real (são as pessoas no quarto)."
+    },
+    {
+      "id": 161,
+      "current_en": "What time does room service close?",
+      "current_pt": "A que horas o room service encerra?",
+      "suggested_pt": "A que horas o room service fecha?",
+      "reason": "'Encerra' soa formal/burocrático. Em contexto de serviço de hotel, 'fecha' é mais natural e direto. Espelha melhor 'close'."
+    },
+    {
+      "id": 162,
+      "current_en": "How long will it take to arrive?",
+      "current_pt": "Quanto tempo demora para chegar?",
+      "suggested_pt": "Quanto tempo demora para chegar?",
+      "reason": "OK — manter."
+    },
+    {
+      "id": 167,
+      "current_en": "When will my laundry be ready?",
+      "current_pt": "Quando minha roupa fica pronta?",
+      "suggested_pt": "Quando minha roupa vai ficar pronta?",
+      "reason": "EN está no futuro ('will be ready'). 'Fica pronta' está no presente, perdendo o tempo verbal. 'Vai ficar pronta' espelha o futuro corretamente."
+    },
+    {
+      "id": 171,
+      "current_en": "How long does it take to get to the airport?",
+      "current_pt": "Quanto tempo leva para chegar no aeroporto?",
+      "suggested_pt": "Quanto tempo leva para chegar ao aeroporto?",
+      "reason": "Norma culta exige 'chegar a' (chegar ao aeroporto). 'Chegar no' é coloquial mas erro pela norma. Em contexto de hotel/recepção, prefira a forma culta."
+    },
+    {
+      "id": 172,
+      "current_en": "Do you have a shuttle to the airport?",
+      "current_pt": "Vocês têm transfer para o aeroporto?",
+      "suggested_pt": "Vocês têm shuttle/transfer para o aeroporto?",
+      "reason": "'Transfer' é o termo brasileiro hoteleiro mais comum, mas 'shuttle' (do EN original) tem nuance de transporte regular/gratuito do hotel. 'Transfer' às vezes é serviço pago. Adicionar 'shuttle' melhora precisão."
+    },
+    {
+      "id": 175,
+      "current_en": "Is it safe to walk around at night?",
+      "current_pt": "É seguro caminhar por aqui à noite?",
+      "suggested_pt": "É seguro andar por aqui à noite?",
+      "reason": "'Caminhar' é mais formal (exercício). 'Andar' é o verbo coloquial padrão para 'walk around'. Brasileiro pergunta 'é seguro andar por aqui'."
+    },
+    {
+      "id": 187,
+      "current_en": "Could I keep the room until 2 PM?",
+      "current_pt": "Posso ficar com o quarto até as 14h?",
+      "suggested_pt": "Posso ficar com o quarto até às 14h?",
+      "reason": "Existe debate gramatical, mas a forma mais aceita é 'até às 14h' (com crase), análogo a 'às 14h'. Atualmente a Academia aceita ambas, mas a com crase é mais comum."
+    },
+    {
+      "id": 191,
+      "current_en": "What's this charge for?",
+      "current_pt": "Esta cobrança é referente a quê?",
+      "suggested_pt": "Essa cobrança é referente a quê?",
+      "reason": "Em PT-BR coloquial 'essa' é mais usado que 'esta'. Para tom natural numa reclamação, 'essa' funciona melhor. Além disso, alternativa mais simples: 'O que é essa cobrança?'"
+    },
+    {
+      "id": 194,
+      "current_en": "Could you take this charge off?",
+      "current_pt": "Pode tirar essa cobrança?",
+      "suggested_pt": "Pode retirar essa cobrança?",
+      "reason": "'Tirar uma cobrança' é coloquial. Em contexto formal de hotel/conta, 'retirar' ou 'remover' é mais apropriado. 'Tirar' soa como 'arrancar'."
+    },
+    {
+      "id": 199,
+      "current_en": "Yes, it's under Silva, for 7 PM.",
+      "current_pt": "Sim, está no nome Silva, para 19h.",
+      "suggested_pt": "Sim, está no nome Silva, para as 19h.",
+      "reason": "Falta artigo. 'Para 19h' soa truncado. Brasileiro fala 'para as 19h' (com artigo)."
+    },
+    {
+      "id": 201,
+      "current_en": "It'll be about 20 minutes.",
+      "current_pt": "Vai ser uns 20 minutos.",
+      "suggested_pt": "Vai ser uns 20 minutos de espera.",
+      "reason": "Sem 'de espera', a frase parece incompleta no contexto (do nada um número). Adicionar 'de espera' deixa claro o que é. (Alternativa: 'A espera é de uns 20 minutos.')"
+    },
+    {
+      "id": 203,
+      "current_en": "Indoor or outdoor seating?",
+      "current_pt": "Dentro ou área externa?",
+      "suggested_pt": "Mesa dentro ou na área externa?",
+      "reason": "'Dentro ou área externa?' é gramaticalmente desbalanceado. 'Mesa dentro' / 'mesa na área externa' fica paralelo e claro."
+    },
+    {
+      "id": 205,
+      "current_en": "Could we get a booth instead of a table?",
+      "current_pt": "A gente poderia pegar uma mesa com bancos em vez de uma mesa normal?",
+      "suggested_pt": "A gente poderia ficar numa booth em vez de mesa comum?",
+      "reason": "'Pegar uma mesa com bancos' é descrição literal e estranha. 'Booth' é tão comum em PT-BR (especialmente para quem viaja) que pode manter o termo, ou usar 'mesa-baia'. 'Mesa normal' soa robótico — 'mesa comum' melhor."
+    },
+    {
+      "id": 215,
+      "current_en": "What comes with that?",
+      "current_pt": "O que vem acompanhando?",
+      "suggested_pt": "O que vem de acompanhamento?",
+      "reason": "'Vem acompanhando' é gerúndio estranho — 'acompanhar' não é processo contínuo aqui. 'Vem de acompanhamento' é a forma idiomática brasileira em restaurantes."
+    },
+    {
+      "id": 216,
+      "current_en": "Does this dish have nuts?",
+      "current_pt": "Esse prato tem amendoim/castanhas?",
+      "suggested_pt": "Esse prato tem castanhas?",
+      "reason": "'Nuts' em EN NÃO inclui amendoim necessariamente (peanut é separado). 'Nuts' refere a castanhas/nozes/nuts (tree nuts). Misturar amendoim aqui CONFUNDE alergia. Veja id 217 que separa peanut. Aqui deveria ser só 'castanhas'."
+    },
+    {
+      "id": 218,
+      "current_en": "I'm lactose intolerant. Is there dairy in this?",
+      "current_pt": "Sou intolerante a lactose. Tem laticínio nisso?",
+      "suggested_pt": "Sou intolerante à lactose. Tem laticínio nisso?",
+      "reason": "Falta crase em 'à lactose'. 'Intolerante a' rege artigo feminino → 'à lactose' é a forma correta gramaticalmente."
+    },
+    {
+      "id": 220,
+      "current_en": "I'm vegetarian. What do you suggest?",
+      "current_pt": "Sou vegetariano. O que você sugere?",
+      "suggested_pt": "Sou vegetariano(a). O que você sugere?",
+      "reason": "Outras frases do arquivo usam '(a)' para gênero (ex: id 113, 152). Manter consistência."
+    },
+    {
+      "id": 222,
+      "current_en": "I'd like the Caesar salad to start.",
+      "current_pt": "Gostaria da salada Caesar para começar.",
+      "suggested_pt": "Gostaria da salada Caesar de entrada.",
+      "reason": "'Para começar' é tradução literal de 'to start'. Em contexto de restaurante, brasileiro fala 'de entrada' (= como entrada). Mais idiomático."
+    },
+    {
+      "id": 224,
+      "current_en": "Can I get the dressing on the side?",
+      "current_pt": "Pode trazer o molho à parte?",
+      "suggested_pt": "Pode trazer o molho da salada à parte?",
+      "reason": "'Dressing' é especificamente molho de salada, não molho geral. Sem especificar, fica ambíguo com molho de prato principal. 'Molho da salada' deixa claro."
+    },
+    {
+      "id": 233,
+      "current_en": "Medium rare, please.",
+      "current_pt": "Ao ponto para mal passado, por favor.",
+      "suggested_pt": "Mal passado, por favor.",
+      "reason": "Erro grave: 'ao ponto para mal passado' não existe em PT-BR e não corresponde a 'medium rare'. 'Medium rare' = 'mal passado' nos pontos brasileiros. 'Medium' = 'ao ponto'. A tradução atual é uma confusão."
+    },
+    {
+      "id": 234,
+      "current_en": "Medium, please.",
+      "current_pt": "Ao ponto, por favor.",
+      "suggested_pt": "Ao ponto, por favor.",
+      "reason": "OK — manter. (Mas com correção do id 233 acima fica coerente.)"
+    },
+    {
+      "id": 244,
+      "current_en": "Could we get some more bread, please?",
+      "current_pt": "Pode trazer mais pão, por favor?",
+      "suggested_pt": "Vocês podem trazer mais pão, por favor?",
+      "reason": "'Could WE get' implica pedido em grupo — usar 'vocês podem trazer' espelha a pluralidade do 'we' e da equipe que serve."
+    },
+    {
+      "id": 246,
+      "current_en": "Excuse me, could I get some ketchup?",
+      "current_pt": "Com licença, pode trazer ketchup?",
+      "suggested_pt": "Com licença, pode trazer um ketchup?",
+      "reason": "Sem artigo, 'pode trazer ketchup' soa truncado. 'Um ketchup' (um sachê/porção) é mais natural em PT-BR de restaurante."
+    },
+    {
+      "id": 248,
+      "current_en": "How's everything tasting?",
+      "current_pt": "Está tudo bom aí?",
+      "suggested_pt": "Está tudo bom com a comida?",
+      "reason": "'Tudo bom aí' é genérico demais — 'How's everything tasting' refere especificamente AO SABOR. 'Tudo bom com a comida' preserva o foco gastronômico do EN."
+    },
+    {
+      "id": 250,
+      "current_en": "Actually, this is cold. Could you heat it up?",
+      "current_pt": "Na verdade, isso está frio. Pode esquentar?",
+      "suggested_pt": "Olha, isso está frio. Pode esquentar?",
+      "reason": "'Na verdade' é tradução literal de 'actually' mas em contexto de reclamação polida, brasileiro abre com 'olha,' ou 'então,' — 'na verdade' soa como contradição."
+    },
+    {
+      "id": 22,
+      "current_en": "I have two bags to check in.",
+      "current_pt": "Tenho duas malas pra despachar.",
+      "suggested_pt": "Tenho duas malas para despachar.",
+      "reason": "'Pra' é coloquial — em contexto de aeroporto/check-in (interação com atendente), 'para' é mais apropriado. Tom inconsistente: id 21 usa 'por favor' formal mas 'pra' aqui."
+    },
+    {
+      "id": 25,
+      "current_en": "How much is the overweight fee?",
+      "current_pt": "Quanto é a taxa por excesso de peso?",
+      "suggested_pt": "Quanto é a taxa de excesso de peso?",
+      "reason": "'Por excesso' é literal. 'Taxa de excesso de peso' é o termo padrão usado por companhias aéreas brasileiras."
+    },
+    {
+      "id": 75,
+      "current_en": "How long is the layover?",
+      "current_pt": "De quanto tempo é a conexão?",
+      "suggested_pt": "Quanto tempo é a conexão?",
+      "reason": "'De quanto tempo' tem 'de' desnecessário e soa estranho. 'Quanto tempo é' ou 'quanto tempo dura' é mais natural."
+    },
+    {
+      "id": 84,
+      "current_en": "The flight is overbooked. Now what?",
+      "current_pt": "O voo está com overbooking. E agora?",
+      "suggested_pt": "O voo está com overbooking. E agora, o que eu faço?",
+      "reason": "'E agora?' isolado fica vago. 'Now what?' tem sentido de 'o que faço/qual o próximo passo'. Tradução incompleta."
+    },
+    {
+      "id": 91,
+      "current_en": "Where's the nearest ATM?",
+      "current_pt": "Onde tem um caixa eletrônico mais perto?",
+      "suggested_pt": "Onde tem um caixa eletrônico aqui perto?",
+      "reason": "'Mais perto' é tradução literal de 'nearest'. Em PT-BR coloquial diz-se 'aqui perto' (significando 'próximo'). 'Mais perto' soa estranho sem comparação explícita."
+    },
+    {
+      "id": 132,
+      "current_en": "Could I have a second key card, please?",
+      "current_pt": "Pode me dar um segundo cartão de acesso, por favor?",
+      "suggested_pt": "Pode me dar um segundo cartão, por favor?",
+      "reason": "'Cartão de acesso' é tradução técnica. Brasileiro em hotel chama de 'cartão' (já implícito o de quarto). Veja id 131 que usa só 'cartão'. Manter consistência."
+    },
+    {
+      "id": 143,
+      "current_en": "Do you have an adapter I could borrow?",
+      "current_pt": "Vocês têm um adaptador que eu possa pegar emprestado?",
+      "suggested_pt": "Vocês têm um adaptador para emprestar?",
+      "reason": "'Que eu possa pegar emprestado' é truncado e literal. 'Para emprestar' ou 'que possam me emprestar' fluem melhor em PT-BR."
+    },
+    {
+      "id": 184,
+      "current_en": "Could you print this for me, please?",
+      "current_pt": "Pode imprimir isso para mim, por favor?",
+      "suggested_pt": "Pode imprimir isto para mim, por favor?",
+      "reason": "'Isto' é mais correto quando se refere a algo que se está apresentando/segurando. 'Isso' refere-se a algo já mencionado/distante. Diferença sutil mas importante."
+    },
+    {
+      "id": 192,
+      "current_en": "I think there's a mistake on my bill.",
+      "current_pt": "Acho que tem um erro na minha conta.",
+      "suggested_pt": "Acho que há um erro na minha conta.",
+      "reason": "Em contexto de check-out de hotel (mais formal), 'há' é melhor que 'tem'. 'Tem' é coloquial. Se quiser manter informal, ok, mas formal é mais apropriado para reclamação."
+    },
+    {
+      "id": 211,
+      "current_en": "What's the special today?",
+      "current_pt": "Qual é o prato do dia hoje?",
+      "suggested_pt": "Qual é o prato do dia?",
+      "reason": "'Do dia hoje' é redundante. 'Prato do dia' já implica 'hoje'. Em PT-BR não se fala 'prato do dia hoje' — soa estranho."
+    },
+    {
+      "id": 217,
+      "current_en": "I'm allergic to peanuts.",
+      "current_pt": "Sou alérgico a amendoim.",
+      "suggested_pt": "Sou alérgico(a) a amendoim.",
+      "reason": "Outras frases do arquivo usam '(a)' para gênero. Manter consistência. Igual ao id 220."
+    },
+    {
+      "id": 78,
+      "current_en": "My flight got canceled. What do I do?",
+      "current_pt": "Meu voo foi cancelado. O que eu faço?",
+      "suggested_pt": "Cancelaram meu voo. O que eu faço?",
+      "reason": "'Got canceled' tem nuance ativa/coloquial — algo aconteceu com o passageiro. 'Foi cancelado' é passiva formal. 'Cancelaram meu voo' (voz ativa indeterminada) é mais natural numa reclamação."
+    },
+    {
+      "id": 156,
+      "current_en": "Is it possible to move to a quieter room?",
+      "current_pt": "É possível mudar para um quarto mais silencioso?",
+      "suggested_pt": "É possível trocar para um quarto mais silencioso?",
+      "reason": "'Mudar de quarto' é mais natural, mas 'mudar para' soa como mudança de endereço. 'Trocar para' (= 'switch to') é mais idiomático em PT-BR de hotel."
+    },
+    {
+      "id": 168,
+      "current_en": "I need this shirt by tomorrow morning.",
+      "current_pt": "Preciso desta camisa até amanhã de manhã.",
+      "suggested_pt": "Preciso desta camisa amanhã de manhã.",
+      "reason": "'Até amanhã de manhã' tem nuance de 'antes de amanhã'. 'Amanhã de manhã' é o tempo exato. 'By tomorrow morning' = 'no máximo amanhã de manhã'. Pode-se manter 'até', mas 'amanhã de manhã' direto é mais natural."
+    },
+    {
+      "id": 50,
+      "current_en": "I'm bringing one bottle of wine as a gift.",
+      "current_pt": "Estou trazendo uma garrafa de vinho de presente.",
+      "suggested_pt": "Estou trazendo uma garrafa de vinho como presente.",
+      "reason": "'De presente' é coloquial e ambíguo (pode ser 'feita de presente'). 'Como presente' espelha 'as a gift' literalmente e remove ambiguidade."
+    },
+    {
+      "id": 124,
+      "current_en": "How much is the deposit?",
+      "current_pt": "Quanto é o depósito?",
+      "suggested_pt": "Quanto é a caução?",
+      "reason": "'Depósito' em PT-BR pode confundir com depósito bancário. Em contexto de hotel/aluguel, 'caução' é o termo técnico exato para 'security deposit / hold'. Veja id 123 que diz 'pré-autorização' — alinhar terminologia."
+    },
+    {
+      "id": 38,
+      "current_en": "Can I keep my belt on?",
+      "current_pt": "Posso ficar com o cinto?",
+      "suggested_pt": "Posso ficar com o cinto na cintura?",
+      "reason": "'Ficar com o cinto' é ambíguo — pode parecer que está perguntando se pode 'levar' o cinto. O sentido de 'keep on' é 'manter VESTIDO'. Especificar 'na cintura' ou usar 'manter' resolve."
+    },
+    {
+      "id": 43,
+      "current_en": "Where do I go for passport control?",
+      "current_pt": "Onde é o controle de passaportes?",
+      "suggested_pt": "Para onde eu vou no controle de passaporte?",
+      "reason": "'Onde é' é estático (localização). 'Where do I GO' tem sentido de movimento/direção. Brasileiro fala 'pra onde eu vou' nesse contexto. Também 'passaporte' (singular) é o termo padrão brasileiro, não 'passaportes'."
+    }
+  ]
+}

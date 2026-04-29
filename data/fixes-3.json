@@ -1,0 +1,417 @@
+{
+  "fixes": [
+    {
+      "id": 503,
+      "current_en": "Pretty good, how about you?",
+      "current_pt": "Bem, e você?",
+      "suggested_pt": "Tudo bem, e você?",
+      "reason": "'Pretty good' tem mais peso que só 'Bem'; 'Tudo bem' soa mais natural e completo como resposta casual"
+    },
+    {
+      "id": 505,
+      "current_en": "Pleased to meet you.",
+      "current_pt": "Prazer em conhecê-lo.",
+      "suggested_pt": "Muito prazer em conhecê-lo.",
+      "reason": "'Pleased' tem peso adicional ao 'nice to meet you'; 'muito prazer' captura essa formalidade extra (o próprio contexto fala 'mais polido')"
+    },
+    {
+      "id": 506,
+      "current_en": "Nice to meet you too.",
+      "current_pt": "Prazer em conhecê-lo também.",
+      "suggested_pt": "Prazer em te conhecer também.",
+      "reason": "'Conhecê-lo' é formal demais; em fala cotidiana brasileira 'te conhecer' é o padrão"
+    },
+    {
+      "id": 511,
+      "current_en": "This is my first time in the US.",
+      "current_pt": "Esta e a minha primeira vez nos EUA.",
+      "suggested_pt": "Esta é a minha primeira vez nos EUA.",
+      "reason": "Erro de PT — falta acento em 'é' (verbo ser)"
+    },
+    {
+      "id": 516,
+      "current_en": "Are you from around here?",
+      "current_pt": "Você e daqui?",
+      "suggested_pt": "Você é daqui?",
+      "reason": "Erro de PT — falta acento em 'é'"
+    },
+    {
+      "id": 521,
+      "current_en": "Is it always this hot?",
+      "current_pt": "E sempre tao quente assim?",
+      "suggested_pt": "É sempre tão quente assim?",
+      "reason": "Erros de PT — faltam acentos em 'É' e 'tão'"
+    },
+    {
+      "id": 525,
+      "current_en": "I love it here.",
+      "current_pt": "Eu estou amando isso aqui.",
+      "suggested_pt": "Estou adorando aqui.",
+      "reason": "Tradução robotizada com 'isso aqui'; 'Estou adorando aqui' é mais natural em PT-BR"
+    },
+    {
+      "id": 528,
+      "current_en": "What's a must-see around here?",
+      "current_pt": "O que e imperdivel aqui na regiao?",
+      "suggested_pt": "O que é imperdível aqui na região?",
+      "reason": "Erros de PT — faltam acentos em 'é', 'imperdível' e 'região'"
+    },
+    {
+      "id": 533,
+      "current_en": "Is this your first time to the US?",
+      "current_pt": "E sua primeira vez nos EUA?",
+      "suggested_pt": "É sua primeira vez nos EUA?",
+      "reason": "Erro de PT — falta acento em 'É'"
+    },
+    {
+      "id": 534,
+      "current_en": "Where are you flying from?",
+      "current_pt": "De onde você esta voando?",
+      "suggested_pt": "De onde você está vindo?",
+      "reason": "'Está voando' é tradução robotizada; em PT-BR 'De onde você está vindo?' é o que se diz nesse contexto. Falta também o acento"
+    },
+    {
+      "id": 535,
+      "current_en": "Would you mind switching seats with me?",
+      "current_pt": "Você se importaria de trocar de lugar comigo?",
+      "suggested_pt": "Você se importaria de trocar de assento comigo?",
+      "reason": "No contexto de avião 'assento' é mais preciso que 'lugar' para traduzir 'seat'"
+    },
+    {
+      "id": 542,
+      "current_en": "I didn't catch that.",
+      "current_pt": "Eu não entendi.",
+      "suggested_pt": "Não peguei o que você disse.",
+      "reason": "'I didn't catch that' tem nuance específica de não ter ouvido bem, não de não entender; 'Sorry, I don't understand' (id 543) já está como 'Desculpa, não entendi', então essa fica redundante"
+    },
+    {
+      "id": 544,
+      "current_en": "I really appreciate it.",
+      "current_pt": "Eu agradeco muito.",
+      "suggested_pt": "Agradeço muito mesmo.",
+      "reason": "Falta cedilha em 'agradeço'; 'really' precisa ser refletido com 'muito mesmo' ou similar para manter ênfase"
+    },
+    {
+      "id": 547,
+      "current_en": "Excuse me.",
+      "current_pt": "Com licenca.",
+      "suggested_pt": "Com licença.",
+      "reason": "Erro de PT — falta cedilha em 'licença'"
+    },
+    {
+      "id": 555,
+      "current_en": "Did you watch the game last night?",
+      "current_pt": "Você assistiu o jogo ontem a noite?",
+      "suggested_pt": "Você viu o jogo ontem à noite?",
+      "reason": "'Assistir' (no sentido de ver TV/jogo) pede preposição 'a' (assistiu ao jogo); em fala coloquial 'viu' é mais comum; 'à noite' precisa de crase"
+    },
+    {
+      "id": 556,
+      "current_en": "Are you a football fan?",
+      "current_pt": "Você e fa de futebol americano?",
+      "suggested_pt": "Você é fã de futebol americano?",
+      "reason": "Erros de PT — faltam acentos em 'é' e 'fã'"
+    },
+    {
+      "id": 557,
+      "current_en": "Who's your team?",
+      "current_pt": "Para qual time você torce?",
+      "suggested_pt": "Qual é o seu time?",
+      "reason": "'Who's your team' é mais natural traduzido como 'Qual é o seu time?'; mantém o tom direto da pergunta original"
+    },
+    {
+      "id": 558,
+      "current_en": "I'm getting into football.",
+      "current_pt": "Estou comecando a gostar de futebol americano.",
+      "suggested_pt": "Estou começando a curtir futebol americano.",
+      "reason": "Falta cedilha em 'começando'; 'curtir' captura melhor o tom casual de 'getting into'"
+    },
+    {
+      "id": 559,
+      "current_en": "Are you watching the Super Bowl?",
+      "current_pt": "Você vai assistir o Super Bowl?",
+      "suggested_pt": "Você vai assistir ao Super Bowl?",
+      "reason": "'Assistir' (TV/evento) pede preposição 'a' — assistir ao Super Bowl"
+    },
+    {
+      "id": 560,
+      "current_en": "In Brazil, soccer is huge.",
+      "current_pt": "No Brasil, o futebol é uma paixão nacional.",
+      "suggested_pt": "No Brasil, o futebol é gigante.",
+      "reason": "Tradução excessivamente livre; 'huge' significa 'enorme/gigante' no sentido de popularidade. 'Paixão nacional' é interpretação, não tradução"
+    },
+    {
+      "id": 562,
+      "current_en": "Have you ever traveled abroad?",
+      "current_pt": "Você já viajou para fora?",
+      "suggested_pt": "Você já viajou para o exterior?",
+      "reason": "'Para fora' é vago; 'exterior' é o termo padrão em PT-BR para 'abroad'"
+    },
+    {
+      "id": 565,
+      "current_en": "This line is crazy.",
+      "current_pt": "Essa fila esta uma loucura.",
+      "suggested_pt": "Essa fila está uma loucura.",
+      "reason": "Erro de PT — falta acento em 'está'"
+    },
+    {
+      "id": 566,
+      "current_en": "Have you been waiting long?",
+      "current_pt": "Você esta esperando faz tempo?",
+      "suggested_pt": "Você está esperando faz muito tempo?",
+      "reason": "Falta acento em 'está'; 'long' precisa de 'muito tempo' para soar natural"
+    },
+    {
+      "id": 567,
+      "current_en": "Are you waiting for someone too?",
+      "current_pt": "Você também esta esperando alguem?",
+      "suggested_pt": "Você também está esperando alguém?",
+      "reason": "Erros de PT — faltam acentos em 'está' e 'alguém'"
+    },
+    {
+      "id": 568,
+      "current_en": "This place is packed tonight.",
+      "current_pt": "Esse lugar esta lotado hoje a noite.",
+      "suggested_pt": "Esse lugar está lotado hoje à noite.",
+      "reason": "Erros de PT — faltam acento em 'está' e crase em 'à noite'"
+    },
+    {
+      "id": 570,
+      "current_en": "What are you drinking?",
+      "current_pt": "O que você esta bebendo?",
+      "suggested_pt": "O que você está bebendo?",
+      "reason": "Erro de PT — falta acento em 'está'"
+    },
+    {
+      "id": 572,
+      "current_en": "Do you come here often?",
+      "current_pt": "Você vem aqui com frequencia?",
+      "suggested_pt": "Você vem aqui com frequência?",
+      "reason": "Erro de PT — falta acento em 'frequência'"
+    },
+    {
+      "id": 574,
+      "current_en": "Everything is so different here.",
+      "current_pt": "Tudo e tao diferente aqui.",
+      "suggested_pt": "Tudo é tão diferente aqui.",
+      "reason": "Erros de PT — faltam acentos em 'é' e 'tão'"
+    },
+    {
+      "id": 575,
+      "current_en": "I'm having a wonderful time.",
+      "current_pt": "Estou me divertindo muito.",
+      "suggested_pt": "Estou me divertindo demais.",
+      "reason": "'Wonderful' tem peso maior que 'muito'; 'demais' captura melhor a intensidade"
+    },
+    {
+      "id": 577,
+      "current_en": "Your accent is really cool.",
+      "current_pt": "Seu sotaque e muito legal.",
+      "suggested_pt": "Seu sotaque é super legal.",
+      "reason": "Falta acento em 'é'; 'really cool' tem tom mais entusiástico que 'muito legal' — 'super legal' fica mais próximo"
+    },
+    {
+      "id": 578,
+      "current_en": "Sorry to bother you, but could I ask a quick question?",
+      "current_pt": "Desculpe incomodar, mas posso fazer uma pergunta rapida?",
+      "suggested_pt": "Desculpe incomodar, mas posso fazer uma pergunta rápida?",
+      "reason": "Erro de PT — falta acento em 'rápida'"
+    },
+    {
+      "id": 583,
+      "current_en": "Could you tell me how to get to Times Square?",
+      "current_pt": "Você poderia me dizer como chegar à Times Square?",
+      "suggested_pt": "Você poderia me dizer como chegar na Times Square?",
+      "reason": "'Chegar à' soa formal demais antes de nome próprio; 'chegar na' é mais natural em PT-BR falado"
+    },
+    {
+      "id": 593,
+      "current_en": "Could you tell me how to get to the Brazilian embassy?",
+      "current_pt": "Você poderia me dizer como chegar à embaixada brasileira?",
+      "suggested_pt": "Você poderia me dizer como chegar na embaixada brasileira?",
+      "reason": "'Chegar à' é gramaticalmente correto mas formal demais para fala cotidiana; 'chegar na' é o uso natural em PT-BR"
+    },
+    {
+      "id": 596,
+      "current_en": "How do I get to Central Park from here?",
+      "current_pt": "Como eu chego ao Central Park daqui?",
+      "suggested_pt": "Como eu chego no Central Park daqui?",
+      "reason": "'Chegar ao' é formal demais para fala turística; 'chegar no' é mais natural"
+    },
+    {
+      "id": 605,
+      "current_en": "How do I get to this address?",
+      "current_pt": "Como eu chego a este endereço?",
+      "suggested_pt": "Como eu chego nesse endereço?",
+      "reason": "'A este endereço' é construção formal/literária; 'nesse endereço' é o que se fala mostrando endereço escrito"
+    },
+    {
+      "id": 612,
+      "current_en": "Do you have an audio guide in Portuguese?",
+      "current_pt": "Vocês têm áudio guia em português?",
+      "suggested_pt": "Vocês têm audioguia em português?",
+      "reason": "'Audioguia' é uma palavra única em PT-BR padrão; 'áudio guia' separado é incorreto"
+    },
+    {
+      "id": 615,
+      "current_en": "Excuse me, could you help me for a second?",
+      "current_pt": "Com licença, você poderia me ajudar um segundo?",
+      "suggested_pt": "Com licença, você poderia me ajudar rapidinho?",
+      "reason": "'Me ajudar um segundo' é tradução literal/robotizada; 'rapidinho' é o que brasileiro fala nesse contexto"
+    },
+    {
+      "id": 619,
+      "current_en": "Is there an Uber pickup spot around here?",
+      "current_pt": "Tem um ponto de Uber por aqui?",
+      "suggested_pt": "Tem um ponto de embarque do Uber por aqui?",
+      "reason": "'Pickup spot' é local específico de embarque; 'ponto de Uber' é vago e ambíguo"
+    },
+    {
+      "id": 624,
+      "current_en": "I want to go to this place. How do I get there?",
+      "current_pt": "Eu quero ir a este lugar. Como eu chego lá?",
+      "suggested_pt": "Eu quero ir nesse lugar. Como eu chego lá?",
+      "reason": "Quando se mostra um endereço escrito 'nesse' é mais natural em PT-BR falado que 'a este'"
+    },
+    {
+      "id": 625,
+      "current_en": "Go straight ahead, right?",
+      "current_pt": "É reto, certo?",
+      "suggested_pt": "Sigo em frente, certo?",
+      "reason": "'É reto' é tradução literal; quem está confirmando direções diz 'sigo em frente' — mantém a mesma estrutura imperativa"
+    },
+    {
+      "id": 627,
+      "current_en": "Two blocks down and then turn right?",
+      "current_pt": "Duas quadras adiante e depois vira à direita?",
+      "suggested_pt": "Duas quadras adiante e depois viro à direita?",
+      "reason": "Erro de concordância — quem confirma fala em primeira pessoa ('viro'), não imperativo ('vira')"
+    },
+    {
+      "id": 642,
+      "current_en": "What's the best route to avoid traffic?",
+      "current_pt": "Qual é o melhor caminho para evitar trânsito?",
+      "suggested_pt": "Qual é o melhor caminho para evitar o trânsito?",
+      "reason": "Falta artigo definido — em PT-BR diz-se 'evitar o trânsito'"
+    },
+    {
+      "id": 643,
+      "current_en": "Do I need to pay for the bus in cash?",
+      "current_pt": "Eu preciso pagar o ônibus em dinheiro?",
+      "suggested_pt": "Eu preciso pagar a passagem em dinheiro?",
+      "reason": "Pagar o ônibus soa estranho em PT-BR; 'pagar a passagem' é o termo natural"
+    },
+    {
+      "id": 644,
+      "current_en": "How much is a single ride?",
+      "current_pt": "Quanto custa uma passagem?",
+      "suggested_pt": "Quanto custa uma passagem unitária?",
+      "reason": "'Single ride' enfatiza que é avulsa/unitária, não combo/passe; tradução atual perde essa distinção importante no contexto"
+    },
+    {
+      "id": 646,
+      "current_en": "Could you tell me when to get off?",
+      "current_pt": "Você poderia me avisar quando descer?",
+      "suggested_pt": "Você poderia me avisar a hora de descer?",
+      "reason": "'Quando descer' tem ambiguidade temporal; 'a hora de descer' é mais claro em PT-BR"
+    },
+    {
+      "id": 666,
+      "current_en": "I was robbed.",
+      "current_pt": "Eu fui roubado.",
+      "suggested_pt": "Eu fui assaltado.",
+      "reason": "'Robbed' implica violência/confronto direto, equivale melhor a 'assaltado'; 'roubado' em PT-BR é mais geral. 'Mugged' (id 667) já tem qualificação 'na rua', mantém distinção"
+    },
+    {
+      "id": 678,
+      "current_en": "I need a translator.",
+      "current_pt": "Preciso de um tradutor.",
+      "suggested_pt": "Preciso de um intérprete.",
+      "reason": "Em contexto de polícia/emergência, fala-se com intérprete (oral), não tradutor (escrito); o próprio contexto da frase menciona 'intérprete'"
+    },
+    {
+      "id": 698,
+      "current_en": "I can't breathe properly.",
+      "current_pt": "Não estou conseguindo respirar direito.",
+      "suggested_pt": "Estou com falta de ar.",
+      "reason": "'Falta de ar' é o que se diz em emergência médica; 'respirar direito' é tradução literal e menos urgente"
+    },
+    {
+      "id": 707,
+      "current_en": "I burned my hand.",
+      "current_pt": "Eu queimei a mão.",
+      "suggested_pt": "Eu queimei minha mão.",
+      "reason": "Em PT-BR é mais natural usar 'minha mão' para indicar pertencimento próprio; 'a mão' soa genérico"
+    },
+    {
+      "id": 714,
+      "current_en": "Do you have band-aids?",
+      "current_pt": "Você tem curativos?",
+      "suggested_pt": "Você tem band-aid?",
+      "reason": "'Band-aid' virou termo genérico em PT-BR e é o que se pede em farmácia; 'curativos' é termo mais médico/abrangente"
+    },
+    {
+      "id": 716,
+      "current_en": "Do you have anything for an upset stomach?",
+      "current_pt": "Você tem alguma coisa para mal-estar no estômago?",
+      "suggested_pt": "Você tem alguma coisa para dor de estômago?",
+      "reason": "'Upset stomach' = dor/desconforto estomacal; 'mal-estar no estômago' é tradução truncada e pouco natural"
+    },
+    {
+      "id": 717,
+      "current_en": "How often should I take this?",
+      "current_pt": "Com que frequência devo tomar isso?",
+      "suggested_pt": "De quanto em quanto tempo eu tomo?",
+      "reason": "'Com que frequência' soa formal; em farmácia/contexto cotidiano brasileiros perguntam 'de quanto em quanto tempo'"
+    },
+    {
+      "id": 723,
+      "current_en": "My phone died.",
+      "current_pt": "Meu celular descarregou.",
+      "suggested_pt": "Meu celular morreu.",
+      "reason": "'Morreu' é tradução literal mas que virou comum em PT-BR e mantém o tom coloquial/dramático de 'died'; 'descarregou' é mais técnico"
+    },
+    {
+      "id": 727,
+      "current_en": "Do you have a phone charger?",
+      "current_pt": "Você tem um carregador de celular?",
+      "suggested_pt": "Você tem um carregador?",
+      "reason": "Em contexto, 'carregador' por si só já é suficiente (subentende-se celular); 'de celular' soa redundante"
+    },
+    {
+      "id": 732,
+      "current_en": "Please get away from me.",
+      "current_pt": "Por favor, se afaste de mim.",
+      "suggested_pt": "Por favor, afaste-se de mim.",
+      "reason": "Ordem do pronome — em forma imperativa formal a próclise 'se afaste' não é gramatical em PT-BR culto; 'afaste-se' é correto"
+    },
+    {
+      "id": 736,
+      "current_en": "The room next door is too loud.",
+      "current_pt": "O quarto ao lado está muito barulhento.",
+      "suggested_pt": "O quarto ao lado está barulhento demais.",
+      "reason": "'Too loud' = 'demais' (excesso); 'muito barulhento' não captura o senso de excesso/incômodo de 'too'"
+    },
+    {
+      "id": 741,
+      "current_en": "I need to speak to someone in charge.",
+      "current_pt": "Preciso falar com alguém responsável.",
+      "suggested_pt": "Preciso falar com o responsável.",
+      "reason": "'Someone in charge' = a pessoa responsável (definida); 'alguém responsável' soa como pedindo qualquer pessoa que aja com responsabilidade — sentido diferente"
+    },
+    {
+      "id": 742,
+      "current_en": "Please write that down for me.",
+      "current_pt": "Por favor, anota isso pra mim.",
+      "suggested_pt": "Por favor, anote isso pra mim.",
+      "reason": "Mistura tu/você inconsistente — 'anota' é tu, 'pra mim' OK em ambos. Imperativo 'anote' (você) é mais padrão em PT-BR"
+    },
+    {
+      "id": 754,
+      "current_en": "Do you have a charger I can borrow?",
+      "current_pt": "Você tem um carregador que eu possa usar emprestado?",
+      "suggested_pt": "Você tem um carregador para me emprestar?",
+      "reason": "'Usar emprestado' é construção truncada/estranha em PT-BR; 'pra me emprestar' é a forma natural"
+    }
+  ]
+}

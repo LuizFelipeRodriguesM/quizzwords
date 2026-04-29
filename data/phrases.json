@@ -143,21 +143,21 @@
     {
       "id": 21,
       "en": "I'd like to check one bag, please.",
-      "pt": "Eu queria despachar uma mala, por favor.",
+      "pt": "Gostaria de despachar uma mala, por favor.",
       "category": "airport",
       "context": "Check-in — despachar bagagem"
     },
     {
       "id": 22,
       "en": "I have two bags to check in.",
-      "pt": "Tenho duas malas pra despachar.",
+      "pt": "Tenho duas malas para despachar.",
       "category": "airport",
       "context": "Check-in — quantidade de malas"
     },
     {
       "id": 23,
       "en": "How much can my checked bag weigh?",
-      "pt": "Quanto a mala despachada pode pesar?",
+      "pt": "Qual o peso máximo da mala despachada?",
       "category": "airport",
       "context": "Check-in — limite de peso"
     },
@@ -171,7 +171,7 @@
     {
       "id": 25,
       "en": "How much is the overweight fee?",
-      "pt": "Quanto é a taxa por excesso de peso?",
+      "pt": "Quanto é a taxa de excesso de peso?",
       "category": "airport",
       "context": "Quando a mala passa do peso permitido"
     },
@@ -192,7 +192,7 @@
     {
       "id": 28,
       "en": "Are there any seats together for two?",
-      "pt": "Tem dois lugares juntos?",
+      "pt": "Tem dois assentos juntos?",
       "category": "airport",
       "context": "Quando viaja em dupla e quer sentar junto"
     },
@@ -241,14 +241,14 @@
     {
       "id": 35,
       "en": "Where can I find the security line?",
-      "pt": "Onde fica a fila do raio-x?",
+      "pt": "Onde fica a fila do raio-X?",
       "category": "airport",
       "context": "Procurando a área de segurança"
     },
     {
       "id": 36,
       "en": "Do I need to take my laptop out?",
-      "pt": "Preciso tirar o notebook da mala?",
+      "pt": "Preciso tirar o notebook da bolsa?",
       "category": "airport",
       "context": "Na segurança/TSA"
     },
@@ -262,7 +262,7 @@
     {
       "id": 38,
       "en": "Can I keep my belt on?",
-      "pt": "Posso ficar com o cinto?",
+      "pt": "Posso ficar com o cinto na cintura?",
       "category": "airport",
       "context": "Na segurança/TSA"
     },
@@ -297,7 +297,7 @@
     {
       "id": 43,
       "en": "Where do I go for passport control?",
-      "pt": "Onde é o controle de passaportes?",
+      "pt": "Para onde eu vou no controle de passaporte?",
       "category": "airport",
       "context": "Procurando a imigração após o pouso"
     },
@@ -346,7 +346,7 @@
     {
       "id": 50,
       "en": "I'm bringing one bottle of wine as a gift.",
-      "pt": "Estou trazendo uma garrafa de vinho de presente.",
+      "pt": "Estou trazendo uma garrafa de vinho como presente.",
       "category": "airport",
       "context": "Alfândega — declarando bebida"
     },
@@ -367,7 +367,7 @@
     {
       "id": 53,
       "en": "I'm not carrying more than ten thousand dollars.",
-      "pt": "Não estou com mais de dez mil dólares.",
+      "pt": "Não estou levando mais de dez mil dólares.",
       "category": "airport",
       "context": "Alfândega — confirmar limite legal"
     },
@@ -416,7 +416,7 @@
     {
       "id": 60,
       "en": "Where can I report a lost bag?",
-      "pt": "Onde eu posso reclamar de uma mala perdida?",
+      "pt": "Onde eu posso registrar uma mala extraviada?",
       "category": "airport",
       "context": "Procurando o balcão de bagagem extraviada"
     },
@@ -430,7 +430,7 @@
     {
       "id": 62,
       "en": "It's a black hard-shell suitcase.",
-      "pt": "É uma mala rígida preta.",
+      "pt": "É uma mala preta de casco rígido.",
       "category": "airport",
       "context": "Descrevendo a mala perdida"
     },
@@ -451,7 +451,7 @@
     {
       "id": 65,
       "en": "My bag is damaged.",
-      "pt": "Minha mala chegou danificada.",
+      "pt": "Minha mala está danificada.",
       "category": "airport",
       "context": "Reclamando de mala estragada"
     },
@@ -507,7 +507,7 @@
     {
       "id": 73,
       "en": "How do I get to terminal B?",
-      "pt": "Como eu chego no terminal B?",
+      "pt": "Como eu chego ao terminal B?",
       "category": "airport",
       "context": "Mudança entre terminais"
     },
@@ -521,7 +521,7 @@
     {
       "id": 75,
       "en": "How long is the layover?",
-      "pt": "De quanto tempo é a conexão?",
+      "pt": "Quanto tempo é a conexão?",
       "category": "airport",
       "context": "Confirmando tempo de escala"
     },
@@ -542,7 +542,7 @@
     {
       "id": 78,
       "en": "My flight got canceled. What do I do?",
-      "pt": "Meu voo foi cancelado. O que eu faço?",
+      "pt": "Cancelaram meu voo. O que eu faço?",
       "category": "airport",
       "context": "Voo cancelado"
     },
@@ -556,14 +556,14 @@
     {
       "id": 80,
       "en": "Will the airline cover a hotel?",
-      "pt": "A companhia paga o hotel?",
+      "pt": "A companhia aérea cobre o hotel?",
       "category": "airport",
       "context": "Voo cancelado — direitos do passageiro"
     },
     {
       "id": 81,
       "en": "Do you have a meal voucher?",
-      "pt": "Vocês têm voucher de comida?",
+      "pt": "Vocês têm voucher de refeição?",
       "category": "airport",
       "context": "Atraso longo ou cancelamento"
     },
@@ -584,7 +584,7 @@
     {
       "id": 84,
       "en": "The flight is overbooked. Now what?",
-      "pt": "O voo está com overbooking. E agora?",
+      "pt": "O voo está com overbooking. E agora, o que eu faço?",
       "category": "airport",
       "context": "Quando vendem mais bilhetes que assentos"
     },
@@ -633,7 +633,7 @@
     {
       "id": 91,
       "en": "Where's the nearest ATM?",
-      "pt": "Onde tem um caixa eletrônico mais perto?",
+      "pt": "Onde tem um caixa eletrônico aqui perto?",
       "category": "airport",
       "context": "Sacando dinheiro"
     },
@@ -661,7 +661,7 @@
     {
       "id": 95,
       "en": "Where can I get a taxi or Uber?",
-      "pt": "Onde eu pego táxi ou Uber?",
+      "pt": "Onde eu consigo um táxi ou Uber?",
       "category": "airport",
       "context": "Transporte saindo do aeroporto"
     },
@@ -675,7 +675,7 @@
     {
       "id": 97,
       "en": "My passport is expired. What can I do?",
-      "pt": "Meu passaporte está vencido. O que eu posso fazer?",
+      "pt": "Meu passaporte está vencido. O que eu faço?",
       "category": "airport",
       "context": "Problema sério na imigração"
     },
@@ -748,19 +748,19 @@
     {
       "id": 108,
       "en": "Is it a smoking or non-smoking room?",
-      "pt": "É um quarto para fumantes ou não fumantes?",
+      "pt": "É um quarto de fumante ou não-fumante?",
       "category": "hotel"
     },
     {
       "id": 109,
       "en": "I'd prefer a non-smoking room, please.",
-      "pt": "Prefiro um quarto para não fumantes, por favor.",
+      "pt": "Prefiro um quarto de não fumantes, por favor.",
       "category": "hotel"
     },
     {
       "id": 110,
       "en": "Could I get a room on a higher floor?",
-      "pt": "Posso ficar num quarto em um andar mais alto?",
+      "pt": "Posso ficar num quarto em andar mais alto?",
       "category": "hotel"
     },
     {
@@ -779,7 +779,7 @@
     {
       "id": 113,
       "en": "It's just me, traveling alone.",
-      "pt": "Só eu, viajando sozinho(a).",
+      "pt": "Sou só eu, viajando sozinho(a).",
       "category": "hotel"
     },
     {
@@ -797,7 +797,7 @@
     {
       "id": 116,
       "en": "Could you add a crib to the room?",
-      "pt": "Poderia colocar um berço no quarto?",
+      "pt": "Vocês poderiam colocar um berço no quarto?",
       "category": "hotel"
     },
     {
@@ -834,7 +834,7 @@
     {
       "id": 122,
       "en": "Could I see your ID, please?",
-      "pt": "Posso ver seu documento, por favor?",
+      "pt": "Posso ver um documento, por favor?",
       "category": "hotel",
       "context": "Pergunta padrão da recepção"
     },
@@ -848,7 +848,7 @@
     {
       "id": 124,
       "en": "How much is the deposit?",
-      "pt": "Quanto é o depósito?",
+      "pt": "Quanto é a caução?",
       "category": "hotel"
     },
     {
@@ -878,7 +878,7 @@
     {
       "id": 129,
       "en": "My room won't be ready until 3 PM, right?",
-      "pt": "Meu quarto só fica pronto às 15h, certo?",
+      "pt": "Meu quarto só fica pronto a partir das 15h, certo?",
       "category": "hotel"
     },
     {
@@ -897,13 +897,13 @@
     {
       "id": 132,
       "en": "Could I have a second key card, please?",
-      "pt": "Pode me dar um segundo cartão de acesso, por favor?",
+      "pt": "Pode me dar um segundo cartão, por favor?",
       "category": "hotel"
     },
     {
       "id": 133,
       "en": "How do I get to my room from here?",
-      "pt": "Como faço para chegar ao meu quarto daqui?",
+      "pt": "Como faço para chegar no meu quarto daqui?",
       "category": "hotel"
     },
     {
@@ -933,7 +933,7 @@
     {
       "id": 138,
       "en": "Could I get an extra pillow and blanket?",
-      "pt": "Pode me trazer um travesseiro e cobertor extras?",
+      "pt": "Pode me trazer um travesseiro e um cobertor extras?",
       "category": "hotel"
     },
     {
@@ -963,7 +963,7 @@
     {
       "id": 143,
       "en": "Do you have an adapter I could borrow?",
-      "pt": "Vocês têm um adaptador que eu possa pegar emprestado?",
+      "pt": "Vocês têm um adaptador para emprestar?",
       "category": "hotel"
     },
     {
@@ -975,7 +975,7 @@
     {
       "id": 145,
       "en": "The shower only has cold water.",
-      "pt": "O chuveiro só sai água fria.",
+      "pt": "Do chuveiro só sai água fria.",
       "category": "hotel"
     },
     {
@@ -999,7 +999,7 @@
     {
       "id": 149,
       "en": "The toilet is clogged.",
-      "pt": "A privada está entupida.",
+      "pt": "O vaso sanitário está entupido.",
       "category": "hotel"
     },
     {
@@ -1017,7 +1017,7 @@
     {
       "id": 152,
       "en": "I'm locked out of my room.",
-      "pt": "Fiquei trancado(a) do lado de fora do quarto.",
+      "pt": "Fiquei do lado de fora do quarto sem conseguir entrar.",
       "category": "hotel"
     },
     {
@@ -1029,7 +1029,7 @@
     {
       "id": 154,
       "en": "The room next door is really noisy.",
-      "pt": "O quarto ao lado está muito barulhento.",
+      "pt": "O quarto ao lado está fazendo muito barulho.",
       "category": "hotel"
     },
     {
@@ -1041,7 +1041,7 @@
     {
       "id": 156,
       "en": "Is it possible to move to a quieter room?",
-      "pt": "É possível mudar para um quarto mais silencioso?",
+      "pt": "É possível trocar para um quarto mais silencioso?",
       "category": "hotel"
     },
     {
@@ -1071,7 +1071,7 @@
     {
       "id": 161,
       "en": "What time does room service close?",
-      "pt": "A que horas o room service encerra?",
+      "pt": "A que horas o room service fecha?",
       "category": "hotel"
     },
     {
@@ -1107,13 +1107,13 @@
     {
       "id": 167,
       "en": "When will my laundry be ready?",
-      "pt": "Quando minha roupa fica pronta?",
+      "pt": "Quando minha roupa vai ficar pronta?",
       "category": "hotel"
     },
     {
       "id": 168,
       "en": "I need this shirt by tomorrow morning.",
-      "pt": "Preciso desta camisa até amanhã de manhã.",
+      "pt": "Preciso desta camisa amanhã de manhã.",
       "category": "hotel"
     },
     {
@@ -1131,13 +1131,13 @@
     {
       "id": 171,
       "en": "How long does it take to get to the airport?",
-      "pt": "Quanto tempo leva para chegar no aeroporto?",
+      "pt": "Quanto tempo leva para chegar ao aeroporto?",
       "category": "hotel"
     },
     {
       "id": 172,
       "en": "Do you have a shuttle to the airport?",
-      "pt": "Vocês têm transfer para o aeroporto?",
+      "pt": "Vocês têm shuttle/transfer para o aeroporto?",
       "category": "hotel"
     },
     {
@@ -1155,7 +1155,7 @@
     {
       "id": 175,
       "en": "Is it safe to walk around at night?",
-      "pt": "É seguro caminhar por aqui à noite?",
+      "pt": "É seguro andar por aqui à noite?",
       "category": "hotel"
     },
     {
@@ -1210,7 +1210,7 @@
     {
       "id": 184,
       "en": "Could you print this for me, please?",
-      "pt": "Pode imprimir isso para mim, por favor?",
+      "pt": "Pode imprimir isto para mim, por favor?",
       "category": "hotel"
     },
     {
@@ -1228,7 +1228,7 @@
     {
       "id": 187,
       "en": "Could I keep the room until 2 PM?",
-      "pt": "Posso ficar com o quarto até as 14h?",
+      "pt": "Posso ficar com o quarto até às 14h?",
       "category": "hotel"
     },
     {
@@ -1252,14 +1252,14 @@
     {
       "id": 191,
       "en": "What's this charge for?",
-      "pt": "Esta cobrança é referente a quê?",
+      "pt": "Essa cobrança é referente a quê?",
       "category": "hotel",
       "context": "Contestando item na conta"
     },
     {
       "id": 192,
       "en": "I think there's a mistake on my bill.",
-      "pt": "Acho que tem um erro na minha conta.",
+      "pt": "Acho que há um erro na minha conta.",
       "category": "hotel"
     },
     {
@@ -1271,7 +1271,7 @@
     {
       "id": 194,
       "en": "Could you take this charge off?",
-      "pt": "Pode tirar essa cobrança?",
+      "pt": "Pode retirar essa cobrança?",
       "category": "hotel"
     },
     {
@@ -1304,7 +1304,7 @@
     {
       "id": 199,
       "en": "Yes, it's under Silva, for 7 PM.",
-      "pt": "Sim, está no nome Silva, para 19h.",
+      "pt": "Sim, está no nome Silva, para as 19h.",
       "category": "restaurant",
       "context": "Confirmando reserva — 'under [name]' é padrão"
     },
@@ -1318,7 +1318,7 @@
     {
       "id": 201,
       "en": "It'll be about 20 minutes.",
-      "pt": "Vai ser uns 20 minutos.",
+      "pt": "Vai ser uns 20 minutos de espera.",
       "category": "restaurant",
       "context": "Resposta comum do host sobre espera"
     },
@@ -1332,7 +1332,7 @@
     {
       "id": 203,
       "en": "Indoor or outdoor seating?",
-      "pt": "Dentro ou área externa?",
+      "pt": "Mesa dentro ou na área externa?",
       "category": "restaurant",
       "context": "Escolha comum nos EUA — patio/sidewalk seating é popular"
     },
@@ -1346,7 +1346,7 @@
     {
       "id": 205,
       "en": "Could we get a booth instead of a table?",
-      "pt": "A gente poderia pegar uma mesa de canto em vez da normal?",
+      "pt": "A gente poderia ficar numa booth em vez de mesa comum?",
       "category": "restaurant",
       "context": "Booth = aquela mesa com bancos tipo sofá, típica de restaurante americano"
     },
@@ -1388,7 +1388,7 @@
     {
       "id": 211,
       "en": "What's the special today?",
-      "pt": "Qual é o prato do dia hoje?",
+      "pt": "Qual é o prato do dia?",
       "category": "restaurant",
       "context": "'Special' = prato do dia / promoção do dia"
     },
@@ -1416,28 +1416,28 @@
     {
       "id": 215,
       "en": "What comes with that?",
-      "pt": "O que vem acompanhando?",
+      "pt": "O que vem de acompanhamento?",
       "category": "restaurant",
       "context": "Perguntando os acompanhamentos do prato"
     },
     {
       "id": 216,
       "en": "Does this dish have nuts?",
-      "pt": "Esse prato tem amendoim/castanhas?",
+      "pt": "Esse prato tem castanhas?",
       "category": "restaurant",
       "context": "Perguntando sobre alergias — 'nuts' cobre castanhas em geral"
     },
     {
       "id": 217,
       "en": "I'm allergic to peanuts.",
-      "pt": "Sou alérgico a amendoim.",
+      "pt": "Sou alérgico(a) a amendoim.",
       "category": "restaurant",
       "context": "Avisando alergia — peanut é especificamente amendoim"
     },
     {
       "id": 218,
       "en": "I'm lactose intolerant. Is there dairy in this?",
-      "pt": "Sou intolerante a lactose. Tem laticínio nisso?",
+      "pt": "Sou intolerante à lactose. Tem laticínio nisso?",
       "category": "restaurant",
       "context": "Dairy = qualquer laticínio (leite, queijo, manteiga)"
     },
@@ -1451,7 +1451,7 @@
     {
       "id": 220,
       "en": "I'm vegetarian. What do you suggest?",
-      "pt": "Sou vegetariano. O que você sugere?",
+      "pt": "Sou vegetariano(a). O que você sugere?",
       "category": "restaurant",
       "context": "Pedindo sugestão vegetariana"
     },
@@ -1465,7 +1465,7 @@
     {
       "id": 222,
       "en": "I'd like the Caesar salad to start.",
-      "pt": "Gostaria da salada Caesar para começar.",
+      "pt": "Gostaria da salada Caesar de entrada.",
       "category": "restaurant",
       "context": "'I'd like' (= I would like) é educado"
     },
@@ -1479,7 +1479,7 @@
     {
       "id": 224,
       "en": "Can I get the dressing on the side?",
-      "pt": "Pode trazer o molho à parte?",
+      "pt": "Pode trazer o molho da salada à parte?",
       "category": "restaurant",
       "context": "'On the side' = à parte — muito comum nos EUA"
     },
@@ -1619,7 +1619,7 @@
     {
       "id": 244,
       "en": "Could we get some more bread, please?",
-      "pt": "Pode trazer mais pão, por favor?",
+      "pt": "Vocês podem trazer mais pão, por favor?",
       "category": "restaurant",
       "context": "Pão na mesa antes da refeição é comum"
     },
@@ -1633,7 +1633,7 @@
     {
       "id": 246,
       "en": "Excuse me, could I get some ketchup?",
-      "pt": "Com licença, pode trazer ketchup?",
+      "pt": "Com licença, pode trazer um ketchup?",
       "category": "restaurant",
       "context": "Chamando garçom educadamente"
     },
@@ -1647,7 +1647,7 @@
     {
       "id": 248,
       "en": "How's everything tasting?",
-      "pt": "Está tudo bom aí?",
+      "pt": "Está tudo bom com a comida?",
       "category": "restaurant",
       "context": "Garçom checa no meio da refeição — clássico nos EUA"
     },
@@ -1661,7 +1661,7 @@
     {
       "id": 250,
       "en": "Actually, this is cold. Could you heat it up?",
-      "pt": "Na verdade, isso está frio. Pode esquentar?",
+      "pt": "Olha, isso está frio. Pode esquentar?",
       "category": "restaurant",
       "context": "Reclamação educada sobre comida fria"
     },
@@ -1682,14 +1682,14 @@
     {
       "id": 253,
       "en": "Could you send this back? It's undercooked.",
-      "pt": "Pode devolver para a cozinha? Está mal cozido.",
+      "pt": "Pode mandar de volta? Está mal passado.",
       "category": "restaurant",
       "context": "Devolvendo prato — undercooked = pouco passado/cru"
     },
     {
       "id": 254,
       "en": "I asked for medium, but this is well-done.",
-      "pt": "Pedi ao ponto, mas está bem passado.",
+      "pt": "Pedi ao ponto, mas veio bem passado.",
       "category": "restaurant",
       "context": "Reclamação sobre ponto da carne errado"
     },
@@ -1703,7 +1703,7 @@
     {
       "id": 256,
       "en": "I'm so sorry about that. Let me get that fixed for you.",
-      "pt": "Desculpa por isso. Vou resolver pra você.",
+      "pt": "Sinto muito por isso. Já vou resolver pra você.",
       "category": "restaurant",
       "context": "Resposta típica do garçom"
     },
@@ -1822,7 +1822,7 @@
     {
       "id": 273,
       "en": "We had a great time. We'll be back.",
-      "pt": "Adoramos. Vamos voltar.",
+      "pt": "A gente curtiu muito. Vamos voltar.",
       "category": "restaurant",
       "context": "Despedida positiva"
     },
@@ -1850,7 +1850,7 @@
     {
       "id": 277,
       "en": "Can I upsize the fries?",
-      "pt": "Posso aumentar a batata?",
+      "pt": "Posso pedir a batata grande?",
       "category": "restaurant",
       "context": "Aumentando o tamanho do acompanhamento"
     },
@@ -1885,7 +1885,7 @@
     {
       "id": 282,
       "en": "Please pull up to the second window.",
-      "pt": "Por favor, avance até a segunda janela.",
+      "pt": "Por favor, avance até a segunda guichê.",
       "category": "restaurant",
       "context": "Drive-thru — 'pull up' = avançar com o carro"
     },
@@ -1899,7 +1899,7 @@
     {
       "id": 284,
       "en": "A grande iced coffee, please.",
-      "pt": "Um café gelado tamanho grande (médio), por favor.",
+      "pt": "Um café gelado grande, por favor.",
       "category": "restaurant",
       "context": "No Starbucks 'grande' é o tamanho médio (16oz); 'venti' é o grande"
     },
@@ -1927,7 +1927,7 @@
     {
       "id": 288,
       "en": "Can I get a name for the order?",
-      "pt": "Pode me dar um nome para o pedido?",
+      "pt": "Pode me passar um nome para o pedido?",
       "category": "restaurant",
       "context": "Padrão em cafés — eles chamam pelo nome"
     },
@@ -1941,7 +1941,7 @@
     {
       "id": 290,
       "en": "Could I see your ID?",
-      "pt": "Posso ver seu documento?",
+      "pt": "Posso ver um documento de identidade?",
       "category": "restaurant",
       "context": "Bar — pedem ID até pra quem aparenta 40+ nos EUA"
     },
@@ -1955,7 +1955,7 @@
     {
       "id": 292,
       "en": "Is happy hour still going?",
-      "pt": "O happy hour ainda está rolando?",
+      "pt": "O happy hour ainda tá rolando?",
       "category": "restaurant",
       "context": "Happy hour nos EUA tem horário fixo, geralmente 4-7 PM"
     },
@@ -2015,7 +2015,7 @@
     {
       "id": 301,
       "en": "Could you confirm the destination, please?",
-      "pt": "Você poderia confirmar o destino, por favor?",
+      "pt": "Pode confirmar o destino, por favor?",
       "category": "transport"
     },
     {
@@ -2033,13 +2033,13 @@
     {
       "id": 304,
       "en": "Could you turn the AC down a bit? I'm freezing.",
-      "pt": "Pode diminuir um pouco o ar? Estou congelando.",
+      "pt": "Pode abaixar um pouco o ar? Estou congelando.",
       "category": "transport"
     },
     {
       "id": 305,
       "en": "Could you go a bit faster? I'm running late.",
-      "pt": "Pode acelerar um pouco? Estou atrasado.",
+      "pt": "Pode ir um pouco mais rápido? Estou atrasado.",
       "category": "transport"
     },
     {
@@ -2069,7 +2069,7 @@
     {
       "id": 310,
       "en": "I think the driver is taking the long way.",
-      "pt": "Acho que o motorista está fazendo o caminho mais longo.",
+      "pt": "Acho que o motorista está dando uma volta maior.",
       "category": "transport"
     },
     {
@@ -2087,13 +2087,13 @@
     {
       "id": 313,
       "en": "How much would it be to Brooklyn?",
-      "pt": "Quanto custaria até o Brooklyn?",
+      "pt": "Quanto custaria até Brooklyn?",
       "category": "transport"
     },
     {
       "id": 314,
       "en": "Could you use the meter, please?",
-      "pt": "Pode usar o taxímetrô, por favor?",
+      "pt": "Pode usar o taxímetro, por favor?",
       "category": "transport"
     },
     {
@@ -2130,7 +2130,7 @@
     {
       "id": 320,
       "en": "Where do I transfer to the blue line?",
-      "pt": "Onde eu faço a baldeação para a linha azul?",
+      "pt": "Onde eu faço baldeação para a linha azul?",
       "category": "transport"
     },
     {
@@ -2142,7 +2142,7 @@
     {
       "id": 322,
       "en": "Is this train express or local?",
-      "pt": "Esse trem é expresso ou local?",
+      "pt": "Esse trem é expresso ou parador?",
       "category": "transport",
       "context": "Diferença importante no metrô de NYC"
     },
@@ -2161,7 +2161,7 @@
     {
       "id": 325,
       "en": "The turnstile won't let me through.",
-      "pt": "A catraca não está me deixando passar.",
+      "pt": "A catraca não está liberando.",
       "category": "transport"
     },
     {
@@ -2185,7 +2185,7 @@
     {
       "id": 329,
       "en": "Could you let me know when we get to my stop?",
-      "pt": "Você poderia me avisar quando chegarmos na minha parada?",
+      "pt": "Pode me avisar quando chegarmos na minha parada?",
       "category": "transport"
     },
     {
@@ -2197,7 +2197,7 @@
     {
       "id": 331,
       "en": "Do I pay the driver or use a card?",
-      "pt": "Pago para o motorista ou uso cartão?",
+      "pt": "Pago ao motorista ou uso cartão?",
       "category": "transport"
     },
     {
@@ -2270,7 +2270,7 @@
     {
       "id": 343,
       "en": "Is the fuel policy full-to-full?",
-      "pt": "A política de combustível é devolver com o tanque cheio?",
+      "pt": "A política do combustível é cheio-cheio?",
       "category": "transport",
       "context": "Locadora — full-to-full significa pegar com tanque cheio e devolver cheio"
     },
@@ -2295,7 +2295,7 @@
     {
       "id": 347,
       "en": "Can I add a second driver?",
-      "pt": "Posso adicionar um segundo motorista?",
+      "pt": "Posso incluir um segundo motorista?",
       "category": "transport"
     },
     {
@@ -2337,13 +2337,13 @@
     {
       "id": 354,
       "en": "I want to make sure this damage is already on the report.",
-      "pt": "Quero ter certeza que esse dano já está no relatório.",
+      "pt": "Quero ter certeza de que esse dano já está no laudo.",
       "category": "transport"
     },
     {
       "id": 355,
       "en": "The car won't start.",
-      "pt": "O carro não está pegando.",
+      "pt": "O carro não pega.",
       "category": "transport"
     },
     {
@@ -2355,13 +2355,13 @@
     {
       "id": 357,
       "en": "How do I get to the highway from here?",
-      "pt": "Como eu chego na rodovia daqui?",
+      "pt": "Como eu chego à rodovia daqui?",
       "category": "transport"
     },
     {
       "id": 358,
       "en": "Can I make a U-turn here?",
-      "pt": "Posso fazer um retorno aqui?",
+      "pt": "Posso fazer o retorno aqui?",
       "category": "transport"
     },
     {
@@ -2379,7 +2379,7 @@
     {
       "id": 361,
       "en": "How many miles is it to Boston?",
-      "pt": "Quantas milhas tem até Boston?",
+      "pt": "Quantas milhas faltam até Boston?",
       "category": "transport"
     },
     {
@@ -2409,7 +2409,7 @@
     {
       "id": 366,
       "en": "I'll take regular, please.",
-      "pt": "Vou querer gasolina comum, por favor.",
+      "pt": "Vou de comum, por favor.",
       "category": "transport"
     },
     {
@@ -2458,7 +2458,7 @@
     {
       "id": 374,
       "en": "I missed the stop sign.",
-      "pt": "Não vi a placa de pare.",
+      "pt": "Não vi a placa de PARE.",
       "category": "transport"
     },
     {
@@ -2470,20 +2470,20 @@
     {
       "id": 376,
       "en": "I think I just got pulled over.",
-      "pt": "Acho que acabei de ser parado pela polícia.",
+      "pt": "Acho que a polícia acabou de me parar.",
       "category": "transport",
       "context": "Comum em viagens de carro nos EUA"
     },
     {
       "id": 377,
       "en": "Good afternoon, officer. Is there a problem?",
-      "pt": "Boa tarde, oficial. Tem algum problema?",
+      "pt": "Boa tarde, senhor policial. Tem algum problema?",
       "category": "transport"
     },
     {
       "id": 378,
       "en": "Here's my license and the rental agreement.",
-      "pt": "Aqui está minha carteira e o contrato de locação.",
+      "pt": "Aqui está minha carteira de motorista e o contrato de locação.",
       "category": "transport"
     },
     {
@@ -2525,7 +2525,7 @@
     {
       "id": 385,
       "en": "How does the parking meter work?",
-      "pt": "Como funciona o parquímetrô?",
+      "pt": "Como funciona o parquímetro?",
       "category": "transport"
     },
     {
@@ -2574,7 +2574,7 @@
     {
       "id": 393,
       "en": "Could you wait a minute? I'll be right back.",
-      "pt": "Pode esperar um minuto? Já volto.",
+      "pt": "Pode esperar um minuto? Volto já.",
       "category": "transport"
     },
     {
@@ -2600,7 +2600,7 @@
     {
       "id": 397,
       "en": "What's the difference between the Pro and the Pro Max?",
-      "pt": "Qual a diferença entre o Pro e o Pro Max?",
+      "pt": "Qual é a diferença entre o Pro e o Pro Max?",
       "category": "shopping",
       "context": "Comparando modelos de iPhone"
     },
@@ -2649,14 +2649,14 @@
     {
       "id": 404,
       "en": "Wait, the US version is eSIM only? That's a problem for Brazil.",
-      "pt": "Peraí, a versão americana é só eSIM? Isso é um problema pro Brasil.",
+      "pt": "Peraí, a versão americana é só eSIM? Aí é problema pro Brasil.",
       "category": "shopping",
       "context": "Reagindo à informação do eSIM only"
     },
     {
       "id": 405,
       "en": "What's the price after tax?",
-      "pt": "Qual o preço com imposto incluído?",
+      "pt": "Qual é o preço com imposto?",
       "category": "shopping",
       "context": "ESSENCIAL: imposto americano não vem na etiqueta"
     },
@@ -2698,14 +2698,14 @@
     {
       "id": 411,
       "en": "Could I get a printed receipt for customs?",
-      "pt": "Posso pegar uma nota impressa pra alfândega?",
+      "pt": "Posso pegar um recibo impresso pra alfândega?",
       "category": "shopping",
       "context": "Importante pra declarar na volta ao Brasil"
     },
     {
       "id": 412,
       "en": "I'll need a detailed invoice with the product description.",
-      "pt": "Vou precisar de uma nota detalhada com a descrição do produto.",
+      "pt": "Vou precisar de uma nota fiscal detalhada com a descrição do produto.",
       "category": "shopping",
       "context": "Nota fiscal completa"
     },
@@ -2782,14 +2782,14 @@
     {
       "id": 423,
       "en": "How does the dollar to real exchange work today?",
-      "pt": "Como tá funcionando o câmbio do dólar pro real hoje?",
+      "pt": "Como está o câmbio do dólar pro real hoje?",
       "category": "shopping",
       "context": "Conversão de moeda"
     },
     {
       "id": 424,
       "en": "Would you mind if I check the price in reais real quick?",
-      "pt": "Se importa se eu conferir o preço em reais rapidinho?",
+      "pt": "Você se importa se eu conferir o preço em reais rapidinho?",
       "category": "shopping",
       "context": "Pedindo um momento pra calcular"
     },
@@ -2803,7 +2803,7 @@
     {
       "id": 426,
       "en": "Is there a foreign transaction fee on your end?",
-      "pt": "Tem alguma taxa pra transação internacional do lado de vocês?",
+      "pt": "Tem alguma taxa de transação internacional do lado de vocês?",
       "category": "shopping",
       "context": "Verificando taxas extras"
     },
@@ -2873,7 +2873,7 @@
     {
       "id": 436,
       "en": "What's a US medium in Brazilian sizing?",
-      "pt": "O médio americano equivale a qual tamanho brasileiro?",
+      "pt": "O 'medium' americano equivale a qual tamanho no Brasil?",
       "category": "shopping",
       "context": "Conversão de tamanhos US vs BR"
     },
@@ -2915,14 +2915,14 @@
     {
       "id": 442,
       "en": "How much off is this?",
-      "pt": "Quanto de desconto tá nisso?",
+      "pt": "Quanto de desconto tem nisso?",
       "category": "shopping",
       "context": "Perguntando o percentual de desconto"
     },
     {
       "id": 443,
       "en": "Is the discount already applied at the register?",
-      "pt": "O desconto já é aplicado no caixa?",
+      "pt": "O desconto já vem aplicado no caixa?",
       "category": "shopping",
       "context": "Confirmando se o preço com desconto é automático"
     },
@@ -2936,7 +2936,7 @@
     {
       "id": 445,
       "en": "What's the sales tax in this state?",
-      "pt": "Qual a alíquota de imposto sobre vendas nesse estado?",
+      "pt": "Qual é o imposto sobre vendas nesse estado?",
       "category": "shopping",
       "context": "Cada estado tem uma taxa diferente"
     },
@@ -3006,14 +3006,14 @@
     {
       "id": 455,
       "en": "Could I get half a pound of turkey, please?",
-      "pt": "Pode me dar meia libra de peru, por favor?",
+      "pt": "Pode me dar meia libra de peito de peru, por favor?",
       "category": "shopping",
       "context": "Pedindo no balcão da delicatessen"
     },
     {
       "id": 456,
       "en": "Sliced thin, please.",
-      "pt": "Fatiado fino, por favor.",
+      "pt": "Fatiado bem fino, por favor.",
       "category": "shopping",
       "context": "Especificando o corte do frio"
     },
@@ -3027,7 +3027,7 @@
     {
       "id": 458,
       "en": "Is this lane open?",
-      "pt": "Esse caixa tá aberto?",
+      "pt": "Esse caixa está aberto?",
       "category": "shopping",
       "context": "Confirmando se o caixa atende"
     },
@@ -3055,7 +3055,7 @@
     {
       "id": 462,
       "en": "Do you have change for a hundred?",
-      "pt": "Você tem troco pra cem?",
+      "pt": "Você tem troco pra uma nota de cem?",
       "category": "shopping",
       "context": "Pagando em dinheiro"
     },
@@ -3083,14 +3083,14 @@
     {
       "id": 466,
       "en": "Yes, I have the receipt right here.",
-      "pt": "Sim, tô com o recibo aqui mesmo.",
+      "pt": "Sim, estou com o recibo aqui mesmo.",
       "category": "shopping",
       "context": "Apresentando o comprovante"
     },
     {
       "id": 467,
       "en": "I bought this two days ago and never opened it.",
-      "pt": "Comprei isso há dois dias e nunca abri.",
+      "pt": "Comprei isso há dois dias e nem abri.",
       "category": "shopping",
       "context": "Justificando a devolução"
     },
@@ -3111,7 +3111,7 @@
     {
       "id": 470,
       "en": "Can I get a full refund or just store credit?",
-      "pt": "Consigo o reembolso total ou só crédito na loja?",
+      "pt": "Posso pegar o reembolso total ou só crédito na loja?",
       "category": "shopping",
       "context": "Diferença importante: crédito da loja não vira dinheiro"
     },
@@ -3132,7 +3132,7 @@
     {
       "id": 473,
       "en": "This product is defective. It stopped working after one day.",
-      "pt": "Esse produto tá com defeito. Parou de funcionar depois de um dia.",
+      "pt": "Esse produto está com defeito. Parou de funcionar depois de um dia.",
       "category": "shopping",
       "context": "Reclamando defeito"
     },
@@ -3202,7 +3202,7 @@
     {
       "id": 483,
       "en": "Is the doorbuster price still available?",
-      "pt": "O preço promocional de abertura ainda tá disponível?",
+      "pt": "O preço de oferta-relâmpago ainda está disponível?",
       "category": "shopping",
       "context": "Doorbusters são ofertas-relâmpago de Black Friday"
     },
@@ -3216,14 +3216,14 @@
     {
       "id": 485,
       "en": "Do you have a coupon book for the outlet?",
-      "pt": "Vocês têm uma cartela de cupons do outlet?",
+      "pt": "Vocês têm um livreto de cupons do outlet?",
       "category": "shopping",
       "context": "Outlets dão livreto de cupons pra turistas"
     },
     {
       "id": 486,
       "en": "Where can I pick up the tourist coupon book?",
-      "pt": "Onde posso pegar a cartela de cupons pra turista?",
+      "pt": "Onde posso pegar o livreto de cupons pra turista?",
       "category": "shopping",
       "context": "Geralmente no centro de informações do outlet"
     },
@@ -3272,7 +3272,7 @@
     {
       "id": 493,
       "en": "Thanks for all your help, I really appreciate it.",
-      "pt": "Valeu pela ajuda, agradeço de verdade.",
+      "pt": "Obrigado por toda a ajuda, agradeço de verdade.",
       "category": "shopping",
       "context": "Encerrando o atendimento educadamente"
     },
@@ -3286,14 +3286,14 @@
     {
       "id": 495,
       "en": "Hello, nice to meet you.",
-      "pt": "Olá, prazer em conhecê-lo.",
+      "pt": "Olá, prazer em conhecer você.",
       "category": "small_talk",
       "context": "Apresentação formal e educada"
     },
     {
       "id": 496,
       "en": "Hey there, how's it going?",
-      "pt": "Ei, como vão as coisas?",
+      "pt": "E aí, beleza?",
       "category": "small_talk",
       "context": "Cumprimento casual mas ainda apropriado para adultos"
     },
@@ -3342,28 +3342,28 @@
     {
       "id": 503,
       "en": "Pretty good, how about you?",
-      "pt": "Bem, e você?",
+      "pt": "Tudo bem, e você?",
       "category": "small_talk",
       "context": "Resposta casual e natural"
     },
     {
       "id": 504,
       "en": "Not too bad, thanks for asking.",
-      "pt": "Não muito mal, obrigado por perguntar.",
+      "pt": "Indo bem, obrigado por perguntar.",
       "category": "small_talk",
       "context": "Resposta neutra e educada"
     },
     {
       "id": 505,
       "en": "Pleased to meet you.",
-      "pt": "Prazer em conhecê-lo.",
+      "pt": "Muito prazer em conhecê-lo.",
       "category": "small_talk",
       "context": "Apresentação formal, mais polido que 'nice to meet you'"
     },
     {
       "id": 506,
       "en": "Nice to meet you too.",
-      "pt": "Prazer em conhecê-lo também.",
+      "pt": "Prazer em te conhecer também.",
       "category": "small_talk",
       "context": "Resposta padrão quando alguém se apresenta"
     },
@@ -3398,7 +3398,7 @@
     {
       "id": 511,
       "en": "This is my first time in the US.",
-      "pt": "Esta e a minha primeira vez nos EUA.",
+      "pt": "Esta é a minha primeira vez nos EUA.",
       "category": "small_talk",
       "context": "Otima frase para puxar conversa"
     },
@@ -3433,7 +3433,7 @@
     {
       "id": 516,
       "en": "Are you from around here?",
-      "pt": "Você e daqui?",
+      "pt": "Você é daqui?",
       "category": "small_talk",
       "context": "Pergunta natural para puxar conversa"
     },
@@ -3468,7 +3468,7 @@
     {
       "id": 521,
       "en": "Is it always this hot?",
-      "pt": "E sempre tao quente assim?",
+      "pt": "É sempre tão quente assim?",
       "category": "small_talk",
       "context": "Comentando o calor com um local"
     },
@@ -3496,7 +3496,7 @@
     {
       "id": 525,
       "en": "I love it here.",
-      "pt": "Eu estou amando isso aqui.",
+      "pt": "Estou adorando aqui.",
       "category": "small_talk",
       "context": "Comentario positivo sobre o lugar"
     },
@@ -3517,7 +3517,7 @@
     {
       "id": 528,
       "en": "What's a must-see around here?",
-      "pt": "O que e imperdivel aqui na regiao?",
+      "pt": "O que é imperdível aqui na região?",
       "category": "small_talk",
       "context": "Pedindo dica de turismo"
     },
@@ -3552,21 +3552,21 @@
     {
       "id": 533,
       "en": "Is this your first time to the US?",
-      "pt": "E sua primeira vez nos EUA?",
+      "pt": "É sua primeira vez nos EUA?",
       "category": "small_talk",
       "context": "Pergunta comum no avião"
     },
     {
       "id": 534,
       "en": "Where are you flying from?",
-      "pt": "De onde você esta voando?",
+      "pt": "De onde você está vindo?",
       "category": "small_talk",
       "context": "Conversa no avião"
     },
     {
       "id": 535,
       "en": "Would you mind switching seats with me?",
-      "pt": "Você se importaria de trocar de lugar comigo?",
+      "pt": "Você se importaria de trocar de assento comigo?",
       "category": "small_talk",
       "context": "Pedindo educadamente para trocar de assento"
     },
@@ -3615,7 +3615,7 @@
     {
       "id": 542,
       "en": "I didn't catch that.",
-      "pt": "Eu não entendi.",
+      "pt": "Não peguei o que você disse.",
       "category": "small_talk",
       "context": "Forma natural de dizer que não entendeu"
     },
@@ -3629,7 +3629,7 @@
     {
       "id": 544,
       "en": "I really appreciate it.",
-      "pt": "Eu agradeco muito.",
+      "pt": "Agradeço muito mesmo.",
       "category": "small_talk",
       "context": "Mostrando gratidao genuina"
     },
@@ -3650,7 +3650,7 @@
     {
       "id": 547,
       "en": "Excuse me.",
-      "pt": "Com licenca.",
+      "pt": "Com licença.",
       "category": "small_talk",
       "context": "Para chamar atencao ou passar"
     },
@@ -3706,42 +3706,42 @@
     {
       "id": 555,
       "en": "Did you watch the game last night?",
-      "pt": "Você assistiu o jogo ontem a noite?",
+      "pt": "Você viu o jogo ontem à noite?",
       "category": "small_talk",
       "context": "Quebra-gelo classico americano"
     },
     {
       "id": 556,
       "en": "Are you a football fan?",
-      "pt": "Você e fa de futebol americano?",
+      "pt": "Você é fã de futebol americano?",
       "category": "small_talk",
       "context": "Pergunta comum sobre esporte"
     },
     {
       "id": 557,
       "en": "Who's your team?",
-      "pt": "Para qual time você torce?",
+      "pt": "Qual é o seu time?",
       "category": "small_talk",
       "context": "Pergunta classica entre fas de esporte"
     },
     {
       "id": 558,
       "en": "I'm getting into football.",
-      "pt": "Estou comecando a gostar de futebol americano.",
+      "pt": "Estou começando a curtir futebol americano.",
       "category": "small_talk",
       "context": "Mostrando interesse cultural"
     },
     {
       "id": 559,
       "en": "Are you watching the Super Bowl?",
-      "pt": "Você vai assistir o Super Bowl?",
+      "pt": "Você vai assistir ao Super Bowl?",
       "category": "small_talk",
       "context": "Pergunta cultural muito americana"
     },
     {
       "id": 560,
       "en": "In Brazil, soccer is huge.",
-      "pt": "No Brasil, o futebol é uma paixão nacional.",
+      "pt": "No Brasil, o futebol é gigante.",
       "category": "small_talk",
       "context": "'huge' aqui significa popular/importante, não enorme literalmente"
     },
@@ -3755,7 +3755,7 @@
     {
       "id": 562,
       "en": "Have you ever traveled abroad?",
-      "pt": "Você já viajou para fora?",
+      "pt": "Você já viajou para o exterior?",
       "category": "small_talk",
       "context": "Pergunta para puxar conversa"
     },
@@ -3776,28 +3776,28 @@
     {
       "id": 565,
       "en": "This line is crazy.",
-      "pt": "Essa fila esta uma loucura.",
+      "pt": "Essa fila está uma loucura.",
       "category": "small_talk",
       "context": "Quebra-gelo em fila"
     },
     {
       "id": 566,
       "en": "Have you been waiting long?",
-      "pt": "Você esta esperando faz tempo?",
+      "pt": "Você está esperando faz muito tempo?",
       "category": "small_talk",
       "context": "Conversa em fila ou espera"
     },
     {
       "id": 567,
       "en": "Are you waiting for someone too?",
-      "pt": "Você também esta esperando alguem?",
+      "pt": "Você também está esperando alguém?",
       "category": "small_talk",
       "context": "Quebra-gelo natural"
     },
     {
       "id": 568,
       "en": "This place is packed tonight.",
-      "pt": "Esse lugar esta lotado hoje a noite.",
+      "pt": "Esse lugar está lotado hoje à noite.",
       "category": "small_talk",
       "context": "Comentario em bar ou restaurante"
     },
@@ -3811,7 +3811,7 @@
     {
       "id": 570,
       "en": "What are you drinking?",
-      "pt": "O que você esta bebendo?",
+      "pt": "O que você está bebendo?",
       "category": "small_talk",
       "context": "Conversa em bar"
     },
@@ -3825,7 +3825,7 @@
     {
       "id": 572,
       "en": "Do you come here often?",
-      "pt": "Você vem aqui com frequencia?",
+      "pt": "Você vem aqui com frequência?",
       "category": "small_talk",
       "context": "Pergunta classica para puxar conversa"
     },
@@ -3839,14 +3839,14 @@
     {
       "id": 574,
       "en": "Everything is so different here.",
-      "pt": "Tudo e tao diferente aqui.",
+      "pt": "Tudo é tão diferente aqui.",
       "category": "small_talk",
       "context": "Falando sobre choque cultural"
     },
     {
       "id": 575,
       "en": "I'm having a wonderful time.",
-      "pt": "Estou me divertindo muito.",
+      "pt": "Estou me divertindo demais.",
       "category": "small_talk",
       "context": "Comentario positivo sobre a experiencia"
     },
@@ -3860,14 +3860,14 @@
     {
       "id": 577,
       "en": "Your accent is really cool.",
-      "pt": "Seu sotaque e muito legal.",
+      "pt": "Seu sotaque é super legal.",
       "category": "small_talk",
       "context": "Elogio descontraido"
     },
     {
       "id": 578,
       "en": "Sorry to bother you, but could I ask a quick question?",
-      "pt": "Desculpe incomodar, mas posso fazer uma pergunta rapida?",
+      "pt": "Desculpe incomodar, mas posso fazer uma pergunta rápida?",
       "category": "small_talk",
       "context": "Forma educada de abordar um estranho"
     },
@@ -3902,7 +3902,7 @@
     {
       "id": 583,
       "en": "Could you tell me how to get to Times Square?",
-      "pt": "Você poderia me dizer como chegar à Times Square?",
+      "pt": "Você poderia me dizer como chegar na Times Square?",
       "category": "directions",
       "context": "'How to get to' é a forma padrão de perguntar como chegar"
     },
@@ -3972,7 +3972,7 @@
     {
       "id": 593,
       "en": "Could you tell me how to get to the Brazilian embassy?",
-      "pt": "Você poderia me dizer como chegar à embaixada brasileira?",
+      "pt": "Você poderia me dizer como chegar na embaixada brasileira?",
       "category": "directions",
       "context": "Útil em caso de problemas com documentos"
     },
@@ -3993,7 +3993,7 @@
     {
       "id": 596,
       "en": "How do I get to Central Park from here?",
-      "pt": "Como eu chego ao Central Park daqui?",
+      "pt": "Como eu chego no Central Park daqui?",
       "category": "directions",
       "context": "Adicione 'from here' para precisar a origem"
     },
@@ -4056,7 +4056,7 @@
     {
       "id": 605,
       "en": "How do I get to this address?",
-      "pt": "Como eu chego a este endereço?",
+      "pt": "Como eu chego nesse endereço?",
       "category": "directions",
       "context": "Mostre o endereço escrito junto"
     },
@@ -4105,7 +4105,7 @@
     {
       "id": 612,
       "en": "Do you have an audio guide in Portuguese?",
-      "pt": "Vocês têm áudio guia em português?",
+      "pt": "Vocês têm audioguia em português?",
       "category": "directions",
       "context": "Muitos museus oferecem em vários idiomas"
     },
@@ -4126,7 +4126,7 @@
     {
       "id": 615,
       "en": "Excuse me, could you help me for a second?",
-      "pt": "Com licença, você poderia me ajudar um segundo?",
+      "pt": "Com licença, você poderia me ajudar rapidinho?",
       "category": "directions",
       "context": "Forma educada e rápida de pedir ajuda"
     },
@@ -4154,7 +4154,7 @@
     {
       "id": 619,
       "en": "Is there an Uber pickup spot around here?",
-      "pt": "Tem um ponto de Uber por aqui?",
+      "pt": "Tem um ponto de embarque do Uber por aqui?",
       "category": "directions",
       "context": "Útil em aeroportos e grandes pontos turísticos"
     },
@@ -4189,14 +4189,14 @@
     {
       "id": 624,
       "en": "I want to go to this place. How do I get there?",
-      "pt": "Eu quero ir a este lugar. Como eu chego lá?",
+      "pt": "Eu quero ir a esse lugar. Como eu chego lá?",
       "category": "directions",
       "context": "Mostre o endereço escrito ou no celular"
     },
     {
       "id": 625,
       "en": "Go straight ahead, right?",
-      "pt": "É reto, certo?",
+      "pt": "Sigo em frente, certo?",
       "category": "directions",
       "context": "Confirmando direções recebidas"
     },
@@ -4210,7 +4210,7 @@
     {
       "id": 627,
       "en": "Two blocks down and then turn right?",
-      "pt": "Duas quadras adiante e depois vira à direita?",
+      "pt": "Duas quadras adiante e depois viro à direita?",
       "category": "directions",
       "context": "'Block' = quadra, unidade comum nos EUA"
     },
@@ -4315,21 +4315,21 @@
     {
       "id": 642,
       "en": "What's the best route to avoid traffic?",
-      "pt": "Qual é o melhor caminho para evitar trânsito?",
+      "pt": "Qual é o melhor caminho para evitar o trânsito?",
       "category": "directions",
       "context": "Útil em cidades como Los Angeles"
     },
     {
       "id": 643,
       "en": "Do I need to pay for the bus in cash?",
-      "pt": "Eu preciso pagar o ônibus em dinheiro?",
+      "pt": "Eu preciso pagar a passagem em dinheiro?",
       "category": "directions",
       "context": "Algumas cidades só aceitam dinheiro contado"
     },
     {
       "id": 644,
       "en": "How much is a single ride?",
-      "pt": "Quanto custa uma passagem?",
+      "pt": "Quanto custa uma passagem unitária?",
       "category": "directions",
       "context": "'Single ride' = passagem única"
     },
@@ -4343,7 +4343,7 @@
     {
       "id": 646,
       "en": "Could you tell me when to get off?",
-      "pt": "Você poderia me avisar quando descer?",
+      "pt": "Você poderia me avisar a hora de descer?",
       "category": "directions",
       "context": "Pedido para outro passageiro ou motorista"
     },
@@ -4483,7 +4483,7 @@
     {
       "id": 666,
       "en": "I was robbed.",
-      "pt": "Eu fui roubado.",
+      "pt": "Eu fui assaltado.",
       "category": "emergency",
       "context": "Roubo com confronto/violência"
     },
@@ -4567,7 +4567,7 @@
     {
       "id": 678,
       "en": "I need a translator.",
-      "pt": "Preciso de um tradutor.",
+      "pt": "Preciso de um intérprete.",
       "category": "emergency",
       "context": "Tem direito a intérprete em ocorrências"
     },
@@ -4616,7 +4616,7 @@
     {
       "id": 685,
       "en": "I think I have food poisoning.",
-      "pt": "Acho que estou com intoxicação alimentar.",
+      "pt": "Acho que comi alguma coisa estragada.",
       "category": "emergency",
       "context": "Descreva o sintoma para o médico — 'comi algo estragado' é vago demais"
     },
@@ -4707,7 +4707,7 @@
     {
       "id": 698,
       "en": "I can't breathe properly.",
-      "pt": "Não estou conseguindo respirar direito.",
+      "pt": "Estou com falta de ar.",
       "category": "emergency",
       "context": "Sintoma respiratório urgente"
     },
@@ -4770,7 +4770,7 @@
     {
       "id": 707,
       "en": "I burned my hand.",
-      "pt": "Eu queimei a mão.",
+      "pt": "Eu queimei a minha mão.",
       "category": "emergency",
       "context": "Para queimaduras"
     },
@@ -4819,7 +4819,7 @@
     {
       "id": 714,
       "en": "Do you have band-aids?",
-      "pt": "Você tem curativos?",
+      "pt": "Você tem band-aid?",
       "category": "emergency",
       "context": "Band-Aid é marca, mas virou nome genérico"
     },
@@ -4833,14 +4833,14 @@
     {
       "id": 716,
       "en": "Do you have anything for an upset stomach?",
-      "pt": "Você tem alguma coisa para mal-estar no estômago?",
+      "pt": "Você tem alguma coisa para dor de estômago?",
       "category": "emergency",
       "context": "Pepto-Bismol, Tums são populares"
     },
     {
       "id": 717,
       "en": "How often should I take this?",
-      "pt": "Com que frequência devo tomar isso?",
+      "pt": "De quanto em quanto tempo eu tomo?",
       "category": "emergency",
       "context": "Sempre confirme dosagem"
     },
@@ -4882,7 +4882,7 @@
     {
       "id": 723,
       "en": "My phone died.",
-      "pt": "Meu celular descarregou.",
+      "pt": "Meu celular morreu.",
       "category": "emergency",
       "context": "Bateria acabou"
     },
@@ -4910,7 +4910,7 @@
     {
       "id": 727,
       "en": "Do you have a phone charger?",
-      "pt": "Você tem um carregador de celular?",
+      "pt": "Você tem um carregador?",
       "category": "emergency",
       "context": "Útil em hotéis, lojas, aeroportos"
     },
@@ -4945,7 +4945,7 @@
     {
       "id": 732,
       "en": "Please get away from me.",
-      "pt": "Por favor, se afaste de mim.",
+      "pt": "Por favor, afaste-se de mim.",
       "category": "emergency",
       "context": "Mais formal que 'leave me alone'"
     },
@@ -4973,7 +4973,7 @@
     {
       "id": 736,
       "en": "The room next door is too loud.",
-      "pt": "O quarto ao lado está muito barulhento.",
+      "pt": "O quarto ao lado está barulhento demais.",
       "category": "emergency",
       "context": "Ligue para a recepção"
     },
@@ -5008,14 +5008,14 @@
     {
       "id": 741,
       "en": "I need to speak to someone in charge.",
-      "pt": "Preciso falar com alguém responsável.",
+      "pt": "Preciso falar com o responsável.",
       "category": "emergency",
       "context": "Para escalar uma situação"
     },
     {
       "id": 742,
       "en": "Please write that down for me.",
-      "pt": "Por favor, anota isso pra mim.",
+      "pt": "Por favor, anote isso pra mim.",
       "category": "emergency",
       "context": "Quando não entender informações importantes — anote para conferir depois"
     },
@@ -5099,7 +5099,7 @@
     {
       "id": 754,
       "en": "Do you have a charger I can borrow?",
-      "pt": "Você tem um carregador que eu possa usar emprestado?",
+      "pt": "Você tem um carregador que eu possa pegar emprestado?",
       "category": "daily",
       "context": "Pra emergências de bateria"
     },
@@ -5113,7 +5113,7 @@
     {
       "id": 756,
       "en": "My phone is about to die.",
-      "pt": "Meu celular está quase morrendo.",
+      "pt": "Meu celular está quase acabando.",
       "category": "daily",
       "context": "Forma natural de dizer que a bateria está acabando"
     },
@@ -5197,7 +5197,7 @@
     {
       "id": 768,
       "en": "Could you take one more, please?",
-      "pt": "Pode tirar mais uma, por favor?",
+      "pt": "Pode tirar mais uma foto, por favor?",
       "category": "daily",
       "context": "Quando a primeira foto não ficou boa"
     },
@@ -5211,7 +5211,7 @@
     {
       "id": 770,
       "en": "Could you take it vertical, please?",
-      "pt": "Pode tirar na vertical, por favor?",
+      "pt": "Pode tirar a foto em pé, por favor?",
       "category": "daily",
       "context": "Pra quem ainda tira foto deitada"
     },
@@ -5246,7 +5246,7 @@
     {
       "id": 775,
       "en": "How long is the wait for a cab?",
-      "pt": "Quanto tempo de espera pro táxi?",
+      "pt": "Quanto tempo de espera para um táxi?",
       "category": "daily",
       "context": "'cab' é como se fala táxi de rua"
     },
@@ -5288,7 +5288,7 @@
     {
       "id": 781,
       "en": "Could you write it down?",
-      "pt": "Pode escrever pra mim?",
+      "pt": "Pode anotar pra mim?",
       "category": "daily",
       "context": "Útil pra endereços e nomes complicados"
     },
@@ -5407,7 +5407,7 @@
     {
       "id": 798,
       "en": "Could I have a glass of water?",
-      "pt": "Pode me dar um copo d'água?",
+      "pt": "Pode me trazer um copo d'água?",
       "category": "daily",
       "context": "Em restaurantes a água da torneira costuma ser grátis"
     },
@@ -5421,7 +5421,7 @@
     {
       "id": 800,
       "en": "How does the washing machine work?",
-      "pt": "Como funciona a máquina de lavar?",
+      "pt": "Como uso a máquina de lavar?",
       "category": "daily",
       "context": "Cada lavanderia tem um sistema diferente"
     },
@@ -5435,7 +5435,7 @@
     {
       "id": 802,
       "en": "I need quarters.",
-      "pt": "Preciso de moedas de 25 centavos.",
+      "pt": "Preciso de quarters (moedas de 25 centavos).",
       "category": "daily",
       "context": "'quarters' = moedas de 25¢, usadas em lavanderia e parquímetrô"
     },
@@ -5456,7 +5456,7 @@
     {
       "id": 805,
       "en": "How much per load?",
-      "pt": "Quanto custa por máquina?",
+      "pt": "Quanto custa cada lavagem?",
       "category": "daily",
       "context": "'load' = uma carga de roupa na máquina"
     },
@@ -5470,14 +5470,14 @@
     {
       "id": 807,
       "en": "Could you call my room?",
-      "pt": "Pode ligar pro meu quarto?",
+      "pt": "Pode ligar para o meu quarto?",
       "category": "daily",
       "context": "Pedindo na recepção do hotel"
     },
     {
       "id": 808,
       "en": "Could I borrow a pen?",
-      "pt": "Pode me emprestar uma caneta?",
+      "pt": "Você pode me emprestar uma caneta?",
       "category": "daily",
       "context": "Útil pra preencher formulários"
     },
@@ -5519,7 +5519,7 @@
     {
       "id": 814,
       "en": "How far is it from here?",
-      "pt": "É longe daqui?",
+      "pt": "Fica longe daqui?",
       "category": "daily",
       "context": "'Quão longe' soa traduzido — brasileiro fala 'é longe?' naturalmente"
     },
@@ -5554,7 +5554,7 @@
     {
       "id": 819,
       "en": "Is the entrance free?",
-      "pt": "A entrada é gratuita?",
+      "pt": "A entrada é de graça?",
       "category": "attractions",
       "context": "Verificando se é grátis"
     },
@@ -5624,7 +5624,7 @@
     {
       "id": 829,
       "en": "Is there a fast pass option?",
-      "pt": "Tem opção de passe rápido?",
+      "pt": "Tem opção de fast pass?",
       "category": "attractions",
       "context": "Furar fila legalmente"
     },
@@ -5645,7 +5645,7 @@
     {
       "id": 832,
       "en": "Could we skip the line somehow?",
-      "pt": "Tem como pular a fila de algum jeito?",
+      "pt": "Tem como furar a fila de algum jeito?",
       "category": "attractions",
       "context": "Procurando atalho na fila"
     },
@@ -5736,7 +5736,7 @@
     {
       "id": 845,
       "en": "Is there a coat check?",
-      "pt": "Tem guarda-volumes?",
+      "pt": "Tem chapelaria?",
       "category": "attractions",
       "context": "Chapelaria"
     },
@@ -5771,7 +5771,7 @@
     {
       "id": 850,
       "en": "Could I get a player's card, please?",
-      "pt": "Pode fazer um cartão de jogador para mim, por favor?",
+      "pt": "Pode emitir um cartão de jogador para mim, por favor?",
       "category": "attractions",
       "context": "Cassino - cartão de fidelidade"
     },
@@ -5806,7 +5806,7 @@
     {
       "id": 855,
       "en": "How long is the show?",
-      "pt": "Quanto tempo dura o show?",
+      "pt": "Quanto tempo dura o espetáculo?",
       "category": "attractions",
       "context": "Duração do espetáculo"
     },
@@ -5834,7 +5834,7 @@
     {
       "id": 859,
       "en": "Are these seats good for the view?",
-      "pt": "Esses lugares têm boa visão?",
+      "pt": "Esses lugares têm boa visibilidade?",
       "category": "attractions",
       "context": "Visibilidade do assento"
     },
@@ -5855,7 +5855,7 @@
     {
       "id": 862,
       "en": "We're on the guest list under Silva.",
-      "pt": "A gente está na lista de convidados no nome Silva.",
+      "pt": "A gente está na lista de convidados no nome de Silva.",
       "category": "attractions",
       "context": "Lista VIP"
     },
@@ -5883,7 +5883,7 @@
     {
       "id": 866,
       "en": "Is the beach free to use?",
-      "pt": "A praia é de uso gratuito?",
+      "pt": "A praia é de uso público?",
       "category": "attractions",
       "context": "Praia em Miami"
     },
@@ -5904,7 +5904,7 @@
     {
       "id": 869,
       "en": "Are there sharks in this area?",
-      "pt": "Tem tubarão nessa área?",
+      "pt": "Tem tubarão por aqui?",
       "category": "attractions",
       "context": "Segurança no mar"
     },
@@ -5918,7 +5918,7 @@
     {
       "id": 871,
       "en": "How much for an umbrella for the day?",
-      "pt": "Quanto custa um guarda-sol pelo dia todo?",
+      "pt": "Quanto custa um guarda-sol pelo dia?",
       "category": "attractions",
       "context": "Aluguel de guarda-sol"
     },
@@ -5939,7 +5939,7 @@
     {
       "id": 874,
       "en": "Where's our seat for the game?",
-      "pt": "Onde fica nosso lugar para o jogo?",
+      "pt": "Onde fica nosso assento no jogo?",
       "category": "attractions",
       "context": "Estádio - assento"
     },
@@ -5960,21 +5960,21 @@
     {
       "id": 877,
       "en": "Do they sell beer here?",
-      "pt": "Vendem cerveja aqui dentro?",
+      "pt": "Eles vendem cerveja aqui?",
       "category": "attractions",
       "context": "Bebida no estádio"
     },
     {
       "id": 878,
       "en": "Until what inning do they sell alcohol?",
-      "pt": "Até que entrada vendem bebida alcoólica?",
+      "pt": "Até que inning eles vendem bebida alcoólica?",
       "category": "attractions",
       "context": "MLB - regra do álcool"
     },
     {
       "id": 879,
       "en": "Where are the team store and the merch?",
-      "pt": "Onde fica a loja do time e os produtos oficiais?",
+      "pt": "Onde ficam a loja do time e os produtos oficiais?",
       "category": "attractions",
       "context": "Estádio - loja"
     },
@@ -6009,21 +6009,21 @@
     {
       "id": 884,
       "en": "Will we get seasick on this boat?",
-      "pt": "A gente vai enjoar nesse barco?",
+      "pt": "A gente vai enjoar nesse passeio de barco?",
       "category": "attractions",
       "context": "Preocupação com mar"
     },
     {
       "id": 885,
       "en": "Could you get the building in the shot?",
-      "pt": "Pode pegar o prédio na foto?",
+      "pt": "Pode incluir o prédio na foto?",
       "category": "attractions",
       "context": "Enquadramento - landmark"
     },
     {
       "id": 886,
       "en": "Do you sell souvenirs here?",
-      "pt": "Vocês vendem lembrancinhas aqui?",
+      "pt": "Vocês vendem souvenirs aqui?",
       "category": "attractions",
       "context": "Lojinha"
     },
@@ -6065,7 +6065,7 @@
     {
       "id": 892,
       "en": "What's the most popular thing to do here?",
-      "pt": "Qual a coisa mais popular para fazer aqui?",
+      "pt": "Qual é o programa mais popular por aqui?",
       "category": "attractions",
       "context": "Pedindo dica"
     },
@@ -6086,7 +6086,7 @@
     {
       "id": 895,
       "en": "We're running late. Could we still get in?",
-      "pt": "A gente está atrasado. Ainda dá para entrar?",
+      "pt": "A gente está atrasado. Ainda dá pra entrar?",
       "category": "attractions",
       "context": "Chegando depois do horário"
     },
@@ -6121,7 +6121,7 @@
     {
       "id": 900,
       "en": "How often does the next bus come?",
-      "pt": "De quanto em quanto tempo passa o próximo ônibus?",
+      "pt": "De quanto em quanto tempo passa o ônibus?",
       "category": "attractions",
       "context": "Frequência do tour"
     },
@@ -6135,7 +6135,7 @@
     {
       "id": 902,
       "en": "Could I borrow a pen for a second?",
-      "pt": "Você poderia me emprestar uma caneta um instante?",
+      "pt": "Você poderia me emprestar uma caneta por um instante?",
       "category": "daily",
       "context": "Útil em recepções, formulários de imigração, bancos"
     },
@@ -6156,7 +6156,7 @@
     {
       "id": 905,
       "en": "Is there a place to fill up my water bottle?",
-      "pt": "Tem algum lugar para encher minha garrafa de água?",
+      "pt": "Tem algum lugar para encher minha garrafa?",
       "category": "daily",
       "context": "Bebedouros públicos são comuns em parques e museus"
     },
@@ -6198,7 +6198,7 @@
     {
       "id": 911,
       "en": "Is there a Bank of America nearby?",
-      "pt": "Tem um Bank of America por perto?",
+      "pt": "Tem uma agência do Bank of America por perto?",
       "category": "daily",
       "context": "Útil se seu banco tem parceria com algum americano"
     },
@@ -6212,7 +6212,7 @@
     {
       "id": 913,
       "en": "What's a fun area to grab dinner around here?",
-      "pt": "Qual é uma área legal para jantar por aqui?",
+      "pt": "Qual é uma região legal para jantar por aqui?",
       "category": "daily",
       "context": "Ask locals — eles sabem os melhores spots"
     },
@@ -6226,7 +6226,7 @@
     {
       "id": 915,
       "en": "Is the pharmacy open 24 hours?",
-      "pt": "A farmácia abre 24 horas?",
+      "pt": "A farmácia funciona 24 horas?",
       "category": "daily",
       "context": "Algumas filiais de CVS e Walgreens são 24h"
     },
@@ -6261,7 +6261,7 @@
     {
       "id": 920,
       "en": "Do you have change for the laundry machines?",
-      "pt": "Você tem troco para as máquinas de lavar?",
+      "pt": "Você tem troco em moedas para as máquinas?",
       "category": "daily",
       "context": "Quartérs (moedas de 25 centavos) são essenciais"
     },
@@ -6275,7 +6275,7 @@
     {
       "id": 922,
       "en": "Could you watch my bags for a minute?",
-      "pt": "Você poderia ficar de olho nas minhas malas um minuto?",
+      "pt": "Você poderia ficar de olho nas minhas malas por um minuto?",
       "category": "daily",
       "context": "Pergunte só para funcionários, nunca estranhos"
     },
@@ -6296,7 +6296,7 @@
     {
       "id": 925,
       "en": "Where can I buy a SIM card?",
-      "pt": "Onde posso comprar um chip de celular?",
+      "pt": "Onde posso comprar um chip?",
       "category": "daily",
       "context": "Lojas da T-Mobile, AT&T e Verizon vendem"
     },
@@ -6310,7 +6310,7 @@
     {
       "id": 927,
       "en": "Is there a grocery store within walking distance?",
-      "pt": "Tem um supermercado a pé daqui?",
+      "pt": "Tem um supermercado perto o suficiente para ir a pé?",
       "category": "daily",
       "context": "Trader Joe's e Whole Foods são populares"
     },
@@ -6331,7 +6331,7 @@
     {
       "id": 930,
       "en": "Excuse me, could you help me out for a second?",
-      "pt": "Com licença, você poderia me ajudar um instante?",
+      "pt": "Com licença, você poderia me ajudar por um instante?",
       "category": "directions",
       "context": "Forma educada de abordar um estranho"
     },
@@ -6394,7 +6394,7 @@
     {
       "id": 939,
       "en": "I think I'm completely lost.",
-      "pt": "Acho que estou completamente perdido.",
+      "pt": "Acho que estou totalmente perdido.",
       "category": "directions",
       "context": "Honest é melhor — as pessoas costumam ajudar"
     },
@@ -6429,14 +6429,14 @@
     {
       "id": 944,
       "en": "It's right across the street.",
-      "pt": "É bem do outro lado da rua.",
+      "pt": "Fica bem do outro lado da rua.",
       "category": "directions",
       "context": "Resposta comum quando você está perto"
     },
     {
       "id": 945,
       "en": "It's just around the corner.",
-      "pt": "É logo virando a esquina.",
+      "pt": "Fica logo virando a esquina.",
       "category": "directions",
       "context": "Você vai ouvir muito essa expressão"
     },
@@ -6492,7 +6492,7 @@
     {
       "id": 953,
       "en": "How long is the wait in line right now?",
-      "pt": "Quanto tempo está a fila agora?",
+      "pt": "Quanto tempo de fila está agora?",
       "category": "attractions",
       "context": "Importante na Disney e em atrações populares"
     },
@@ -6506,7 +6506,7 @@
     {
       "id": 955,
       "en": "Could you take one more, just in case?",
-      "pt": "Você poderia tirar mais uma, só por garantia?",
+      "pt": "Você poderia tirar mais uma foto, só por garantia?",
       "category": "attractions",
       "context": "Pergunte com simpatia"
     },
@@ -6527,7 +6527,7 @@
     {
       "id": 958,
       "en": "Which ride should we go on first?",
-      "pt": "Em qual brinquedo a gente deve ir primeiro?",
+      "pt": "Para qual brinquedo a gente deve ir primeiro?",
       "category": "attractions",
       "context": "Pergunta clássica na Disney e Universal"
     },
@@ -6583,7 +6583,7 @@
     {
       "id": 966,
       "en": "I had my wallet stolen.",
-      "pt": "Tive minha carteira roubada.",
+      "pt": "Roubaram minha carteira.",
       "category": "emergency",
       "context": "Cancele os cartões antes de ir à polícia"
     },
@@ -6639,7 +6639,7 @@
     {
       "id": 974,
       "en": "I need to refill a prescription.",
-      "pt": "Preciso comprar um remédio que tomo regularmente.",
+      "pt": "Preciso comprar a continuação de um remédio receitado.",
       "category": "emergency",
       "context": "Leve a receita do médico brasileiro"
     },
@@ -6660,14 +6660,14 @@
     {
       "id": 977,
       "en": "I'm visiting from Brazil — São Paulo.",
-      "pt": "Estou visitando o Brasil — de São Paulo.",
+      "pt": "Estou visitando, sou do Brasil — de São Paulo.",
       "category": "small_talk",
       "context": "Adapte para sua cidade"
     },
     {
       "id": 978,
       "en": "Sorry, my English is still a work in progress.",
-      "pt": "Desculpe, meu inglês ainda está em progresso.",
+      "pt": "Desculpe, meu inglês ainda está em desenvolvimento.",
       "category": "small_talk",
       "context": "Forma leve e simpática de avisar"
     },
@@ -6681,7 +6681,7 @@
     {
       "id": 980,
       "en": "What part of the country are you from?",
-      "pt": "De que parte do país você é?",
+      "pt": "De que parte do país você vem?",
       "category": "small_talk",
       "context": "Pergunta comum entre americanos"
     },
@@ -6695,7 +6695,7 @@
     {
       "id": 982,
       "en": "I love how friendly people are here.",
-      "pt": "Adoro como as pessoas são simpáticas aqui.",
+      "pt": "Adoro como as pessoas aqui são simpáticas.",
       "category": "small_talk",
       "context": "Comentário positivo sempre puxa conversa"
     },
@@ -6709,14 +6709,14 @@
     {
       "id": 984,
       "en": "The shower isn't draining properly.",
-      "pt": "O chuveiro não está escoando direito.",
+      "pt": "O ralo do chuveiro não está escoando direito.",
       "category": "hotel",
       "context": "Reclamação comum — peça manutenção"
     },
     {
       "id": 985,
       "en": "The AC is way too cold.",
-      "pt": "O ar-condicionado está frio demais.",
+      "pt": "O ar-condicionado está muito frio.",
       "category": "hotel",
       "context": "AC = ar-condicionado nos EUA"
     },
@@ -6730,14 +6730,14 @@
     {
       "id": 987,
       "en": "Could you charge my phone behind the desk?",
-      "pt": "Você poderia carregar meu celular atrás do balcão?",
+      "pt": "Você poderia carregar meu celular aí atrás do balcão?",
       "category": "hotel",
       "context": "Recepções costumam ajudar em emergência"
     },
     {
       "id": 988,
       "en": "I forgot to pack my charger — do you have a spare?",
-      "pt": "Esqueci de trazer meu carregador — vocês têm um sobrando?",
+      "pt": "Esqueci de trazer meu carregador — vocês têm algum sobrando?",
       "category": "hotel",
       "context": "Hotéis costumam ter carregadores esquecidos por hóspedes"
     },
@@ -6765,7 +6765,7 @@
     {
       "id": 992,
       "en": "Is breakfast included in the rate?",
-      "pt": "O café da manhã está incluído na diária?",
+      "pt": "O café da manhã está incluso na diária?",
       "category": "hotel",
       "context": "Cheque antes de pedir no restaurante"
     },
@@ -6786,7 +6786,7 @@
     {
       "id": 995,
       "en": "Could you remove the tax for an international visitor?",
-      "pt": "Você poderia tirar o imposto por eu ser turista internacional?",
+      "pt": "Você poderia retirar o imposto por eu ser turista internacional?",
       "category": "shopping",
       "context": "Em alguns estados, turistas têm tax refund"
     },
@@ -6814,14 +6814,14 @@
     {
       "id": 999,
       "en": "How do I add money to my MetroCard?",
-      "pt": "Como faço para colocar dinheiro no meu MetroCard?",
+      "pt": "Como faço para recarregar meu MetroCard?",
       "category": "transport",
       "context": "Em NYC — agora também aceita contactless"
     },
     {
       "id": 1000,
       "en": "Is the next stop the one I want?",
-      "pt": "A próxima parada é a que eu quero?",
+      "pt": "A próxima parada é a que eu preciso?",
       "category": "transport",
       "context": "Mostre o nome da estação para confirmar"
     },

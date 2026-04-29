@@ -1,0 +1,452 @@
+{
+  "fixes": [
+    {
+      "id": 754,
+      "current_en": "Do you have a charger I can borrow?",
+      "current_pt": "Você tem um carregador que eu possa usar emprestado?",
+      "suggested_pt": "Você tem um carregador que eu possa pegar emprestado?",
+      "reason": "'Usar emprestado' nao e natural em PT-BR. 'Pegar emprestado' e a forma idiomatica padrao."
+    },
+    {
+      "id": 756,
+      "current_en": "My phone is about to die.",
+      "current_pt": "Meu celular está quase morrendo.",
+      "suggested_pt": "Meu celular está quase acabando.",
+      "reason": "'Quase morrendo' soa estranho/literal. Em PT-BR para bateria diz-se 'acabando' ou 'no fim' / 'quase descarregando'."
+    },
+    {
+      "id": 768,
+      "current_en": "Could you take one more, please?",
+      "current_pt": "Pode tirar mais uma, por favor?",
+      "suggested_pt": "Pode tirar mais uma foto, por favor?",
+      "reason": "Sem o objeto 'foto', a frase em PT fica ambigua/incompleta. Em ingles 'one more' e claro pelo contexto, mas em PT precisa do substantivo."
+    },
+    {
+      "id": 770,
+      "current_en": "Could you take it vertical, please?",
+      "current_pt": "Pode tirar na vertical, por favor?",
+      "suggested_pt": "Pode tirar a foto em pé, por favor?",
+      "reason": "'Na vertical' e tecnico/frio. Brasileiro fala 'em pe' ou 'em modo retrato'. 'Tirar' tambem precisa do objeto."
+    },
+    {
+      "id": 775,
+      "current_en": "How long is the wait for a cab?",
+      "current_pt": "Quanto tempo de espera pro táxi?",
+      "suggested_pt": "Quanto tempo de espera para um táxi?",
+      "reason": "'Pro táxi' (definido) sugere um taxi especifico ja chamado. O original e generico ('a cab' = um taxi qualquer)."
+    },
+    {
+      "id": 781,
+      "current_en": "Could you write it down?",
+      "current_pt": "Pode escrever pra mim?",
+      "suggested_pt": "Pode anotar pra mim?",
+      "reason": "'Write it down' enfatiza o ato de anotar/registrar. 'Anotar' captura melhor o sentido em PT-BR."
+    },
+    {
+      "id": 798,
+      "current_en": "Could I have a glass of water?",
+      "current_pt": "Pode me dar um copo d'água?",
+      "suggested_pt": "Pode me trazer um copo d'água?",
+      "reason": "Em restaurante (contexto), 'trazer' e mais natural que 'dar'. 'Dar' soa estranho para garcom."
+    },
+    {
+      "id": 802,
+      "current_en": "I need quarters.",
+      "current_pt": "Preciso de moedas de 25 centavos.",
+      "suggested_pt": "Preciso de quarters (moedas de 25 centavos).",
+      "reason": "Em contexto de viagem aos EUA, 'quarters' e o termo usado e reconhecido. Mas se manter PT puro, ao menos remover erro do 'parquimetro' no contexto."
+    },
+    {
+      "id": 805,
+      "current_en": "How much per load?",
+      "current_pt": "Quanto custa por máquina?",
+      "suggested_pt": "Quanto custa cada lavagem?",
+      "reason": "'Por maquina' nao traduz bem 'per load' (que e por carga/lavagem). 'Cada lavagem' captura melhor o sentido."
+    },
+    {
+      "id": 807,
+      "current_en": "Could you call my room?",
+      "current_pt": "Pode ligar pro meu quarto?",
+      "suggested_pt": "Pode ligar para o meu quarto?",
+      "reason": "Em pedido educado em recepcao, 'pro' (contracao informal) destoa do registro. Manter 'para o' soa mais polido."
+    },
+    {
+      "id": 814,
+      "current_en": "How far is it from here?",
+      "current_pt": "É longe daqui?",
+      "suggested_pt": "Fica longe daqui?",
+      "reason": "'Fica longe' e mais idiomatico em PT-BR para perguntar sobre distancia de um lugar fisico. 'E longe' tambem funciona, mas 'fica' soa mais natural."
+    },
+    {
+      "id": 819,
+      "current_en": "Is the entrance free?",
+      "current_pt": "A entrada é gratuita?",
+      "suggested_pt": "A entrada é de graça?",
+      "reason": "Em PT-BR coloquial/falado, 'de graca' e mais comum que 'gratuita' nesse contexto. Mantem o tom da frase em ingles."
+    },
+    {
+      "id": 829,
+      "current_en": "Is there a fast pass option?",
+      "current_pt": "Tem opção de passe rápido?",
+      "suggested_pt": "Tem opção de fast pass?",
+      "reason": "'Fast pass' e termo proprio amplamente usado em parques. 'Passe rapido' soa traduzido demais e o turista precisa reconhecer o termo no parque."
+    },
+    {
+      "id": 845,
+      "current_en": "Is there a coat check?",
+      "current_pt": "Tem guarda-volumes?",
+      "suggested_pt": "Tem chapelaria?",
+      "reason": "'Coat check' e especificamente onde se deixa casaco/jaqueta (chapelaria). 'Guarda-volumes' geralmente e para malas/objetos. O contexto da frase ja indica 'chapelaria'."
+    },
+    {
+      "id": 855,
+      "current_en": "How long is the show?",
+      "current_pt": "Quanto tempo dura o show?",
+      "suggested_pt": "Quanto tempo dura o espetáculo?",
+      "reason": "Em contexto de Broadway/teatro (categoria attractions, frase 854 menciona Broadway/teatro), 'espetaculo' soa mais apropriado que 'show'."
+    },
+    {
+      "id": 859,
+      "current_en": "Are these seats good for the view?",
+      "current_pt": "Esses lugares têm boa visão?",
+      "suggested_pt": "Esses lugares têm boa visibilidade?",
+      "reason": "'Visao' refere-se a sentido (capacidade de ver). Para localizacao em assento se diz 'visibilidade' ou 'tem boa vista'."
+    },
+    {
+      "id": 862,
+      "current_en": "We're on the guest list under Silva.",
+      "current_pt": "A gente está na lista de convidados no nome Silva.",
+      "suggested_pt": "A gente está na lista de convidados no nome de Silva.",
+      "reason": "Falta a preposicao 'de' antes do nome em PT-BR. 'No nome de [Fulano]' e a forma correta."
+    },
+    {
+      "id": 866,
+      "current_en": "Is the beach free to use?",
+      "current_pt": "A praia é de uso gratuito?",
+      "suggested_pt": "A praia é de uso público?",
+      "reason": "'De uso gratuito' e tradução literal e burocratica. Brasileiro fala 'a praia e publica?' ou 'pode usar de graça?'. 'Publico' captura melhor o sentido (sem cobrança/aberto a todos)."
+    },
+    {
+      "id": 869,
+      "current_en": "Are there sharks in this area?",
+      "current_pt": "Tem tubarão nessa área?",
+      "suggested_pt": "Tem tubarão por aqui?",
+      "reason": "'Nessa area' soa formal/tecnico. Em conversa casual na praia, 'por aqui' e mais natural."
+    },
+    {
+      "id": 871,
+      "current_en": "How much for an umbrella for the day?",
+      "current_pt": "Quanto custa um guarda-sol pelo dia todo?",
+      "suggested_pt": "Quanto custa um guarda-sol pelo dia?",
+      "reason": "'Pelo dia todo' adiciona enfase que nao existe no original. 'For the day' e simplesmente 'pelo dia' (uso diario)."
+    },
+    {
+      "id": 874,
+      "current_en": "Where's our seat for the game?",
+      "current_pt": "Onde fica nosso lugar para o jogo?",
+      "suggested_pt": "Onde fica nosso assento no jogo?",
+      "reason": "'Lugar para o jogo' soa estranho. Em estadio se diz 'assento' (mais especifico que 'lugar') e a preposicao natural e 'no jogo' (durante o jogo)."
+    },
+    {
+      "id": 878,
+      "current_en": "Until what inning do they sell alcohol?",
+      "current_pt": "Até que entrada vendem bebida alcoólica?",
+      "suggested_pt": "Até que inning eles vendem bebida alcoólica?",
+      "reason": "'Entrada' em PT-BR e ambiguo (pode ser entrada de comida, entrada de espetaculo, etc). No beisebol, 'inning' e o termo padrao em PT esportivo. Manter 'inning' e mais claro."
+    },
+    {
+      "id": 879,
+      "current_en": "Where are the team store and the merch?",
+      "current_pt": "Onde fica a loja do time e os produtos oficiais?",
+      "suggested_pt": "Onde ficam a loja do time e os produtos oficiais?",
+      "reason": "Concordancia: sujeito composto plural exige 'ficam' (e nao 'fica'). 'A loja e os produtos ficam'."
+    },
+    {
+      "id": 884,
+      "current_en": "Will we get seasick on this boat?",
+      "current_pt": "A gente vai enjoar nesse barco?",
+      "suggested_pt": "A gente vai enjoar nesse passeio de barco?",
+      "reason": "Em PT, perguntar 'vai enjoar nesse barco?' soa que o barco causa enjoo por defeito. Especificar 'no passeio' ou trocar verbo: 'A gente vai ficar enjoado?' fica mais claro."
+    },
+    {
+      "id": 885,
+      "current_en": "Could you get the building in the shot?",
+      "current_pt": "Pode pegar o prédio na foto?",
+      "suggested_pt": "Pode incluir o prédio na foto?",
+      "reason": "'Pegar o predio na foto' e tradução literal. Brasileiro fala 'incluir o predio' ou 'pegar o predio inteiro' (sentido de cobertura). 'Incluir' e mais claro e idiomatico."
+    },
+    {
+      "id": 886,
+      "current_en": "Do you sell souvenirs here?",
+      "current_pt": "Vocês vendem lembrancinhas aqui?",
+      "suggested_pt": "Vocês vendem souvenirs aqui?",
+      "reason": "'Lembrancinhas' tem conotacao de lembrancas pequenas/baratas (ex: festa). 'Souvenir' e o termo padrao para produtos de viagem e tambem usado em PT."
+    },
+    {
+      "id": 892,
+      "current_en": "What's the most popular thing to do here?",
+      "current_pt": "Qual a coisa mais popular para fazer aqui?",
+      "suggested_pt": "Qual é o programa mais popular por aqui?",
+      "reason": "'A coisa mais popular para fazer' e tradução literal e robotica de 'thing to do'. Brasileiro pergunta 'qual e o programa' ou 'o que e mais legal pra fazer'."
+    },
+    {
+      "id": 895,
+      "current_en": "We're running late. Could we still get in?",
+      "current_pt": "A gente está atrasado. Ainda dá para entrar?",
+      "suggested_pt": "A gente está atrasado. Ainda dá pra entrar?",
+      "reason": "Inconsistencia de registro: a frase mistura 'A gente' (informal) com 'para' (formal). 'Pra' combina melhor com 'a gente'."
+    },
+    {
+      "id": 900,
+      "current_en": "How often does the next bus come?",
+      "current_pt": "De quanto em quanto tempo passa o próximo ônibus?",
+      "suggested_pt": "De quanto em quanto tempo passa o ônibus?",
+      "reason": "'O proximo onibus' nao faz sentido com 'de quanto em quanto tempo' (pergunta sobre frequencia, nao especifico). O EN ja e meio estranho, mas em PT 'o onibus' (referente a linha) soa melhor."
+    },
+    {
+      "id": 902,
+      "current_en": "Could I borrow a pen for a second?",
+      "current_pt": "Você poderia me emprestar uma caneta um instante?",
+      "suggested_pt": "Você poderia me emprestar uma caneta por um instante?",
+      "reason": "Falta a preposicao 'por' antes de 'um instante'. Sem ela soa estranho em PT-BR padrao."
+    },
+    {
+      "id": 905,
+      "current_en": "Is there a place to fill up my water bottle?",
+      "current_pt": "Tem algum lugar para encher minha garrafa de água?",
+      "suggested_pt": "Tem algum lugar para encher minha garrafa?",
+      "reason": "'Garrafa de agua' e redundante quando o verbo e 'encher'. Brasileiro fala apenas 'minha garrafa' nesse contexto."
+    },
+    {
+      "id": 911,
+      "current_en": "Is there a Bank of America nearby?",
+      "current_pt": "Tem um Bank of America por perto?",
+      "suggested_pt": "Tem uma agência do Bank of America por perto?",
+      "reason": "Em PT-BR para banco se diz 'agencia' (como vamos a uma agencia, nao a um banco inteiro). Soa mais natural e claro."
+    },
+    {
+      "id": 913,
+      "current_en": "What's a fun area to grab dinner around here?",
+      "current_pt": "Qual é uma área legal para jantar por aqui?",
+      "suggested_pt": "Qual é uma região legal para jantar por aqui?",
+      "reason": "'Area' em PT-BR para bairros/zonas urbanas soa traduzido. 'Regiao' ou 'parte da cidade' e mais natural."
+    },
+    {
+      "id": 915,
+      "current_en": "Is the pharmacy open 24 hours?",
+      "current_pt": "A farmácia abre 24 horas?",
+      "suggested_pt": "A farmácia funciona 24 horas?",
+      "reason": "'Abrir 24 horas' e calque do ingles. Em PT-BR diz-se 'funciona 24 horas' (a farmacia esta aberta o tempo todo)."
+    },
+    {
+      "id": 920,
+      "current_en": "Do you have change for the laundry machines?",
+      "current_pt": "Você tem troco para as máquinas de lavar?",
+      "suggested_pt": "Você tem troco em moedas para as máquinas?",
+      "reason": "'Change' aqui especificamente significa troco em moedas (para usar nas maquinas). Especificar evita ambiguidade. Tambem 'maquinas de lavar' nao precisa repetir."
+    },
+    {
+      "id": 922,
+      "current_en": "Could you watch my bags for a minute?",
+      "current_pt": "Você poderia ficar de olho nas minhas malas um minuto?",
+      "suggested_pt": "Você poderia ficar de olho nas minhas malas por um minuto?",
+      "reason": "Falta preposicao 'por' antes de 'um minuto'. Sem ela a frase fica gramaticalmente truncada."
+    },
+    {
+      "id": 925,
+      "current_en": "Where can I buy a SIM card?",
+      "current_pt": "Onde posso comprar um chip de celular?",
+      "suggested_pt": "Onde posso comprar um chip?",
+      "reason": "Inconsistencia: ID 758 traduziu 'SIM card' como apenas 'chip'. Aqui adicionou 'de celular'. Manter consistencia, 'chip' ja e claro."
+    },
+    {
+      "id": 927,
+      "current_en": "Is there a grocery store within walking distance?",
+      "current_pt": "Tem um supermercado a pé daqui?",
+      "suggested_pt": "Tem um supermercado perto o suficiente para ir a pé?",
+      "reason": "'Supermercado a pe daqui' e construcao truncada/incomum. 'Walking distance' significa 'a uma distancia caminhavel'. Em PT mais claro: 'perto o suficiente para ir a pe' ou 'da pra ir a pe daqui?'"
+    },
+    {
+      "id": 930,
+      "current_en": "Excuse me, could you help me out for a second?",
+      "current_pt": "Com licença, você poderia me ajudar um instante?",
+      "suggested_pt": "Com licença, você poderia me ajudar por um instante?",
+      "reason": "Falta a preposicao 'por'. 'Ajudar um instante' sem 'por' fica estranho gramaticalmente."
+    },
+    {
+      "id": 939,
+      "current_en": "I think I'm completely lost.",
+      "current_pt": "Acho que estou completamente perdido.",
+      "suggested_pt": "Acho que estou totalmente perdido.",
+      "reason": "'Completamente' e calque mais formal. 'Totalmente' soa mais natural na fala brasileira."
+    },
+    {
+      "id": 944,
+      "current_en": "It's right across the street.",
+      "current_pt": "É bem do outro lado da rua.",
+      "suggested_pt": "Fica bem do outro lado da rua.",
+      "reason": "Para localizacao de lugar/estabelecimento em PT-BR, 'fica' e mais idiomatico que 'e'. ('A loja fica do outro lado'.)"
+    },
+    {
+      "id": 945,
+      "current_en": "It's just around the corner.",
+      "current_pt": "É logo virando a esquina.",
+      "suggested_pt": "Fica logo virando a esquina.",
+      "reason": "Idem ID 944 — para indicar localizacao de estabelecimento usa-se 'fica' em PT-BR."
+    },
+    {
+      "id": 953,
+      "current_en": "How long is the wait in line right now?",
+      "current_pt": "Quanto tempo está a fila agora?",
+      "suggested_pt": "Quanto tempo de fila está agora?",
+      "reason": "'Quanto tempo esta a fila' soa truncado/incompleto. Mais natural: 'Quanto tempo de espera tem a fila?' ou 'Quanto tempo de fila esta agora?'"
+    },
+    {
+      "id": 955,
+      "current_en": "Could you take one more, just in case?",
+      "current_pt": "Você poderia tirar mais uma, só por garantia?",
+      "suggested_pt": "Você poderia tirar mais uma foto, só por garantia?",
+      "reason": "Falta o objeto 'foto'. 'Tirar mais uma' isolado fica ambiguo em PT (uma o que?)."
+    },
+    {
+      "id": 958,
+      "current_en": "Which ride should we go on first?",
+      "current_pt": "Em qual brinquedo a gente deve ir primeiro?",
+      "suggested_pt": "Para qual brinquedo a gente deve ir primeiro?",
+      "reason": "'Em qual brinquedo ir' soa estranho. Brasileiro diz 'pra qual brinquedo ir primeiro' ou 'qual brinquedo a gente vai primeiro' (sem preposicao)."
+    },
+    {
+      "id": 966,
+      "current_en": "I had my wallet stolen.",
+      "current_pt": "Tive minha carteira roubada.",
+      "suggested_pt": "Roubaram minha carteira.",
+      "reason": "'Tive minha carteira roubada' e calque sintatico do ingles 'I had X stolen'. Em PT-BR diz-se naturalmente 'roubaram minha carteira' ou 'minha carteira foi roubada'."
+    },
+    {
+      "id": 978,
+      "current_en": "Sorry, my English is still a work in progress.",
+      "current_pt": "Desculpe, meu inglês ainda está em progresso.",
+      "suggested_pt": "Desculpe, meu inglês ainda está em desenvolvimento.",
+      "reason": "'Em progresso' e tradução literal de 'in progress' (anglicismo). 'Em desenvolvimento' e mais natural em PT-BR para algo que esta evoluindo."
+    },
+    {
+      "id": 982,
+      "current_en": "I love how friendly people are here.",
+      "current_pt": "Adoro como as pessoas são simpáticas aqui.",
+      "suggested_pt": "Adoro como as pessoas aqui são simpáticas.",
+      "reason": "Ordem das palavras: em PT-BR 'aqui' fica melhor antes do adjetivo. A versao atual soa um pouco truncada."
+    },
+    {
+      "id": 984,
+      "current_en": "The shower isn't draining properly.",
+      "current_pt": "O chuveiro não está escoando direito.",
+      "suggested_pt": "O ralo do chuveiro não está escoando direito.",
+      "reason": "Em PT-BR, o chuveiro nao escoa — o ralo (ou box/banheiro) escoa. 'Chuveiro' e a peça que joga agua. Mais preciso: 'o ralo do banheiro/box'."
+    },
+    {
+      "id": 985,
+      "current_en": "The AC is way too cold.",
+      "current_pt": "O ar-condicionado está frio demais.",
+      "suggested_pt": "O ar-condicionado está muito frio.",
+      "reason": "'Frio demais' funciona, mas 'way too' enfatiza exagero negativo. 'Muito frio' ou 'gelado demais' captura melhor a queixa. 'Frio demais' e levemente neutro."
+    },
+    {
+      "id": 987,
+      "current_en": "Could you charge my phone behind the desk?",
+      "current_pt": "Você poderia carregar meu celular atrás do balcão?",
+      "suggested_pt": "Você poderia carregar meu celular aí atrás do balcão?",
+      "reason": "'Behind the desk' aqui significa 'no espaco atras do balcao' (lado dos funcionarios). 'Atras do balcao' em PT pode soar ambiguo (literal). 'Ai atras' ou 'no balcao' deixa mais claro."
+    },
+    {
+      "id": 992,
+      "current_en": "Is breakfast included in the rate?",
+      "current_pt": "O café da manhã está incluído na diária?",
+      "suggested_pt": "O café da manhã está incluso na diária?",
+      "reason": "Em PT-BR ambas existem, mas 'incluso' e mais comum no comercio/hotelaria. Tanto 'incluido' como 'incluso' funcionam, porem 'incluso' soa mais natural nesse contexto."
+    },
+    {
+      "id": 995,
+      "current_en": "Could you remove the tax for an international visitor?",
+      "current_pt": "Você poderia tirar o imposto por eu ser turista internacional?",
+      "suggested_pt": "Você poderia retirar o imposto por eu ser turista internacional?",
+      "reason": "'Tirar o imposto' soa coloquial demais para contexto comercial/loja. 'Retirar' e mais apropriado e formal."
+    },
+    {
+      "id": 980,
+      "current_en": "What part of the country are you from?",
+      "current_pt": "De que parte do país você é?",
+      "suggested_pt": "De que parte do país você vem?",
+      "reason": "Para origem geografica em PT-BR mais natural usar 'vem de' ou 'e de qual cidade'. 'De que parte do pais voce e' fica truncado."
+    },
+    {
+      "id": 988,
+      "current_en": "I forgot to pack my charger — do you have a spare?",
+      "current_pt": "Esqueci de trazer meu carregador — vocês têm um sobrando?",
+      "suggested_pt": "Esqueci de trazer meu carregador — vocês têm algum sobrando?",
+      "reason": "'Tem um sobrando' fica truncado em PT-BR. 'Algum sobrando' ou 'algum disponivel' soa mais completo e natural."
+    },
+    {
+      "id": 999,
+      "current_en": "How do I add money to my MetroCard?",
+      "current_pt": "Como faço para colocar dinheiro no meu MetroCard?",
+      "suggested_pt": "Como faço para recarregar meu MetroCard?",
+      "reason": "Em PT-BR 'recarregar cartao' (de transporte) e o termo padrao. 'Colocar dinheiro' soa traduzido literal e estranho."
+    },
+    {
+      "id": 1000,
+      "current_en": "Is the next stop the one I want?",
+      "current_pt": "A próxima parada é a que eu quero?",
+      "suggested_pt": "A próxima parada é a que eu preciso?",
+      "reason": "'A que eu quero' em PT soa estranho/caprichoso. Em transporte se diz 'a parada que preciso' (necessidade, nao desejo)."
+    },
+    {
+      "id": 974,
+      "current_en": "I need to refill a prescription.",
+      "current_pt": "Preciso renovar uma receita médica.",
+      "suggested_pt": "Preciso comprar a continuação de um remédio receitado.",
+      "reason": "Esta tradução está conceitualmente errada. 'Refill prescription' nos EUA significa COMPRAR mais doses do remédio com a receita atual (na farmácia). Não é renovar a receita com médico. Em PT-BR não há equivalente exato — alternativa: 'Preciso pegar mais do meu remédio receitado' ou 'Preciso de uma recarga do meu remédio'."
+    },
+    {
+      "id": 977,
+      "current_en": "I'm visiting from Brazil — São Paulo.",
+      "current_pt": "Sou do Brasil — de São Paulo.",
+      "suggested_pt": "Estou visitando, sou do Brasil — de São Paulo.",
+      "reason": "A traducao perdeu o 'visiting' (que e o ponto: estou em visita). 'Sou do Brasil' apenas indica origem mas nao o motivo da estadia. 'Estou em visita, vim do Brasil' captura melhor."
+    },
+    {
+      "id": 800,
+      "current_en": "How does the washing machine work?",
+      "current_pt": "Como funciona a máquina de lavar?",
+      "suggested_pt": "Como uso a máquina de lavar?",
+      "reason": "'Como funciona' tem ambiguidade — pode ser 'esta funcionando ou quebrada?'. O sentido aqui e 'como opero/uso esta maquina'. 'Como uso' e mais claro."
+    },
+    {
+      "id": 832,
+      "current_en": "Could we skip the line somehow?",
+      "current_pt": "Tem como pular a fila de algum jeito?",
+      "suggested_pt": "Tem como furar a fila de algum jeito?",
+      "reason": "Em PT-BR informal, 'furar a fila' e expressao idiomatica natural para 'skip the line'. 'Pular a fila' e calque do ingles."
+    },
+    {
+      "id": 850,
+      "current_en": "Could I get a player's card, please?",
+      "current_pt": "Pode fazer um cartão de jogador para mim, por favor?",
+      "suggested_pt": "Pode emitir um cartão de jogador para mim, por favor?",
+      "reason": "'Fazer um cartao' soa como artesao fabricando. 'Emitir' (oficial) ou 'tirar' (coloquial) sao mais adequados para cartoes em estabelecimento comercial."
+    },
+    {
+      "id": 877,
+      "current_en": "Do they sell beer here?",
+      "current_pt": "Vendem cerveja aqui dentro?",
+      "suggested_pt": "Eles vendem cerveja aqui?",
+      "reason": "'Aqui dentro' adicionou ideia que nao esta no original. 'Eles vendem cerveja aqui?' mantem fidelidade."
+    },
+    {
+      "id": 808,
+      "current_en": "Could I borrow a pen?",
+      "current_pt": "Pode me emprestar uma caneta?",
+      "suggested_pt": "Você pode me emprestar uma caneta?",
+      "reason": "Em pedido educado, 'voce pode' suaviza mais que 'pode' iniciado direto. Combina melhor com o tom de 'Could I' (educado/formal)."
+    }
+  ]
+}
