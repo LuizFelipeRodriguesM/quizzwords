@@ -1787,7 +1787,7 @@
     {
       "id": 268,
       "en": "How much should I tip?",
-      "pt": "Quanto eu devo dar de gorjeta?",
+      "pt": "Quanto devo dar de gorjeta?",
       "category": "restaurant",
       "context": "Padrão nos EUA: 18-20% do total"
     },
@@ -1885,7 +1885,7 @@
     {
       "id": 282,
       "en": "Please pull up to the second window.",
-      "pt": "Por favor, avance até a segunda guichê.",
+      "pt": "Por favor, avance até o segundo guichê.",
       "category": "restaurant",
       "context": "Drive-thru — 'pull up' = avançar com o carro"
     },
@@ -1983,7 +1983,7 @@
     {
       "id": 296,
       "en": "Another round, please.",
-      "pt": "Mais uma rodada, por favor.",
+      "pt": "Outra rodada, por favor.",
       "category": "restaurant",
       "context": "Pedindo outra bebida no bar"
     },
@@ -2063,7 +2063,7 @@
     {
       "id": 309,
       "en": "How do I report a problem with my driver?",
-      "pt": "Como faço pra reportar um problema com o motorista?",
+      "pt": "Como faço pra reportar um problema com meu motorista?",
       "category": "transport"
     },
     {
@@ -2130,7 +2130,7 @@
     {
       "id": 320,
       "en": "Where do I transfer to the blue line?",
-      "pt": "Onde eu faço baldeação para a linha azul?",
+      "pt": "Onde eu troco para a linha azul?",
       "category": "transport"
     },
     {
@@ -2142,7 +2142,7 @@
     {
       "id": 322,
       "en": "Is this train express or local?",
-      "pt": "Esse trem é expresso ou parador?",
+      "pt": "Esse trem é expresso ou para em todas?",
       "category": "transport",
       "context": "Diferença importante no metrô de NYC"
     },
@@ -2409,7 +2409,7 @@
     {
       "id": 366,
       "en": "I'll take regular, please.",
-      "pt": "Vou de comum, por favor.",
+      "pt": "Pode pôr a comum, por favor.",
       "category": "transport"
     },
     {
@@ -2649,7 +2649,7 @@
     {
       "id": 404,
       "en": "Wait, the US version is eSIM only? That's a problem for Brazil.",
-      "pt": "Peraí, a versão americana é só eSIM? Aí é problema pro Brasil.",
+      "pt": "Peraí, a versão americana é só eSIM? Aí complica pro Brasil.",
       "category": "shopping",
       "context": "Reagindo à informação do eSIM only"
     },
@@ -2873,7 +2873,7 @@
     {
       "id": 436,
       "en": "What's a US medium in Brazilian sizing?",
-      "pt": "O 'medium' americano equivale a qual tamanho no Brasil?",
+      "pt": "O M americano equivale a qual tamanho no Brasil?",
       "category": "shopping",
       "context": "Conversão de tamanhos US vs BR"
     },
@@ -4189,7 +4189,7 @@
     {
       "id": 624,
       "en": "I want to go to this place. How do I get there?",
-      "pt": "Eu quero ir a esse lugar. Como eu chego lá?",
+      "pt": "Eu quero ir nesse lugar. Como eu chego lá?",
       "category": "directions",
       "context": "Mostre o endereço escrito ou no celular"
     },
@@ -4770,7 +4770,7 @@
     {
       "id": 707,
       "en": "I burned my hand.",
-      "pt": "Eu queimei a minha mão.",
+      "pt": "Eu queimei minha mão.",
       "category": "emergency",
       "context": "Para queimaduras"
     },

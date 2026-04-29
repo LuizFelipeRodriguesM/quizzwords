@@ -5,14 +5,14 @@
       "current_en": "Could you send this back? It's undercooked.",
       "current_pt": "Pode devolver para a cozinha? Está cru/pouco cozido.",
       "suggested_pt": "Pode mandar de volta? Está mal passado.",
-      "reason": "Tradução com barra '/' fica robótica e didática demais. 'Mal passado' é o termo natural em PT-BR para undercooked (carne). 'Send this back' é literalmente 'mandar de volta', não 'devolver para a cozinha' (que é interpretação)."
+      "reason": "Tradução com barra '/' fica robótica e didática demais. 'Mal passado' é o termo natural em PT-BR para undercooked (carne). 'Send this back' é literalmente 'mandar de volta', não 'devolver para a cozinha' (que é interpretação adicional)."
     },
     {
       "id": 254,
       "current_en": "I asked for medium, but this is well-done.",
       "current_pt": "Pedi ao ponto, mas está bem passado.",
       "suggested_pt": "Pedi ao ponto, mas veio bem passado.",
-      "reason": "'Está' fica seco; 'veio' é mais natural quando se reclama do prato que chegou."
+      "reason": "'Está' fica seco; 'veio' é mais natural quando se reclama do prato que chegou ao ponto errado."
     },
     {
       "id": 256,
@@ -22,31 +22,24 @@
       "reason": "Perde a intensidade do 'so sorry' (não é apenas 'desculpa', é 'sinto muito'). 'Let me get that fixed' implica imediatismo que 'já vou' captura melhor."
     },
     {
-      "id": 269,
-      "current_en": "Twenty percent comes out to twelve dollars.",
-      "current_pt": "Vinte por cento dá doze dólares.",
-      "suggested_pt": "Vinte por cento dá doze dólares.",
-      "reason": "Mantida — está correta."
-    },
-    {
       "id": 273,
       "current_en": "We had a great time. We'll be back.",
       "current_pt": "Adoramos. Vamos voltar.",
       "suggested_pt": "A gente curtiu muito. Vamos voltar.",
-      "reason": "'Adoramos' é redução excessiva de 'we had a great time' (não é o mesmo). 'Curtimos/curtiu muito' captura melhor a ideia de passar bom tempo."
+      "reason": "'Adoramos' é redução excessiva de 'we had a great time' (perde o sentido de 'tempo agradável'). 'Curtimos muito' ou 'A gente curtiu muito' captura melhor a ideia de passar bom tempo."
     },
     {
       "id": 277,
       "current_en": "Can I upsize the fries?",
       "current_pt": "Posso aumentar a batata?",
       "suggested_pt": "Posso pedir a batata grande?",
-      "reason": "'Aumentar a batata' soa estranho em PT-BR. 'Upsize' = trocar pelo tamanho maior. Brasileiro diria 'pedir a batata grande' ou 'trocar pra batata grande'."
+      "reason": "'Aumentar a batata' soa estranho em PT-BR (parece que vai inflar a batata). 'Upsize' = trocar pelo tamanho maior. Brasileiro diria 'pedir a batata grande' ou 'trocar pra batata grande'."
     },
     {
       "id": 282,
       "current_en": "Please pull up to the second window.",
       "current_pt": "Por favor, avance até a segunda janela.",
-      "suggested_pt": "Por favor, avance até a segunda guichê.",
+      "suggested_pt": "Por favor, avance até o segundo guichê.",
       "reason": "Em drive-thru, 'window' é traduzido como 'guichê' ou 'janelinha' em PT-BR. 'Janela' confunde (parece janela de casa). Alternativa: 'avance até a próxima janelinha'."
     },
     {
@@ -54,28 +47,35 @@
       "current_en": "A grande iced coffee, please.",
       "current_pt": "Um café gelado tamanho grande (médio), por favor.",
       "suggested_pt": "Um café gelado grande, por favor.",
-      "reason": "Parêntese explicativo dentro da frase de prática é didático e robótico. A explicação deveria estar no campo 'context', não na tradução. Aprendiz não vai falar '(médio)' em voz alta."
+      "reason": "Parêntese explicativo dentro da frase de prática é didático e robótico. A explicação deveria ficar apenas no campo 'context', não na tradução. Aprendiz não vai falar '(médio)' em voz alta."
     },
     {
       "id": 290,
       "current_en": "Could I see your ID?",
       "current_pt": "Posso ver seu documento?",
       "suggested_pt": "Posso ver um documento de identidade?",
-      "reason": "'Documento' em PT-BR é genérico demais (pode ser qualquer papel). 'Documento de identidade' ou 'identidade' é mais preciso e natural no contexto de bar/balada."
+      "reason": "'Documento' em PT-BR é genérico demais (pode ser qualquer papel). 'Documento de identidade' ou 'identidade' é mais preciso e natural no contexto de bar."
     },
     {
       "id": 292,
       "current_en": "Is happy hour still going?",
       "current_pt": "O happy hour ainda está rolando?",
       "suggested_pt": "O happy hour ainda tá rolando?",
-      "reason": "Tom da frase EN é casual (still going). 'Está' destoa do registro coloquial — 'tá' é mais natural num bar."
+      "reason": "Tom da frase EN é casual ('still going'). 'Está' destoa do registro coloquial — 'tá' é mais natural num bar."
     },
     {
       "id": 301,
       "current_en": "Could you confirm the destination, please?",
       "current_pt": "Você poderia confirmar o destino, por favor?",
       "suggested_pt": "Pode confirmar o destino, por favor?",
-      "reason": "'Você poderia' é tradução literal de 'could you' que soa formal demais para Uber. 'Pode' é mais natural — todos os outros 'Could you' nas frases de transport usam 'pode'."
+      "reason": "'Você poderia' é tradução literal de 'could you' que soa formal demais para Uber. 'Pode' é mais natural — todos os outros 'Could you' nas frases de transport usam 'pode'. Inconsistência."
+    },
+    {
+      "id": 304,
+      "current_en": "Could you turn the AC down a bit? I'm freezing.",
+      "current_pt": "Pode diminuir um pouco o ar? Estou congelando.",
+      "suggested_pt": "Pode abaixar um pouco o ar? Estou congelando.",
+      "reason": "'Diminuir' em PT-BR é ambíguo para ar-condicionado (pode ser temperatura ou intensidade). 'Abaixar o ar' é o termo natural quando o frio está demais (você abaixa a potência)."
     },
     {
       "id": 305,
@@ -83,6 +83,13 @@
       "current_pt": "Pode acelerar um pouco? Estou atrasado.",
       "suggested_pt": "Pode ir um pouco mais rápido? Estou atrasado.",
       "reason": "'Acelerar' em PT-BR pode ser interpretado como pisar fundo no acelerador (perigoso). 'Ir mais rápido' é mais neutro e fiel ao 'go a bit faster'."
+    },
+    {
+      "id": 310,
+      "current_en": "I think the driver is taking the long way.",
+      "current_pt": "Acho que o motorista está fazendo o caminho mais longo.",
+      "suggested_pt": "Acho que o motorista está dando uma volta maior.",
+      "reason": "'Fazendo o caminho mais longo' é tradução literal e fria. PT-BR coloquial natural quando suspeita de Uber: 'tá dando uma volta', 'tá fazendo a volta maior'. Frase atual soa robótica."
     },
     {
       "id": 313,
@@ -95,36 +102,43 @@
       "id": 320,
       "current_en": "Where do I transfer to the blue line?",
       "current_pt": "Onde eu faço a transferência para a linha azul?",
-      "suggested_pt": "Onde eu faço baldeação para a linha azul?",
-      "reason": "'Transferência' em metrô soa esquisito em PT-BR (transferência é bancária ou de funcionário). O termo correto é 'baldeação' — ou mais natural ainda, 'onde eu troco para a linha azul'."
+      "suggested_pt": "Onde eu troco para a linha azul?",
+      "reason": "'Transferência' em metrô soa esquisito em PT-BR (transferência é bancária ou de funcionário). 'Trocar' é o verbo natural. Alternativa formal: 'baldeação'. 'Fazer a transferência' é tradução robótica de 'transfer'."
     },
     {
       "id": 322,
       "current_en": "Is this train express or local?",
       "current_pt": "Esse trem é expresso ou local?",
-      "suggested_pt": "Esse trem é expresso ou parador?",
-      "reason": "'Local' como tipo de trem não tem significado em PT-BR (pode confundir como 'do lugar'). 'Parador' é o termo brasileiro tradicional ou 'comum'/'que para em todas'. Alternativa segura: 'Esse trem é expresso ou para em todas?'"
+      "suggested_pt": "Esse trem é expresso ou para em todas?",
+      "reason": "'Local' como tipo de trem não tem significado em PT-BR (pode confundir como 'do lugar'). Aprendiz não vai entender 'trem local'. 'Para em todas' é a forma natural ou 'parador' (mais formal)."
     },
     {
-      "id": 324,
-      "current_en": "What time does the last train run?",
-      "current_pt": "A que horas passa o último trem?",
-      "suggested_pt": "A que horas passa o último trem?",
-      "reason": "Mantida — está correta."
+      "id": 325,
+      "current_en": "The turnstile won't let me through.",
+      "current_pt": "A catraca não está me deixando passar.",
+      "suggested_pt": "A catraca não está liberando.",
+      "reason": "'Não está me deixando passar' é tradução literal, comprida e robótica. Brasileiro natural: 'a catraca travou', 'a catraca não libera'. Mais fluido."
     },
     {
       "id": 329,
       "current_en": "Could you let me know when we get to my stop?",
       "current_pt": "Você poderia me avisar quando chegarmos na minha parada?",
       "suggested_pt": "Pode me avisar quando chegarmos na minha parada?",
-      "reason": "'Você poderia' é formal demais para ônibus. Inconsistente com outras frases iguais ('could you') que usam 'pode'."
+      "reason": "'Você poderia' é formal demais para ônibus. Inconsistente com outras frases iguais ('could you') que usam 'pode' no resto da categoria transport."
     },
     {
       "id": 343,
       "current_en": "Is the fuel policy full-to-full?",
       "current_pt": "A política de combustível é devolver com o tanque cheio?",
       "suggested_pt": "A política do combustível é cheio-cheio?",
-      "reason": "Tradução interpreta o termo em vez de traduzir; perde a oportunidade do aprendiz ouvir/usar 'full-to-full' que é jargão da locadora. Alternativa: manter 'full-to-full' no PT como termo técnico, já que é o jargão internacional."
+      "reason": "Tradução interpreta o termo em vez de traduzir; perde a oportunidade do aprendiz reconhecer o jargão 'full-to-full' usado na locadora. Alternativa: manter 'full-to-full' como termo técnico."
+    },
+    {
+      "id": 347,
+      "current_en": "Can I add a second driver?",
+      "current_pt": "Posso adicionar um segundo motorista?",
+      "suggested_pt": "Posso incluir um segundo motorista?",
+      "reason": "'Adicionar' soa técnico/digital. No contexto de locadora de carros, 'incluir um segundo motorista' é o termo profissional brasileiro padrão."
     },
     {
       "id": 354,
@@ -138,56 +152,42 @@
       "current_en": "The car won't start.",
       "current_pt": "O carro não está pegando.",
       "suggested_pt": "O carro não pega.",
-      "reason": "Em PT-BR, 'não pega' é a forma idiomática (presente simples descreve a falha contínua). 'Não está pegando' soa narrativo demais."
+      "reason": "Em PT-BR, 'não pega' é a forma idiomática (presente simples descreve a falha). 'Não está pegando' soa narrativo demais para uma reclamação."
     },
     {
       "id": 357,
       "current_en": "How do I get to the highway from here?",
       "current_pt": "Como eu chego na rodovia daqui?",
       "suggested_pt": "Como eu chego à rodovia daqui?",
-      "reason": "Regência formal: 'chegar A' (não 'em'). 'Chego na' é coloquialismo aceitável, mas para um app de aprendizado, 'chego à' é mais correto. Alternativa coloquial natural: 'Como eu pego a rodovia daqui?'"
+      "reason": "Regência: 'chegar A' (não 'em'). 'Chego na' é coloquialismo aceitável, mas para um app de aprendizado, 'chego à' é mais correto. Alternativa coloquial natural: 'Como eu pego a rodovia daqui?'"
     },
     {
       "id": 358,
       "current_en": "Can I make a U-turn here?",
       "current_pt": "Posso fazer um retorno aqui?",
       "suggested_pt": "Posso fazer o retorno aqui?",
-      "reason": "Em PT-BR, 'fazer o retorno' (com artigo definido) é mais natural quando se pergunta sobre uma manobra específica naquele ponto. 'Um retorno' é tradução literal de 'a U-turn'."
+      "reason": "Em PT-BR, 'fazer o retorno' (com artigo definido) é mais natural. 'Um retorno' é tradução literal de 'a U-turn'."
     },
     {
       "id": 361,
       "current_en": "How many miles is it to Boston?",
       "current_pt": "Quantas milhas tem até Boston?",
       "suggested_pt": "Quantas milhas faltam até Boston?",
-      "reason": "'Tem até Boston' soa coloquial mas quebra a estrutura. 'Faltam' soa mais natural quando perguntando distância restante. Alternativa: 'Quantas milhas são até Boston?'"
-    },
-    {
-      "id": 363,
-      "current_en": "The GPS is telling me to take the next exit.",
-      "current_pt": "O GPS está mandando pegar a próxima saída.",
-      "suggested_pt": "O GPS está mandando pegar a próxima saída.",
-      "reason": "Mantida — está correta."
+      "reason": "'Tem até Boston' fica truncado. 'Faltam' soa mais natural quando perguntando distância. Alternativa: 'Quantas milhas são até Boston?'"
     },
     {
       "id": 366,
       "current_en": "I'll take regular, please.",
       "current_pt": "Vou querer gasolina comum, por favor.",
-      "suggested_pt": "Vou de comum, por favor.",
-      "reason": "'Vou querer gasolina comum' é redundante (no posto, está claro que é gasolina). Mais natural: 'Pode pôr a comum' ou 'Vou de comum'."
-    },
-    {
-      "id": 368,
-      "current_en": "Do I have to prepay before I pump?",
-      "current_pt": "Preciso pagar antes de abastecer?",
-      "suggested_pt": "Preciso pagar antes de abastecer?",
-      "reason": "Mantida — está correta."
+      "suggested_pt": "Pode pôr a comum, por favor.",
+      "reason": "'Vou querer gasolina comum' é redundante (no posto, está claro que é gasolina). Mais natural no posto: 'pode pôr a comum' ou 'a comum, por favor'."
     },
     {
       "id": 374,
       "current_en": "I missed the stop sign.",
       "current_pt": "Não vi a placa de pare.",
       "suggested_pt": "Não vi a placa de PARE.",
-      "reason": "Em PT-BR, a placa é referida com o texto em maiúsculas como aparece na placa: 'placa de PARE'. Detalhe pequeno mas importante para clareza visual no quiz."
+      "reason": "Em PT-BR, a placa é referida com o texto em maiúsculas como aparece na placa: 'placa de PARE'. Detalhe importante para clareza visual."
     },
     {
       "id": 376,
@@ -201,7 +201,7 @@
       "current_en": "Good afternoon, officer. Is there a problem?",
       "current_pt": "Boa tarde, oficial. Tem algum problema?",
       "suggested_pt": "Boa tarde, senhor policial. Tem algum problema?",
-      "reason": "FALSO COGNATO CRÍTICO: 'officer' em EN não é 'oficial' (que em PT é militar de patente). É 'policial' ou 'guarda'. 'Oficial' aqui é erro grave que confunde o aprendiz."
+      "reason": "FALSO COGNATO CRÍTICO: 'officer' em EN não é 'oficial' (que em PT é militar de patente). É 'policial' ou 'guarda'. Erro grave que confunde o aprendiz."
     },
     {
       "id": 378,
@@ -209,20 +209,6 @@
       "current_pt": "Aqui está minha carteira e o contrato de locação.",
       "suggested_pt": "Aqui está minha carteira de motorista e o contrato de locação.",
       "reason": "'Carteira' sozinho em PT-BR é ambíguo (carteira de dinheiro, de identidade, de motorista). No contexto de batida policial, 'carteira de motorista' é essencial."
-    },
-    {
-      "id": 380,
-      "current_en": "How much is the fine?",
-      "current_pt": "Quanto é a multa?",
-      "suggested_pt": "Quanto é a multa?",
-      "reason": "Mantida — está correta."
-    },
-    {
-      "id": 391,
-      "current_en": "Take a right at the second intersection.",
-      "current_pt": "Vire à direita no segundo cruzamento.",
-      "suggested_pt": "Vire à direita no segundo cruzamento.",
-      "reason": "Mantida — está correta."
     },
     {
       "id": 393,
@@ -242,8 +228,8 @@
       "id": 404,
       "current_en": "Wait, the US version is eSIM only? That's a problem for Brazil.",
       "current_pt": "Peraí, a versão americana é só eSIM? Isso é um problema pro Brasil.",
-      "suggested_pt": "Peraí, a versão americana é só eSIM? Aí é problema pro Brasil.",
-      "reason": "'Isso é um problema' é tradução muito literal ('that is a problem'). PT-BR coloquial diria 'aí é problema' ou 'aí complica' ou 'isso complica pro Brasil'. Mais natural ao tom da frase."
+      "suggested_pt": "Peraí, a versão americana é só eSIM? Aí complica pro Brasil.",
+      "reason": "'Isso é um problema' é tradução muito literal ('that is a problem'). PT-BR coloquial diria 'aí complica' ou 'aí é problema' — mais natural ao tom da frase."
     },
     {
       "id": 405,
@@ -253,32 +239,25 @@
       "reason": "Falta o 'é'. 'Incluído' é redundante (a frase EN não diz 'included'). Excesso de palavras."
     },
     {
-      "id": 410,
-      "current_en": "How long is the standard warranty?",
-      "current_pt": "Quanto tempo dura a garantia padrão?",
-      "suggested_pt": "Quanto tempo dura a garantia padrão?",
-      "reason": "Mantida — está correta."
-    },
-    {
       "id": 411,
       "current_en": "Could I get a printed receipt for customs?",
       "current_pt": "Posso pegar uma nota impressa pra alfândega?",
       "suggested_pt": "Posso pegar um recibo impresso pra alfândega?",
-      "reason": "'Receipt' = recibo. 'Nota' em PT-BR (especialmente sem 'fiscal') é vago — 'recibo' é mais preciso. 'Nota fiscal' tem outro sentido."
+      "reason": "'Receipt' = recibo. 'Nota' em PT-BR (especialmente sem 'fiscal') é vago — 'recibo' é mais preciso. 'Nota fiscal' tem outro sentido jurídico."
     },
     {
       "id": 412,
       "current_en": "I'll need a detailed invoice with the product description.",
       "current_pt": "Vou precisar de uma nota detalhada com a descrição do produto.",
       "suggested_pt": "Vou precisar de uma nota fiscal detalhada com a descrição do produto.",
-      "reason": "'Invoice' = nota fiscal especificamente (não recibo simples). 'Nota' isolado é ambíguo. Importante para a alfândega brasileira."
+      "reason": "'Invoice' = nota fiscal especificamente (não recibo simples). 'Nota' isolado é ambíguo. Importante para alfândega brasileira."
     },
     {
       "id": 423,
       "current_en": "How does the dollar to real exchange work today?",
       "current_pt": "Como tá funcionando o câmbio do dólar pro real hoje?",
       "suggested_pt": "Como está o câmbio do dólar pro real hoje?",
-      "reason": "'Tá funcionando' é tradução robótica de 'work' aqui. Em PT-BR perguntamos 'como ESTÁ o câmbio', não 'como funciona'. 'Como funciona' parece pedir explicação técnica do mecanismo cambial."
+      "reason": "'Tá funcionando' é tradução robótica de 'work' aqui. Em PT-BR perguntamos 'como ESTÁ o câmbio'. 'Como funciona' parece pedir explicação técnica do mecanismo cambial."
     },
     {
       "id": 424,
@@ -292,28 +271,21 @@
       "current_en": "Is there a foreign transaction fee on your end?",
       "current_pt": "Tem alguma taxa pra transação internacional do lado de vocês?",
       "suggested_pt": "Tem alguma taxa de transação internacional do lado de vocês?",
-      "reason": "'Pra transação' é tradução literal de 'for transaction'. PT-BR natural usa 'taxa DE transação' (regência substantiva), não 'taxa PARA transação'."
-    },
-    {
-      "id": 432,
-      "current_en": "Do you need a signature or a PIN?",
-      "current_pt": "Precisa de assinatura ou senha?",
-      "suggested_pt": "Precisa de assinatura ou senha?",
-      "reason": "Mantida — está correta."
+      "reason": "'Pra transação' é tradução literal de 'for transaction'. PT-BR natural usa 'taxa DE transação' (regência substantiva)."
     },
     {
       "id": 436,
       "current_en": "What's a US medium in Brazilian sizing?",
       "current_pt": "O médio americano equivale a qual tamanho brasileiro?",
-      "suggested_pt": "O 'medium' americano equivale a qual tamanho no Brasil?",
-      "reason": "'Médio' como tradução de 'medium' (tamanho de roupa) é estranho em PT-BR — usamos 'M' ou mantemos 'medium'. 'Tamanho médio' confunde o leitor. Alternativa: 'O M americano equivale a qual tamanho no Brasil?'"
+      "suggested_pt": "O M americano equivale a qual tamanho no Brasil?",
+      "reason": "'Médio' como tradução de 'medium' (tamanho de roupa) é estranho em PT-BR — usamos 'M' ou mantemos 'medium'. 'Tamanho médio' confunde."
     },
     {
       "id": 442,
       "current_en": "How much off is this?",
       "current_pt": "Quanto de desconto tá nisso?",
       "suggested_pt": "Quanto de desconto tem nisso?",
-      "reason": "'Tá nisso' (forma de estar) soa esquisito. 'Tem' é o verbo natural ('quanto de desconto TEM'). Erro de regência verbal."
+      "reason": "'Tá nisso' (forma de estar) soa esquisito. 'Tem' é o verbo natural ('quanto de desconto TEM'). Erro de regência."
     },
     {
       "id": 443,
@@ -330,13 +302,6 @@
       "reason": "'Alíquota' é jargão técnico-fiscal demais para uma pergunta casual em loja. Aprendiz turista não falaria assim. Falta também o verbo 'é'."
     },
     {
-      "id": 451,
-      "current_en": "Do you sell guava or passion fruit?",
-      "current_pt": "Vocês vendem goiaba ou maracujá?",
-      "suggested_pt": "Vocês vendem goiaba ou maracujá?",
-      "reason": "Mantida — está correta."
-    },
-    {
       "id": 455,
       "current_en": "Could I get half a pound of turkey, please?",
       "current_pt": "Pode me dar meia libra de peru, por favor?",
@@ -348,56 +313,49 @@
       "current_en": "Sliced thin, please.",
       "current_pt": "Fatiado fino, por favor.",
       "suggested_pt": "Fatiado bem fino, por favor.",
-      "reason": "'Fatiado fino' é tradução literal e seca. PT-BR natural na delicatessen: 'fatiado bem fino' ou 'corte fino', soa mais idiomático."
+      "reason": "'Fatiado fino' é tradução literal e seca. PT-BR natural na delicatessen: 'fatiado bem fino' soa mais idiomático no balcão."
     },
     {
       "id": 458,
       "current_en": "Is this lane open?",
       "current_pt": "Esse caixa tá aberto?",
       "suggested_pt": "Esse caixa está aberto?",
-      "reason": "Mistura formal/informal. Frase EN é neutra. Inconsistente com 457 ('Onde fica o caixa?' formal). 'Tá' é coloquial; 'está' mantém consistência com a categoria."
+      "reason": "Mistura formal/informal. Frase EN é neutra. Inconsistente com 457 ('Onde fica o caixa?'). 'Tá' é coloquial; 'está' mantém consistência."
     },
     {
-      "id": 459,
-      "current_en": "Could I get a bag, please?",
-      "current_pt": "Pode me dar uma sacola, por favor?",
-      "suggested_pt": "Pode me dar uma sacola, por favor?",
-      "reason": "Mantida — está correta."
+      "id": 462,
+      "current_en": "Do you have change for a hundred?",
+      "current_pt": "Você tem troco pra cem?",
+      "suggested_pt": "Você tem troco pra uma nota de cem?",
+      "reason": "'Cem' isolado em PT-BR fica ambíguo (cem o quê?). EN 'a hundred' = 'uma nota de cem' implicitamente. PT-BR natural: 'troco pra uma nota de cem' ou 'troco de cem dólares'."
     },
     {
       "id": 466,
       "current_en": "Yes, I have the receipt right here.",
       "current_pt": "Sim, tô com o recibo aqui mesmo.",
       "suggested_pt": "Sim, estou com o recibo aqui mesmo.",
-      "reason": "'Tô' é coloquial demais para situação de devolução em loja. Frase EN ('I have the receipt') é neutra/educada. 'Estou com' é mais apropriado ao contexto formal de loja."
+      "reason": "'Tô' é coloquial demais para situação de devolução em loja. Frase EN ('I have the receipt') é neutra/educada. 'Estou com' é mais apropriado ao contexto."
     },
     {
       "id": 467,
       "current_en": "I bought this two days ago and never opened it.",
       "current_pt": "Comprei isso há dois dias e nunca abri.",
       "suggested_pt": "Comprei isso há dois dias e nem abri.",
-      "reason": "'Nunca abri' é tradução literal de 'never opened'. Mais natural em PT-BR: 'nem abri' (que captura o 'never' contextual de 'nem cheguei a abrir'). 'Nunca' soa estranho para algo de 2 dias atrás."
+      "reason": "'Nunca abri' é tradução literal de 'never opened'. Mais natural em PT-BR: 'nem abri' (que captura o sentido de 'nem cheguei a abrir'). 'Nunca' soa estranho para algo de 2 dias."
     },
     {
       "id": 470,
       "current_en": "Can I get a full refund or just store credit?",
       "current_pt": "Consigo o reembolso total ou só crédito na loja?",
       "suggested_pt": "Posso pegar o reembolso total ou só crédito na loja?",
-      "reason": "'Consigo' tem conotação de capacidade/conseguir fazer algo. 'Can I get' = 'posso pegar/receber'. Mais natural e fiel."
+      "reason": "'Consigo' tem conotação de capacidade. 'Can I get' = 'posso pegar/receber'. Mais natural e fiel."
     },
     {
       "id": 473,
       "current_en": "This product is defective. It stopped working after one day.",
       "current_pt": "Esse produto tá com defeito. Parou de funcionar depois de um dia.",
       "suggested_pt": "Esse produto está com defeito. Parou de funcionar depois de um dia.",
-      "reason": "Mistura tom: contexto de reclamação formal não combina com 'tá'. 'Está com defeito' é mais apropriado ao registro da reclamação. Inconsistente."
-    },
-    {
-      "id": 481,
-      "current_en": "Are there any Black Friday deals on this?",
-      "current_pt": "Tem alguma promoção de Black Friday nisso?",
-      "suggested_pt": "Tem alguma promoção de Black Friday nisso?",
-      "reason": "Mantida — está correta."
+      "reason": "Mistura tom: contexto de reclamação formal não combina com 'tá'. 'Está com defeito' é mais apropriado ao registro da reclamação."
     },
     {
       "id": 483,
@@ -411,7 +369,7 @@
       "current_en": "Do you have a coupon book for the outlet?",
       "current_pt": "Vocês têm uma cartela de cupons do outlet?",
       "suggested_pt": "Vocês têm um livreto de cupons do outlet?",
-      "reason": "'Cartela' em PT-BR é mais usado para vacinas, comprimidos, bingo. 'Coupon book' é literalmente um caderninho/livreto. O próprio contexto da frase 486 fala 'livreto'. Inconsistente entre 485 e 486."
+      "reason": "'Cartela' em PT-BR é mais usado para vacinas, comprimidos, bingo. 'Coupon book' é literalmente um livreto/caderninho. Inconsistente com 486."
     },
     {
       "id": 486,
@@ -425,14 +383,14 @@
       "current_en": "Thanks for all your help, I really appreciate it.",
       "current_pt": "Valeu pela ajuda, agradeço de verdade.",
       "suggested_pt": "Obrigado por toda a ajuda, agradeço de verdade.",
-      "reason": "'Valeu' é gíria muito casual; o contexto diz 'encerrando atendimento educadamente' — atendimento de loja pede 'obrigado'. 'Valeu' destoa do registro educado/profissional. Também perde 'all your help' (toda a ajuda)."
+      "reason": "'Valeu' é gíria muito casual; o contexto diz 'encerrando atendimento educadamente'. Atendimento de loja pede 'obrigado'. 'Valeu' destoa do registro educado. Também perde 'all your help' (toda a ajuda)."
     },
     {
       "id": 495,
       "current_en": "Hello, nice to meet you.",
       "current_pt": "Olá, prazer em conhecê-lo.",
       "suggested_pt": "Olá, prazer em conhecer você.",
-      "reason": "'Conhecê-lo' é muito formal e literário em PT-BR moderno. Brasileiro fala 'prazer em conhecer você' ou simplesmente 'muito prazer'. Soa antiquado num app moderno."
+      "reason": "'Conhecê-lo' é muito formal e literário em PT-BR moderno. Brasileiro fala 'prazer em conhecer você' ou 'muito prazer'. Soa antiquado num app moderno."
     },
     {
       "id": 496,
@@ -442,60 +400,32 @@
       "reason": "'Como vão as coisas' é tradução literal de 'how's it going' que não captura o tom casual/amistoso de 'hey there'. PT-BR natural: 'E aí, beleza?' ou 'Oi, tudo certo?'."
     },
     {
-      "id": 499,
-      "current_en": "Good evening, sir.",
-      "current_pt": "Boa noite, senhor.",
-      "suggested_pt": "Boa noite, senhor.",
-      "reason": "Mantida — está correta."
-    },
-    {
-      "id": 304,
-      "current_en": "Could you turn the AC down a bit? I'm freezing.",
-      "current_pt": "Pode diminuir um pouco o ar? Estou congelando.",
-      "suggested_pt": "Pode abaixar um pouco o ar? Estou congelando.",
-      "reason": "'Diminuir' em PT-BR é ambíguo para ar-condicionado (pode ser temperatura ou intensidade). 'Abaixar o ar' é o termo natural quando o frio está demais (você abaixa a potência). 'Diminuir' confunde."
-    },
-    {
-      "id": 310,
-      "current_en": "I think the driver is taking the long way.",
-      "current_pt": "Acho que o motorista está fazendo o caminho mais longo.",
-      "suggested_pt": "Acho que o motorista está dando uma volta maior.",
-      "reason": "'Fazendo o caminho mais longo' é tradução literal e fria. PT-BR coloquial natural quando suspeita de Uber: 'tá dando uma volta', 'tá fazendo a volta maior'. Frase atual soa robótica."
-    },
-    {
-      "id": 325,
-      "current_en": "The turnstile won't let me through.",
-      "current_pt": "A catraca não está me deixando passar.",
-      "suggested_pt": "A catraca não está liberando.",
-      "reason": "'Não está me deixando passar' é tradução literal, comprida e robótica. Brasileiro natural: 'a catraca travou', 'a catraca não libera'. Frase fica fluida."
-    },
-    {
-      "id": 347,
-      "current_en": "Can I add a second driver?",
-      "current_pt": "Posso adicionar um segundo motorista?",
-      "suggested_pt": "Posso incluir um segundo motorista?",
-      "reason": "'Adicionar' é tradução literal de 'add' que soa técnico/digital. No contexto de locadora, 'incluir um segundo motorista' é o termo mais natural e profissional."
-    },
-    {
-      "id": 462,
-      "current_en": "Do you have change for a hundred?",
-      "current_pt": "Você tem troco pra cem?",
-      "suggested_pt": "Você tem troco pra uma nota de cem?",
-      "reason": "'Cem' isolado em PT-BR fica ambíguo (cem o quê?). EN 'a hundred' = 'uma nota de cem' implicitamente. PT-BR natural: 'troco pra uma nota de cem' ou 'troco de cem dólares'."
-    },
-    {
-      "id": 271,
-      "current_en": "The food was amazing, thank you.",
-      "current_pt": "A comida estava incrível, obrigado.",
-      "suggested_pt": "A comida estava incrível, obrigado.",
-      "reason": "Mantida — está correta."
-    },
-    {
       "id": 288,
       "current_en": "Can I get a name for the order?",
       "current_pt": "Pode me dar um nome para o pedido?",
       "suggested_pt": "Pode me passar um nome para o pedido?",
-      "reason": "PROBLEMA CRÍTICO DE PERSPECTIVA: A frase EN é dita pelo BARISTA pedindo o nome do cliente, não o cliente pedindo. 'Pode me dar' funciona, mas o contexto do app diz 'eles chamam pelo nome' — então é o atendente. 'Passar' soa mais profissional para alguém atrás do balcão."
+      "reason": "Frase é dita pelo BARISTA pedindo o nome do cliente (contexto: 'eles chamam pelo nome'). 'Passar' soa mais profissional para alguém atrás do balcão pedindo informação."
+    },
+    {
+      "id": 268,
+      "current_en": "How much should I tip?",
+      "current_pt": "Quanto eu devo dar de gorjeta?",
+      "suggested_pt": "Quanto devo dar de gorjeta?",
+      "reason": "O 'eu' é redundante em PT-BR (sujeito implícito no verbo conjugado 'devo'). Tradução literal de 'I' que não precisa aparecer."
+    },
+    {
+      "id": 296,
+      "current_en": "Another round, please.",
+      "current_pt": "Mais uma rodada, por favor.",
+      "suggested_pt": "Outra rodada, por favor.",
+      "reason": "'Mais uma' é mais aditivo (sequencial). 'Another' = 'outra' (substituição/repetição). 'Outra rodada' soa mais natural num bar."
+    },
+    {
+      "id": 309,
+      "current_en": "How do I report a problem with my driver?",
+      "current_pt": "Como faço pra reportar um problema com o motorista?",
+      "suggested_pt": "Como faço pra reportar um problema com meu motorista?",
+      "reason": "Perde o 'my' (meu). Importante porque distingue 'meu motorista' (esse específico) de 'um motorista qualquer'. Detalhe de posse perdido."
     }
   ]
 }
