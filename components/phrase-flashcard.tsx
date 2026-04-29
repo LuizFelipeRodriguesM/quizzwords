@@ -17,6 +17,7 @@ import {
   Check,
   X,
   RefreshCw,
+  ArrowLeftRight,
 } from "lucide-react";
 
 interface PhraseFlashcardProps {
@@ -27,6 +28,7 @@ interface PhraseFlashcardProps {
 export function PhraseFlashcard({ phrases, categories }: PhraseFlashcardProps) {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isFlipped, setIsFlipped] = useState(false);
+  const [reverseMode, setReverseMode] = useState(false);
   const [shuffledPhrases, setShuffledPhrases] = useState<Phrase[]>(phrases);
   const [knownPhrases, setKnownPhrases] = useState<Set<number>>(new Set());
   const [unknownPhrases, setUnknownPhrases] = useState<Set<number>>(new Set());
@@ -345,25 +347,27 @@ export function PhraseFlashcard({ phrases, categories }: PhraseFlashcardProps) {
 
                 <div className="flex-1 flex flex-col items-center justify-center gap-4 px-2">
                   <h2 className="text-2xl font-light text-center leading-snug">
-                    {currentPhrase.en}
+                    {reverseMode ? currentPhrase.pt : currentPhrase.en}
                   </h2>
-                  <button
-                    onClick={(e) => {
-                      e.stopPropagation();
-                      speakPhrase();
-                    }}
-                    className={`p-2.5 rounded-full transition-colors active:scale-95 ${
-                      isPlaying
-                        ? "bg-primary/20 animate-pulse"
-                        : "bg-secondary/50 active:bg-secondary"
-                    }`}
-                  >
-                    <Volume2 className={`w-5 h-5 ${isPlaying ? "text-primary" : "text-muted-foreground"}`} />
-                  </button>
+                  {!reverseMode && (
+                    <button
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        speakPhrase();
+                      }}
+                      className={`p-2.5 rounded-full transition-colors active:scale-95 ${
+                        isPlaying
+                          ? "bg-primary/20 animate-pulse"
+                          : "bg-secondary/50 active:bg-secondary"
+                      }`}
+                    >
+                      <Volume2 className={`w-5 h-5 ${isPlaying ? "text-primary" : "text-muted-foreground"}`} />
+                    </button>
+                  )}
                 </div>
 
                 <p className="text-xs text-muted-foreground/50">
-                  Toque para ver a tradução
+                  {reverseMode ? "Toque para ver em inglês" : "Toque para ver a tradução"}
                 </p>
               </div>
             </div>
@@ -381,7 +385,7 @@ export function PhraseFlashcard({ phrases, categories }: PhraseFlashcardProps) {
                 <div className="flex justify-between items-start mb-4">
                   <div className="flex-1 pr-2">
                     <p className="text-base font-light text-foreground leading-snug">
-                      {currentPhrase.en}
+                      {reverseMode ? currentPhrase.pt : currentPhrase.en}
                     </p>
                   </div>
                   <Badge
@@ -398,10 +402,29 @@ export function PhraseFlashcard({ phrases, categories }: PhraseFlashcardProps) {
                 </div>
 
                 <div className="flex-1 flex flex-col justify-center overflow-y-auto">
-                  <p className="text-[10px] uppercase tracking-wider text-muted-foreground mb-1">Tradução</p>
-                  <h2 className="text-xl font-light text-primary mb-4 leading-snug">
-                    {currentPhrase.pt}
-                  </h2>
+                  <p className="text-[10px] uppercase tracking-wider text-muted-foreground mb-1">
+                    {reverseMode ? "Em inglês" : "Tradução"}
+                  </p>
+                  <div className="flex items-center gap-2 mb-4">
+                    <h2 className="text-xl font-light text-primary leading-snug flex-1">
+                      {reverseMode ? currentPhrase.en : currentPhrase.pt}
+                    </h2>
+                    {reverseMode && (
+                      <button
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          speakPhrase();
+                        }}
+                        className={`p-2 rounded-full transition-colors active:scale-95 shrink-0 ${
+                          isPlaying
+                            ? "bg-primary/20 animate-pulse"
+                            : "bg-secondary/50 active:bg-secondary"
+                        }`}
+                      >
+                        <Volume2 className={`w-4 h-4 ${isPlaying ? "text-primary" : "text-muted-foreground"}`} />
+                      </button>
+                    )}
+                  </div>
 
                   {currentPhrase.context && (
                     <>
@@ -467,7 +490,24 @@ export function PhraseFlashcard({ phrases, categories }: PhraseFlashcardProps) {
         </Button>
       </div>
 
-      <div className="flex justify-center gap-2">
+      <div className="flex justify-center gap-2 flex-wrap">
+        <Button
+          variant="ghost"
+          size="sm"
+          onClick={() => {
+            haptic.medium();
+            setReverseMode((prev) => !prev);
+            setIsFlipped(false);
+          }}
+          className={`text-xs h-8 transition-transform active:scale-95 ${
+            reverseMode
+              ? "text-primary border border-primary/40 bg-primary/10"
+              : "text-muted-foreground active:text-foreground"
+          }`}
+        >
+          <ArrowLeftRight className="w-3.5 h-3.5 mr-1.5" />
+          {reverseMode ? "PT → EN" : "EN → PT"}
+        </Button>
         <Button
           variant="ghost"
           size="sm"
